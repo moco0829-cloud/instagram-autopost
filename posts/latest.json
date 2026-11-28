@@ -1,58 +1,57 @@
 {
-  "date": "2026-11-28",
-  "slot": "night",
-  "theme": "週末の夜、デリケートゾーンのやさしい洗い方",
-  "caption": "毎日のことだからこそ、誰にも聞けない「洗い方」のお話です。\n\n週末の夜、いつもより少しゆっくりお風呂に入れる方も多いのではないでしょうか。\n\nデリケートゾーンの洗い方は、学ぶ機会がほとんどありません。\n「これで合っているのかな」と思いながら、なんとなく続けている方も多いんです。\nあなただけではないので、大丈夫ですよ。\n\nこの部分はとても繊細です。\nゴシゴシ洗ったり、熱いお湯で長く流したりすると、乾燥やムズムズを感じやすくなることもあります。\n大切なのは「落としすぎない」「こすらない」の2つです。\n\n今日の画像では、\n・やさしい洗い方の4ステップ\n・ついやりがちなこと\n・洗ったあとのいたわり方\nをまとめました。\n画像をスワイプしてご覧くださいね。保存して、お風呂の前に見返すのもおすすめです🌙\n\nかゆみや違和感が続くときは、我慢せず婦人科で相談してみてください。\n\n言いにくいお悩みも、ここでは「話していいこと」です。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #デリケートゾーンケア #デリケートゾーン #バスタイム #セルフケア #自分をいたわる #大人女子 #ゆらぎ世代 #メディセル #Salondemoco",
+  "date": "2026-11-29",
+  "slot": "morning",
+  "theme": "日曜の朝、骨盤底筋の目覚め習慣",
+  "caption": "「骨盤底筋」、ふだん意識したことはありますか？\n\nおはようございます。Salon de mocoです🌿\n11月最後の日曜日、少しゆっくり目覚める朝に、布団の中でできる1分習慣をご紹介します。\n\n骨盤底筋は、骨盤の底でハンモックのように内臓を支えている筋肉。\n姿勢や、くしゃみをしたときの尿もれなどにも関わっているといわれています。\n出産や年齢、座りっぱなしの毎日で、知らないうちにゆるみやすい場所でもあるんです。\n\n「最近ちょっと気になるかも…」と感じていても、なかなか人には言いにくいですよね。\nでも大丈夫ですよ。同じように感じている女性はとても多いんです。\n\nやり方は、呼吸に合わせてそっと引き上げて、ふわっとゆるめるだけ。\n力まず、心地よい範囲で続けるのがポイントです。\n手順とコツを画像にまとめたので、スワイプしてご覧くださいね。\n保存して、明日の朝にもぜひ。\n\n当サロンでは、メディセル（Medicell）の筋膜ケアで、骨盤まわりのめぐりを整えるお手伝いもしています。\n気になることがあれば、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #骨盤底筋 #骨盤底筋ケア #尿もれ対策 #朝習慣 #セルフケア #メディセル #筋膜ケア #ゆらぎ世代 #女性の健康 #大人女子のからだケア",
   "cover": {
-    "lead": "週末の夜のバスタイムに",
-    "headline": "その洗い方、\n【やさしく】\nできていますか？"
+    "lead": "日曜の朝に、1分だけ",
+    "headline": "【骨盤底筋】、\n意識した\nことありますか？"
   },
   "slides": [
     {
-      "title": "やさしい洗い方\n【4つのステップ】",
+      "title": "骨盤底筋って\nどんな筋肉？",
+      "numbered": false,
+      "items": [
+        "骨盤の底でハンモックのように内臓を支える筋肉",
+        "姿勢や、くしゃみのときの尿もれにも関わります",
+        "出産や年齢、座りっぱなしでゆるみやすい部分",
+        "意識するだけでも、ケアの第一歩になりますよ"
+      ]
+    },
+    {
+      "title": "布団の中で1分\n【目覚めの呼吸】",
       "numbered": true,
       "items": [
-        "ぬるめのお湯で、まずはさっと流す",
-        "専用ソープをしっかり泡立てる",
-        "手のひらで泡をのせ、なでるように",
-        "やさしい水圧で、泡を残さず流す"
+        "仰向けで両ひざを立て、肩の力を抜きます",
+        "鼻から息を吸い、おなかをふんわり膨らませます",
+        "吐く息で、おなかの奥をそっと引き上げるイメージ",
+        "吸う息でふわっとゆるめ、5回ほどくり返します"
       ]
     },
     {
-      "title": "見直したい\n【ついやりがち】",
+      "title": "心地よく続ける\n【小さなコツ】",
       "numbered": false,
       "items": [
-        "ボディ用石けんでゴシゴシ洗う",
-        "熱いお湯で長く流しすぎる",
-        "1日に何度も洗いすぎる",
-        "タオルでこすって拭く"
-      ]
-    },
-    {
-      "title": "洗ったあとの\n【いたわり時間】",
-      "numbered": false,
-      "items": [
-        "やわらかいタオルで押さえて拭く",
-        "乾燥が気になるときは専用の保湿を",
-        "夜は通気性のよい綿の下着で",
-        "かゆみや違和感が続くときは婦人科へ"
+        "がんばって力まず「そっと」がちょうどいい",
+        "お尻や太ももに力が入らないよう意識して",
+        "慣れたら座ったままや、歯みがき中にも",
+        "違和感がある日は、無理せずお休みしてOK",
+        "気になる症状が続くときは婦人科へ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "話していいことです",
-    "headline": "ひとりで抱えず\n【DM】で\nご相談くださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "言いにくい\nお悩みも\n【ご相談】ください"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender sprigs, wisteria and lilac flowers placed in the corners and along the left and right edges, a soft folded white towel and a delicate glass bottle with gentle bubbles near one edge suggesting a calm evening bath time, thin fine gold lines and gentle sparkles, relaxing night atmosphere, clean and calm, the center left bright, light and mostly empty for overlaying text, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Soft watercolor illustration background for an elegant feminine wellness design for adult women, gentle pale pastel green to mint color base, delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and fresh young green leaves arranged only in the four corners and along the left and right edges, a soft morning light glow, thin fine gold lines and subtle gentle sparkles, fresh, clean, calm and refined Sunday morning mood, the center left bright, airy and mostly empty with plenty of light pale space for overlaying a headline, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261128-night-1.jpg",
-    "posts/20261128-night-2.jpg",
-    "posts/20261128-night-3.jpg",
-    "posts/20261128-night-4.jpg",
-    "posts/20261128-night-5.jpg"
+    "posts/20261129-morning-1.jpg",
+    "posts/20261129-morning-2.jpg",
+    "posts/20261129-morning-3.jpg",
+    "posts/20261129-morning-4.jpg",
+    "posts/20261129-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "17970894252203420",
-  "fb_post_id": "1411087672077869_122123806329506532"
+  "published": false
 }
