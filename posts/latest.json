@@ -1,48 +1,57 @@
 {
-  "date": "2026-11-30",
-  "slot": "morning",
-  "theme": "通勤中に意識するめぐり歩き",
-  "caption": "いつもの通勤路が、からだを整える時間に変わるとしたら？\n\nおはようございます。\n11月最後の月曜日、今週もはじまりましたね。\n\n寒さが増すこの季節は、肩をすくめて小さな歩幅になりがち。\nそのままだと、脚の重だるさや冷えを感じやすくなることも。\n\nそこでおすすめしたいのが、歩き方を少しだけ意識する「めぐり歩き」です。\n特別な時間をつくらなくても、駅までの道や買い物の行き帰りで、今日からはじめられますよ。\n\n背すじをすっと伸ばして、かかとから着地。\n腕を後ろへ引くように振るだけでも、からだがぽかぽかしてくるのを感じる方も多いんです。\n\nポイントとひと工夫を画像にまとめましたので、スワイプしてご覧くださいね。\n保存しておくと、明日の朝にも見返せます。\n\nがんばりすぎず、できる日にできる分だけで大丈夫です🌿\n\n脚のむくみや冷え、からだの重さが気になるときは、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #朝習慣 #めぐりケア #冷え対策 #むくみケア #姿勢改善 #メディセル #Medicell #筋膜ケア #Salondemoco",
+  "date": "2026-12-01",
+  "slot": "night",
+  "theme": "生理痛の夜をいたわる寝姿勢",
+  "caption": "生理痛の夜、横になってもなかなか眠れない…そんな経験はありませんか？\n\nおなかや腰が重くて、どんな姿勢でも落ち着かない。\n「毎月のことだから」とがまんしている方も多いのではないでしょうか。\n\nでも、生理痛のつらさは、がまんするものではありません。\n寝る姿勢や、眠る前のちょっとした工夫で、からだがふっとゆるむのを感じる方も多いんですよ。\n\n今夜は、生理痛の夜を少しでもラクに過ごすための寝姿勢と、眠る前のひと工夫をまとめました。\n画像をスワイプしてご覧くださいね。保存しておくと、つらい夜にすぐ見返せます🌙\n\nそして、痛みで眠れないほどの日が続くときは、どうかひとりで抱えずに、婦人科などの医療機関にも相談してみてくださいね。\n\nSalon de mocoでは、メディセル（Medicell）による筋膜ケアで、腰やおなかまわりのめぐりを整えるお手伝いをしています。\n「こんなこと聞いてもいいのかな」ということも、どうぞ遠慮なく。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #生理痛 #生理痛ケア #PMS #女性の悩み #温活 #冷え対策 #セルフケア #メディセル #Medicell #筋膜ケア #夜のリラックス",
   "cover": {
-    "lead": "月曜の朝、通勤の合間に",
-    "headline": "いつもの道で\n【めぐり歩き】\nしませんか？"
+    "lead": "つらい夜を少しでもラクに",
+    "headline": "生理痛の夜は\n【寝る姿勢】を\n見直してみて"
   },
   "slides": [
     {
-      "title": "めぐり歩きの\n【4つのポイント】",
-      "numbered": true,
+      "title": "【ラクな寝姿勢】\nのポイント",
+      "numbered": false,
       "items": [
-        "頭のてっぺんを糸で引かれるように背すじを伸ばす",
-        "目線は少し遠くへ。あごを軽く引きましょう",
-        "かかとから着地し、足裏全体で地面をとらえる",
-        "肩の力を抜き、腕は後ろへ引くように振る"
+        "横向きで膝を軽く曲げ、背中を丸める",
+        "膝の間にクッションをはさんで腰をラクに",
+        "仰向けなら膝の下にクッションを入れる",
+        "腰が反りやすいうつ伏せは控えめに"
       ]
     },
     {
-      "title": "冬の朝にうれしい\n【ひと工夫】",
+      "title": "眠る前の\n【ひと工夫】",
+      "numbered": true,
+      "items": [
+        "白湯や温かいハーブティーをひと口",
+        "湯たんぽでおなかや腰をやさしく温める",
+        "低温やけどしないよう、直接肌に当てない",
+        "ゆっくり深呼吸して、おなかをゆるめる",
+        "スマホは早めに置いて、照明を落とす"
+      ]
+    },
+    {
+      "title": "こんなときは\n【婦人科】へ",
       "numbered": false,
       "items": [
-        "歩きはじめはゆっくり。少しずつからだを温めて",
-        "鼻から吸って、口から長めに吐く呼吸を意識",
-        "おへその下を軽く引き上げるイメージで",
-        "寒くても肩をすくめず、首まわりは温かく",
-        "疲れた日は無理せず、できる分だけで大丈夫"
+        "寝込むほどの痛みが毎月続く",
+        "市販の鎮痛薬でもつらさが残る",
+        "痛みが年々強くなっている気がする",
+        "生理以外の日にも痛みや違和感がある"
       ]
     }
   ],
   "closing": {
-    "lead": "毎日の一歩を大切に",
-    "headline": "からだの声、\n【ご相談】\nお待ちしています"
+    "lead": "がまんしなくて大丈夫",
+    "headline": "ひとりで\n抱えずに\n【ご相談】ください"
   },
-  "image_prompt": "Elegant feminine watercolor illustration for a morning post, soft pale pastel green to mint background, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves placed only in the corners and along the left and right edges, a subtle hint of a gentle morning path with soft sunlight, thin gold lines and gentle sparkles, fresh, calm, clean and refined design for adult women, the center left bright, light and mostly empty for text overlay, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft folded blanket and a cozy pillow subtly suggested at the bottom edge, delicate thin gold lines and gentle sparkles, calm relaxing nighttime atmosphere, center kept bright, airy and empty with plenty of pale negative space for overlaying text, clean and refined, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261130-morning-1.jpg",
-    "posts/20261130-morning-2.jpg",
-    "posts/20261130-morning-3.jpg",
-    "posts/20261130-morning-4.jpg"
+    "posts/20261201-night-1.jpg",
+    "posts/20261201-night-2.jpg",
+    "posts/20261201-night-3.jpg",
+    "posts/20261201-night-4.jpg",
+    "posts/20261201-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18141282310768018",
-  "fb_post_id": "1411087672077869_122124175515506532"
+  "published": false
 }
