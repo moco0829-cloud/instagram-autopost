@@ -1,59 +1,57 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "slot": "night",
-  "theme": "生理痛の夜をいたわる寝姿勢",
-  "caption": "生理痛の夜、横になってもなかなか眠れない…そんな経験はありませんか？\n\nおなかや腰が重くて、どんな姿勢でも落ち着かない。\n「毎月のことだから」とがまんしている方も多いのではないでしょうか。\n\nでも、生理痛のつらさは、がまんするものではありません。\n寝る姿勢や、眠る前のちょっとした工夫で、からだがふっとゆるむのを感じる方も多いんですよ。\n\n今夜は、生理痛の夜を少しでもラクに過ごすための寝姿勢と、眠る前のひと工夫をまとめました。\n画像をスワイプしてご覧くださいね。保存しておくと、つらい夜にすぐ見返せます🌙\n\nそして、痛みで眠れないほどの日が続くときは、どうかひとりで抱えずに、婦人科などの医療機関にも相談してみてくださいね。\n\nSalon de mocoでは、メディセル（Medicell）による筋膜ケアで、腰やおなかまわりのめぐりを整えるお手伝いをしています。\n「こんなこと聞いてもいいのかな」ということも、どうぞ遠慮なく。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #生理痛 #生理痛ケア #PMS #女性の悩み #温活 #冷え対策 #セルフケア #メディセル #Medicell #筋膜ケア #夜のリラックス",
+  "theme": "生理前のイライラに寄り添う夜",
+  "caption": "生理前、イライラしてしまう自分を責めていませんか？\n\n理由もなく気持ちがざわついたり、家族の何気ないひと言に涙が出てしまったり。\nそんな夜に「どうしてこんなに余裕がないんだろう」と落ち込んでしまう方は、実はとても多いんです。\n\nそれはあなたの性格のせいではなく、女性のからだのリズムによる心のゆらぎ。\n「私だけじゃなかった」と、まずは少し肩の力を抜いてくださいね。\n\n今日は、PMSの心のサインと、夜にできるやさしいいたわり方をまとめました。\n画像をスワイプしてご覧くださいね🌙\n\nからだがこわばっていると、気持ちも張りつめやすいもの。\nサロンでは、メディセルで筋膜をやさしくゆるめる時間を通して、「心までふっと軽くなった」と感じる方も多くいらっしゃいます。\n\nつらさが強い時や長く続く時は、婦人科など医療機関への相談も安心です。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #PMS #生理前 #生理前のイライラ #女性の悩み #自分をいたわる #セルフケア #メディセル #Medicell #筋膜ケア #ゆらぎケア",
   "cover": {
-    "lead": "つらい夜を少しでもラクに",
-    "headline": "生理痛の夜は\n【寝る姿勢】を\n見直してみて"
+    "lead": "生理前の、心のゆらぎに",
+    "headline": "生理前の\n【イライラ】\n自分を責めないで"
   },
   "slides": [
     {
-      "title": "【ラクな寝姿勢】\nのポイント",
+      "title": "【PMSの心のサイン】\n気づいていますか？",
       "numbered": false,
       "items": [
-        "横向きで膝を軽く曲げ、背中を丸める",
-        "膝の間にクッションをはさんで腰をラクに",
-        "仰向けなら膝の下にクッションを入れる",
-        "腰が反りやすいうつ伏せは控えめに"
+        "理由もなくイライラ、涙もろくなる",
+        "小さなことが気になって落ち着かない",
+        "人と会うのがおっくうに感じる",
+        "甘いものが無性に欲しくなる"
       ]
     },
     {
-      "title": "眠る前の\n【ひと工夫】",
-      "numbered": true,
+      "title": "夜にできる\n【心のいたわり方】",
+      "numbered": false,
       "items": [
-        "白湯や温かいハーブティーをひと口",
-        "湯たんぽでおなかや腰をやさしく温める",
-        "低温やけどしないよう、直接肌に当てない",
-        "ゆっくり深呼吸して、おなかをゆるめる",
-        "スマホは早めに置いて、照明を落とす"
+        "「生理前だから仕方ない」と言葉にする",
+        "照明を落とし、温かい飲み物でひと息",
+        "首やお腹を温めて、からだをゆるめる",
+        "スマホを置いて、早めにお布団へ",
+        "がんばるのは明日の自分にまかせる"
       ]
     },
     {
-      "title": "こんなときは\n【婦人科】へ",
+      "title": "こんなときは\n【無理せず相談を】",
       "numbered": false,
       "items": [
-        "寝込むほどの痛みが毎月続く",
-        "市販の鎮痛薬でもつらさが残る",
-        "痛みが年々強くなっている気がする",
-        "生理以外の日にも痛みや違和感がある"
+        "日常生活に支障が出るほどつらい",
+        "気分の落ち込みが長く続いている",
+        "毎月の周期がつらくて不安になる",
+        "婦人科など医療機関への相談も安心です"
       ]
     }
   ],
   "closing": {
-    "lead": "がまんしなくて大丈夫",
-    "headline": "ひとりで\n抱えずに\n【ご相談】ください"
+    "lead": "ひとりで抱えないで",
+    "headline": "話すだけでも\n【大丈夫】\nですよ"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft folded blanket and a cozy pillow subtly suggested at the bottom edge, delicate thin gold lines and gentle sparkles, calm relaxing nighttime atmosphere, center kept bright, airy and empty with plenty of pale negative space for overlaying text, clean and refined, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers gently arranged in the corners and along the left and right edges, thin delicate gold lines and soft gentle sparkles, calm relaxing nighttime atmosphere, a softly glowing warm cup of herbal tea and a draped soft fabric near the bottom corner, the center left bright, airy and mostly empty with pale color for overlaying a headline later, refined, clean, soothing, no people's bodies, no text, no letters, no numbers, no logos",
   "palette": "night",
   "images": [
-    "posts/20261201-night-1.jpg",
-    "posts/20261201-night-2.jpg",
-    "posts/20261201-night-3.jpg",
-    "posts/20261201-night-4.jpg",
-    "posts/20261201-night-5.jpg"
+    "posts/20261202-night-1.jpg",
+    "posts/20261202-night-2.jpg",
+    "posts/20261202-night-3.jpg",
+    "posts/20261202-night-4.jpg",
+    "posts/20261202-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18132163834874948",
-  "fb_post_id": "1411087672077869_122124519387506532"
+  "published": false
 }
