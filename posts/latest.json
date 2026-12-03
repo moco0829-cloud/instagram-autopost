@@ -1,59 +1,56 @@
 {
-  "date": "2026-12-03",
-  "slot": "night",
-  "theme": "「私だけ？」の悩みを話していい夜",
-  "caption": "「こんなこと、私だけかも…」とひとりで抱えていませんか？\n\n生理痛のつらさ、くしゃみをしたときの尿もれ、デリケートゾーンの乾燥やかゆみ、ゆらぎ世代のほてりや気分の波。\n\nどれも人に言いにくいお悩みですが、実は多くの女性が感じていることなんです。\n恥ずかしいことでも、我慢しなければいけないことでもありませんよ。\n\n今日は、よく耳にするお悩みと、誰かに話してみるための小さな一歩をまとめました。\n画像をスワイプしてご覧くださいね🌙\n\nいきなり言葉にするのが難しいときは、まず書き出してみるだけでも大丈夫です。\n気持ちが少し軽くなる方も多いですよ。\n\nつらい症状が続くときは、婦人科などの医療機関へのご相談もぜひ。\n\nSalon de mocoでは、話せる範囲だけで大丈夫です。\nメディセル（Medicell）でからだをゆるめながら、ほっとできる時間をお過ごしいただけたらうれしいです。\n\n無理なおすすめは一切いたしません。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #フェムケア #フェムテック #女性の悩み #更年期 #ゆらぎ世代 #生理痛 #尿もれ #デリケートゾーンケア #メディセル #Medicell #自分をいたわる時間",
+  "date": "2026-12-04",
+  "slot": "morning",
+  "theme": "冬の朝、締めつけない服選び習慣",
+  "caption": "その服、苦しくありませんか？\n\nおはようございます。\n寒い季節は、つい厚手のタイツや補整下着を重ねたくなりますよね。\n\nでも、おなかや脚の付け根、足首をぎゅっと締めつける服は、めぐりの妨げになったり、ムレやかゆみにつながったりすることもあるんです。\n\n「下着の跡がくっきり残る」\n「夕方になると脚が重い」\nそんな方は、少しだけ服選びを見直してみませんか。\n\n今回は、朝の着替えのときにさっと意識できるポイントと、日中に締めつけを感じたときのリセット方法をまとめました。\n画像をスワイプしてご覧くださいね🌿\n\nやさしい素材と、ほどよいゆとり。\nそれだけで、からだがふっと楽に感じる方も多いですよ。\n\nなお、かゆみや不快感が続くときは、ひとりで我慢せず婦人科などの医療機関にご相談くださいね。\n\nSalon de mocoでは、メディセルによる筋膜ケアで、冷えやむくみが気になる方のめぐりをやさしくサポートしています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #冷え対策 #むくみケア #めぐりケア #セルフケア #朝習慣 #大人女性 #ゆらぎ世代 #メディセル #Medicell #SalondeMoco",
   "cover": {
-    "lead": "言いにくい悩みのこと",
-    "headline": "その悩み、\n【私だけ】って\n思っていませんか？"
+    "lead": "金曜の朝、着替える前に",
+    "headline": "その服、\n【締めつけ】\nすぎていませんか？"
   },
   "slides": [
     {
-      "title": "実は【よく聞く】\nお悩みです",
+      "title": "朝の【服選び】\nチェックポイント",
       "numbered": false,
       "items": [
-        "年々、生理痛がつらく感じる",
-        "くしゃみや笑ったときの尿もれ",
-        "デリケートゾーンの乾燥やかゆみ",
-        "急なほてりや気分のゆらぎ",
-        "腰やおなかまわりの重さ"
+        "ウエストは指1本入るくらいのゆとりを",
+        "下着は綿など肌あたりのやさしい素材に",
+        "タイツはおなかや足首を締めすぎないものを",
+        "厚着より薄手の重ね着で温かさを調整"
       ]
     },
     {
-      "title": "話してみるための\n【小さな一歩】",
+      "title": "こんなサインは\n【見直しどき】",
+      "numbered": false,
+      "items": [
+        "下着やタイツの跡がくっきり残る",
+        "夕方になると脚が重だるく感じる",
+        "ムレやかゆみが気になりやすい",
+        "座っているとおなかが苦しい"
+      ]
+    },
+    {
+      "title": "締めつけを感じたら\n【ひと息リセット】",
       "numbered": true,
       "items": [
-        "まずは紙やスマホに書き出してみる",
-        "「実はね」のひと言から始めてみる",
-        "信頼できる人に少しずつ話してみる",
-        "つらい症状が続くなら婦人科へ相談を"
-      ]
-    },
-    {
-      "title": "サロンでは\n【安心】してくださいね",
-      "numbered": false,
-      "items": [
-        "話せる範囲だけで大丈夫です",
-        "無理な勧誘は一切いたしません",
-        "メディセルでからだをゆるめる時間を",
-        "ご相談・ご予約はDMからどうぞ"
+        "席を立って、ゆっくり背伸びをする",
+        "おなかをふくらませて深呼吸を3回",
+        "足首をゆっくり回してめぐりを意識",
+        "帰宅したら、楽な部屋着に着替える"
       ]
     }
   ],
   "closing": {
-    "lead": "ひとりで抱えないで",
-    "headline": "いつでも\n【お話し】\nお待ちしています"
+    "lead": "からだが喜ぶ一日を",
+    "headline": "気になることは\n【DM】で\nお気軽に"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, thin delicate gold lines and soft gentle sparkles, calm relaxing evening atmosphere, a quiet sense of comfort and reassurance, the center is bright, airy and mostly empty pale color for overlaying text later, clean and refined, not flashy, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint background, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves, a softly draped light cotton fabric and a gentle morning light feeling, thin gold lines and subtle sparkles, fresh and refined atmosphere, motifs placed only in the corners and along the left and right edges, center left bright, airy and empty with plenty of light pale space for text overlay, no people's body parts, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261203-night-1.jpg",
-    "posts/20261203-night-2.jpg",
-    "posts/20261203-night-3.jpg",
-    "posts/20261203-night-4.jpg",
-    "posts/20261203-night-5.jpg"
+    "posts/20261204-morning-1.jpg",
+    "posts/20261204-morning-2.jpg",
+    "posts/20261204-morning-3.jpg",
+    "posts/20261204-morning-4.jpg",
+    "posts/20261204-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18136985623687588",
-  "fb_post_id": "1411087672077869_122125005075506532"
+  "published": false
 }
