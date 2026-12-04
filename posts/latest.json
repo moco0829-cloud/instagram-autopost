@@ -1,46 +1,56 @@
 {
-  "date": "2026-12-04",
-  "slot": "night",
-  "theme": "金曜の夜、内側からキレイを育てる時間",
-  "caption": "1週間、本当におつかれさまでした。\n\n金曜の夜は、からだも心も少しほっとする時間ですよね。\nでも、気づけば遅くまでスマホを見ていたり、\n疲れたまま眠ってしまったり……ということも多いのではないでしょうか。\n\n肌のツヤや表情のやわらかさは、\nスキンケアだけでなく「どんな夜を過ごすか」にも\n左右されると感じる方も多いんです。\n\n今夜は、内側からキレイを育てるための\n小さな準備とヒントをまとめました。\n画像をスワイプしてご覧くださいね。\n\n全部できなくても大丈夫ですよ。\n「今日はこれだけ」とひとつ選ぶだけでも、\nがんばった自分へのやさしい贈りものになります。\n\nSalon de mocoでは、Medicell（メディセル）による筋膜ケアで、\nこわばったからだをゆるめ、めぐりを整える時間をご用意しています。\n施術後に「からだが軽く感じる」「よく眠れた気がする」という方も多いですよ。\n\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #メディセル #Medicell #筋膜ケア #セルフケア #夜のリラックスタイム #内側からキレイに #大人の美容 #女性の健康 #Salondemoco",
+  "date": "2026-12-05",
+  "slot": "morning",
+  "theme": "週末の朝、肋骨ひろげる深呼吸",
+  "caption": "寒い朝、気づくと呼吸が浅くなっていませんか？\n\nおはようございます。Salon de mocoです。\n\n冬は寒さで肩に力が入りやすく、背中も丸まりがち。\nそんなときは、呼吸も浅く短くなりやすいといわれています。\n「なんだか疲れが抜けない」と感じる方は、まず呼吸から整えてみませんか？\n\n今朝おすすめしたいのは、肋骨に手をそえて行う深呼吸です。\n肋骨が横に広がるのを感じながら吸うと、背すじが自然と伸びて、姿勢がすっと整う感覚を味わう方も多いですよ。\n\nやり方と、続けるためのコツを画像にまとめました。\nスワイプしてご覧くださいね。\n\nがんばらなくて大丈夫。\nカーテンを開けたついでに、5回だけ。\nそれだけで、週末の朝が少しやわらかく始まります🌿\n\nサロンでは、Medicell（メディセル）で筋膜のこわばりをゆるめ、めぐりを整えるケアをしています。\n肩や背中の重さが気になる方も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #フェムケア #フェムテック #深呼吸 #朝習慣 #姿勢改善 #めぐりケア #セルフケア #メディセル #筋膜ケア #大人女子 #ゆらぎ世代",
   "cover": {
-    "lead": "1週間おつかれさまでした",
-    "headline": "金曜の夜は\n【内側のキレイ】を\n育てる時間"
+    "lead": "週末の朝に、ひと呼吸",
+    "headline": "その呼吸、\n【浅く】なって\nいませんか？"
   },
   "slides": [
     {
-      "title": "眠る前の\n【キレイ準備】3ステップ",
+      "title": "朝の【深呼吸】\n3ステップ",
       "numbered": true,
       "items": [
-        "寝る1時間前は、スマホをそっと手放す",
-        "ぬるめのお湯で、からだの芯から温まる",
-        "ノンカフェインの温かい飲みものでひと息"
+        "背すじを軽く伸ばし、両手を肋骨の横にそえる",
+        "鼻からゆっくり吸い、肋骨が横に広がるのを感じる",
+        "口から細く長く吐き、肋骨が閉じるのを感じる",
+        "5回ほど、気持ちよい範囲でくり返す"
       ]
     },
     {
-      "title": "内側から輝く\n【いたわりのヒント】",
+      "title": "呼吸が浅くなりがちな\n【サイン】",
       "numbered": false,
       "items": [
-        "1週間がんばった自分を、言葉でねぎらう",
-        "首・お腹・足首を冷やさずに眠る",
-        "「〜しなきゃ」は週末の自分に預ける",
-        "照明を落として、深い呼吸をゆっくり5回"
+        "気づくと肩が上がっている",
+        "スマホを見るとき、背中が丸くなりがち",
+        "ため息が増えた気がする",
+        "寒さで、からだに力が入っている"
+      ]
+    },
+    {
+      "title": "続けるための\n【ちいさなコツ】",
+      "numbered": false,
+      "items": [
+        "カーテンを開けたら、まず深呼吸",
+        "窓辺で朝の光を浴びながら行う",
+        "吐く息を長めにすると、ほっとしやすい",
+        "苦しさを感じたら無理せずお休みする"
       ]
     }
   ],
   "closing": {
-    "lead": "あなたらしい笑顔のために",
-    "headline": "ひとりで\n抱えずに\n【ご相談】ください"
+    "lead": "からだの声を大切に",
+    "headline": "お気軽に\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, delicate watercolor lavender sprigs, wisteria and lilac flowers placed in the corners and along the left and right edges, thin fine gold lines and gentle sparkles, a cozy relaxing night mood, a soft warm cup of herbal tea and a folded soft fabric subtly in the lower corner, center left bright, airy and empty with lots of light pale space for overlaying text, calm, clean and refined, no people's body parts, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Soft pale pastel green to mint watercolor background, fresh and elegant feminine design for adult women. Delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and fresh young green leaves arranged only in the corners and along the left and right edges. A sheer white curtain gently letting in soft morning light at one edge, evoking a calm deep breath on a quiet weekend morning. Thin gold lines and gentle subtle sparkles. The center is bright, airy, and mostly empty with very light pale color for overlaying text later. Clean, calm, refined, not flashy. No people's bodies shown. no text, no letters, no numbers, no logos, no watermark.",
+  "palette": "morning",
   "images": [
-    "posts/20261204-night-1.jpg",
-    "posts/20261204-night-2.jpg",
-    "posts/20261204-night-3.jpg",
-    "posts/20261204-night-4.jpg"
+    "posts/20261205-morning-1.jpg",
+    "posts/20261205-morning-2.jpg",
+    "posts/20261205-morning-3.jpg",
+    "posts/20261205-morning-4.jpg",
+    "posts/20261205-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18118217327175992",
-  "fb_post_id": "1411087672077869_122125213425506532"
+  "published": false
 }
