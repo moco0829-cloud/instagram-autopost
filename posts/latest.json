@@ -1,58 +1,57 @@
 {
   "date": "2026-12-05",
-  "slot": "morning",
-  "theme": "週末の朝、肋骨ひろげる深呼吸",
-  "caption": "寒い朝、気づくと呼吸が浅くなっていませんか？\n\nおはようございます。Salon de mocoです。\n\n冬は寒さで肩に力が入りやすく、背中も丸まりがち。\nそんなときは、呼吸も浅く短くなりやすいといわれています。\n「なんだか疲れが抜けない」と感じる方は、まず呼吸から整えてみませんか？\n\n今朝おすすめしたいのは、肋骨に手をそえて行う深呼吸です。\n肋骨が横に広がるのを感じながら吸うと、背すじが自然と伸びて、姿勢がすっと整う感覚を味わう方も多いですよ。\n\nやり方と、続けるためのコツを画像にまとめました。\nスワイプしてご覧くださいね。\n\nがんばらなくて大丈夫。\nカーテンを開けたついでに、5回だけ。\nそれだけで、週末の朝が少しやわらかく始まります🌿\n\nサロンでは、Medicell（メディセル）で筋膜のこわばりをゆるめ、めぐりを整えるケアをしています。\n肩や背中の重さが気になる方も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #フェムケア #フェムテック #深呼吸 #朝習慣 #姿勢改善 #めぐりケア #セルフケア #メディセル #筋膜ケア #大人女子 #ゆらぎ世代",
+  "slot": "night",
+  "theme": "ゆらぎ世代の眠りの浅さに寄り添う夜",
+  "caption": "夜中にふと目が覚めて、そのまま眠れない…そんな夜はありませんか？\n\n40代・50代のゆらぎ世代になると、\n「寝つきが悪くなった」「明け方に目が覚める」「寝汗やほてりで起きてしまう」\nというお声をよく伺います。\n\nホルモンバランスのゆらぎは、眠りにも影響しやすいといわれています。\n眠れないのは、あなたの気持ちが弱いからではありません。\nどうか自分を責めないでくださいね。\n\n今夜は、眠る前に自分をいたわる小さな習慣をまとめました。\n照明を落とす、首・手首・足首を温める、ゆっくり息を吐く…\nどれも今夜からできることばかりです。\n画像をスワイプしてご覧くださいね🌙\n\nサロンでは、メディセル（Medicell）でからだのこわばりをゆるめ、めぐりを整えるケアをしています。\n「からだがほぐれて、ぐっすり眠れた」と感じる方も多いんですよ。\n\nなお、眠れない日が長く続くときは、婦人科などの医療機関にも相談してみてくださいね。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #更年期 #ゆらぎ世代 #睡眠ケア #眠りの質 #セルフケア #メディセル #筋膜ケア #自分をいたわる時間 #Salondemoco",
   "cover": {
-    "lead": "週末の朝に、ひと呼吸",
-    "headline": "その呼吸、\n【浅く】なって\nいませんか？"
+    "lead": "週末の夜に、そっと",
+    "headline": "夜中に【目が覚める】\nのは、\nあなただけじゃない"
   },
   "slides": [
     {
-      "title": "朝の【深呼吸】\n3ステップ",
+      "title": "こんな夜、\nありませんか？",
+      "numbered": false,
+      "items": [
+        "寝つくまでに時間がかかる",
+        "夜中や明け方に目が覚めてしまう",
+        "寝汗やほてりで目が覚める",
+        "朝起きても疲れが残っている"
+      ]
+    },
+    {
+      "title": "眠る前の\n【いたわり習慣】",
       "numbered": true,
       "items": [
-        "背すじを軽く伸ばし、両手を肋骨の横にそえる",
-        "鼻からゆっくり吸い、肋骨が横に広がるのを感じる",
-        "口から細く長く吐き、肋骨が閉じるのを感じる",
-        "5回ほど、気持ちよい範囲でくり返す"
+        "寝る1時間前は照明を落とし、スマホを置く",
+        "ぬるめのお湯で首・手首・足首を温める",
+        "枕元に薄手の羽織りを。ほてりにも冷えにも",
+        "ゆっくり息を吐いて、肩の力をふっと抜く",
+        "眠れなくても大丈夫、と自分にやさしく"
       ]
     },
     {
-      "title": "呼吸が浅くなりがちな\n【サイン】",
+      "title": "こんなときは\n【無理せず相談】を",
       "numbered": false,
       "items": [
-        "気づくと肩が上がっている",
-        "スマホを見るとき、背中が丸くなりがち",
-        "ため息が増えた気がする",
-        "寒さで、からだに力が入っている"
-      ]
-    },
-    {
-      "title": "続けるための\n【ちいさなコツ】",
-      "numbered": false,
-      "items": [
-        "カーテンを開けたら、まず深呼吸",
-        "窓辺で朝の光を浴びながら行う",
-        "吐く息を長めにすると、ほっとしやすい",
-        "苦しさを感じたら無理せずお休みする"
+        "眠れない日が長く続いている",
+        "日中の生活に支障を感じている",
+        "気分の落ち込みも重なっている",
+        "まずは婦人科などで相談してみてくださいね"
       ]
     }
   ],
   "closing": {
-    "lead": "からだの声を大切に",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "眠れない夜も大丈夫",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft pale pastel green to mint watercolor background, fresh and elegant feminine design for adult women. Delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and fresh young green leaves arranged only in the corners and along the left and right edges. A sheer white curtain gently letting in soft morning light at one edge, evoking a calm deep breath on a quiet weekend morning. Thin gold lines and gentle subtle sparkles. The center is bright, airy, and mostly empty with very light pale color for overlaying text later. Clean, calm, refined, not flashy. No people's bodies shown. no text, no letters, no numbers, no logos, no watermark.",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a delicate crescent moon motif and soft glowing night light, thin gold lines and gentle sparkles, calm relaxing nighttime atmosphere, center kept bright, airy and empty with plenty of pale negative space for overlaying a headline, refined, clean, not flashy, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261205-morning-1.jpg",
-    "posts/20261205-morning-2.jpg",
-    "posts/20261205-morning-3.jpg",
-    "posts/20261205-morning-4.jpg",
-    "posts/20261205-morning-5.jpg"
+    "posts/20261205-night-1.jpg",
+    "posts/20261205-night-2.jpg",
+    "posts/20261205-night-3.jpg",
+    "posts/20261205-night-4.jpg",
+    "posts/20261205-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18117182423125671",
-  "fb_post_id": "1411087672077869_122125348353506532"
+  "published": false
 }
