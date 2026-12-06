@@ -1,49 +1,57 @@
 {
   "date": "2026-12-06",
-  "slot": "morning",
-  "theme": "日曜の朝、ベッドで腰ゆるめ習慣",
-  "caption": "起きた瞬間、腰が重たく感じることはありませんか？\n\n寒い季節は、眠っているあいだにからだが縮こまりやすく、朝の腰まわりがこわばりやすい時期です。\n生理前後や、ゆらぎ世代の方は、とくに重だるさを感じる方も多いのではないでしょうか。\n\nそんな朝は、いきなり起き上がらずに、お布団の中で1〜2分だけ腰をゆるめてみませんか？\n膝を立てて左右にゆらゆら倒すだけの、とてもやさしいストレッチです。\n\n日曜の朝は、時間に追われずにからだと向き合えるチャンス。\n「気持ちいいな」と感じる範囲で、呼吸を止めずにゆっくり行うのがポイントです。\n\nやり方と気をつけたいことを画像にまとめました。スワイプしてご覧くださいね。保存しておくと、明日の朝にも思い出せますよ🌿\n\nつらさが続くときや強い痛みがあるときは、無理をせず医療機関にもご相談くださいね。\n\n腰の重さや、人に言いにくいからだのお悩みも、ひとりで抱えずお気軽にDMでご相談ください。\n\n#成田市 #成田サロン #フェムケア #成田 #千葉サロン #腰の重さ #朝ストレッチ #朝習慣 #セルフケア #冷え対策 #生理痛ケア #更年期ケア #メディセル #筋膜ケア #salondemoco",
+  "slot": "night",
+  "theme": "冬のくしゃみ尿もれに寄り添う夜",
+  "caption": "くしゃみをした瞬間、ヒヤッとしたことはありませんか？\n\n寒さが増して、くしゃみや咳が出やすくなるこの季節。\n「最近ちょっと気になる…」と感じながらも、\n恥ずかしくて誰にも言えずにいる方は、実は少なくありません。\n\nでも、大丈夫ですよ。\n年齢や出産経験にかかわらず、感じる方も多いことで、\n決してあなただけではありません。\nからだからの小さなサインとして、やさしく受け止めてあげましょう。\n\n今夜は、冬の夜にできるささやかな工夫と、\n医療機関に相談したいタイミングをまとめました。\n画像をスワイプしてご覧くださいね。\n保存して、気になったときに見返していただけたらうれしいです。\n\nSalon de mocoでは、メディセルの筋膜ケアで骨盤まわりのこわばりをゆるめ、めぐりを整えるお手伝いをしています。\nからだがほっとゆるむのを感じる方も多いですよ。\n\n「こんなこと聞いていいのかな」という小さなお悩みも、\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #尿もれ #骨盤底筋 #更年期 #ゆらぎ世代 #女性の悩み #冷え対策 #メディセル #Medicell #筋膜ケア #サロンドモコ",
   "cover": {
-    "lead": "日曜の朝のセルフケア",
-    "headline": "起きる前に\n【腰ゆるめ】\nしませんか？"
+    "lead": "冬の夜に、そっと読んでほしい",
+    "headline": "くしゃみで\n【ヒヤッと】\nしていませんか？"
   },
   "slides": [
     {
-      "title": "お布団の中で\n【1分ストレッチ】",
-      "numbered": true,
+      "title": "【私だけ？】と\n思わなくて大丈夫",
+      "numbered": false,
       "items": [
-        "仰向けのまま、両膝を立てます",
-        "両膝をそろえて、ゆっくり右へ倒します",
-        "息を吐きながら戻し、反対側へも倒します",
-        "左右5回ほど、ゆらゆらくり返します",
-        "最後は横向きになってから起き上がります"
+        "年齢や出産経験にかかわらず、感じる方も多いこと",
+        "冬はくしゃみや咳が増え、気づきやすい季節",
+        "冷えでトイレが近く感じる方も",
+        "恥ずかしいことではなく、からだの小さなサイン"
       ]
     },
     {
-      "title": "心地よく続ける\n【ポイント】",
+      "title": "冬の夜にできる\n【やさしい工夫】",
       "numbered": false,
       "items": [
-        "呼吸は止めず、吐く息をゆっくり長く",
-        "「気持ちいい」と感じる範囲でOK",
-        "痛みを感じたら、すぐにお休みしましょう",
-        "膝を抱えて丸くなるのもおすすめです",
-        "起きたら白湯などでからだを温めて"
+        "くしゃみの前は、軽く前かがみになって構える",
+        "寝る前に、おなかと腰まわりを温める",
+        "水分は控えすぎず、日中にこまめにとる",
+        "吐く息にあわせて、下腹部をふんわり引き上げる",
+        "吸水ショーツなど、頼れるアイテムも味方に"
+      ]
+    },
+    {
+      "title": "こんなときは\n【医療機関】へ相談を",
+      "numbered": false,
+      "items": [
+        "日常生活に支障を感じるとき",
+        "痛みや違和感をともなうとき",
+        "急に回数が増えたと感じるとき",
+        "婦人科や泌尿器科は、相談していい場所です"
       ]
     }
   ],
   "closing": {
-    "lead": "からだの声を大切に",
-    "headline": "腰の重さも\nお気軽に\n【ご相談】を"
+    "lead": "話していいことなんです",
+    "headline": "ひとりで\n抱えずに\n【ご相談】を"
   },
-  "image_prompt": "Soft watercolor background in pale pastel green and mint, delicate white chamomile and lily of the valley flowers with fresh young leaves and eucalyptus sprigs arranged at the corners and edges, a hint of soft white linen bedding and gentle morning sunlight, thin elegant gold lines and subtle sparkles, fresh, refined and feminine design for adult women, large bright empty space in the center with very light color for text overlay, calm and clean atmosphere, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender sprigs, wisteria and lilac flowers gently arranged in the four corners and along the left and right edges, delicate thin gold lines and soft subtle sparkles, calm cozy winter night relaxation mood, a hint of soft draped fabric, the center left bright, airy and mostly empty with very light pale color for overlaying a headline, clean and refined, not flashy, no people body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261206-morning-1.jpg",
-    "posts/20261206-morning-2.jpg",
-    "posts/20261206-morning-3.jpg",
-    "posts/20261206-morning-4.jpg"
+    "posts/20261206-night-1.jpg",
+    "posts/20261206-night-2.jpg",
+    "posts/20261206-night-3.jpg",
+    "posts/20261206-night-4.jpg",
+    "posts/20261206-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17909830110607003",
-  "fb_post_id": "1411087672077869_122125582725506532"
+  "published": false
 }
