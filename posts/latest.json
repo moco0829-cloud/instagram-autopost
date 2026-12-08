@@ -1,48 +1,56 @@
 {
   "date": "2026-12-08",
-  "slot": "morning",
-  "theme": "火曜の朝、壁立ちで姿勢リセット",
-  "caption": "鏡に映る立ち姿、なんだか疲れて見えませんか？\n\n寒い朝は、ついからだを縮めて背中が丸くなりがち。\n姿勢がくずれると、肩まわりのこわばりや、めぐりの滞りを感じやすくなるとも言われています。\n\nそこでおすすめなのが、壁を使った「壁立ち」の姿勢リセット。\n壁に背中をあずけて、すっと立つだけのシンプルな習慣です。\n身じたくの前や、お湯を沸かす間など、朝のちょっとしたすき間にできますよ。\n\n続けるうちに「自分の心地よい姿勢」がわかってきて、\n日中もふと背すじを思い出せるようになる方も多いんです。\n立ち姿が整うと、表情まで明るく見えるから不思議ですね🌿\n\nやり方と、日中に思い出したいポイントを画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、明日の朝も見返せます。\n\nからだのこわばりや姿勢のお悩みは、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #姿勢リセット #壁立ち #朝習慣 #朝活 #めぐりケア #セルフケア #ボディケア #メディセル #筋膜ケア #大人の女性 #冬のからだケア",
+  "slot": "night",
+  "theme": "冬の夜、デリケートゾーンの保湿ケア",
+  "caption": "お顔の保湿は毎晩しているのに、からだのいちばんデリケートな場所は後回しになっていませんか？\n\n冬は暖房で空気が乾き、お肌のうるおいも奪われやすい季節。\nデリケートゾーンも例外ではなく、つっぱり感やムズムズを感じる方も多いんです。\nゆらぎ世代になると、うるおいが減りやすくなることもあります。\n\nでも、大丈夫ですよ。\nお顔と同じように「やさしく保湿する」という習慣を、夜のバスタイム後に少しだけ足してみませんか。\nこすらず、温めて、そっとなじませる。それだけで、気持ちまでふっとほどけていきます。\n\n乾燥しやすい理由と、夜のやさしい保湿の手順を画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、今夜から試せます🌙\n\nかゆみや赤みが続くときは、無理をせず婦人科へご相談くださいね。\n「恥ずかしい」は、ここでは置いていって大丈夫です。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #デリケートゾーンケア #デリケートゾーン保湿 #冬の乾燥対策 #ゆらぎ世代 #更年期 #大人女子のセルフケア #自分をいたわる時間 #メディセル #Medicell #SalondeMoco",
   "cover": {
-    "lead": "火曜の朝、30秒だけ",
-    "headline": "壁に立つだけ\n【姿勢リセット】\nはじめませんか？"
+    "lead": "冬の乾燥、からだの奥まで",
+    "headline": "顔と同じように\n【やさしい保湿】\nしていますか？"
   },
   "slides": [
     {
-      "title": "朝の【壁立ち】\nやり方",
-      "numbered": true,
+      "title": "乾燥しやすい\n【冬の理由】",
+      "numbered": false,
       "items": [
-        "かかとを壁につけ、つま先は軽くひらく",
-        "お尻・肩甲骨・後頭部を壁にそっとあずける",
-        "腰と壁のすき間は手のひらが入るくらいが目安",
-        "肩の力を抜き、ゆっくり深呼吸を数回",
-        "壁から離れても、その姿勢のまま一歩前へ"
+        "暖房で空気もお肌もカラカラになりがち",
+        "洗いすぎで、うるおいまで流れやすい",
+        "ゆらぎ世代は、うるおいが減りやすい時期",
+        "厚着の締めつけやムレで摩擦が起きやすい"
       ]
     },
     {
-      "title": "日中も思い出したい\n【姿勢のポイント】",
+      "title": "夜のやさしい\n【保湿の手順】",
+      "numbered": true,
+      "items": [
+        "入浴後、タオルでそっと押さえて水気をとる",
+        "低刺激の専用保湿剤を手のひらで温める",
+        "外側のお肌に、こすらずそっとなじませる",
+        "通気のよい綿の下着でゆったり休む"
+      ]
+    },
+    {
+      "title": "こんなときは\n【無理せず相談】",
       "numbered": false,
       "items": [
-        "頭のてっぺんを上から引かれるイメージで",
-        "あごを軽く引いて、目線はまっすぐ前へ",
-        "信号待ちや歯みがき中にふと背すじを確認",
-        "痛みや違和感があるときは無理をしない"
+        "かゆみや赤みが続くときは婦人科へ",
+        "新しいアイテムは、まず少量から試す",
+        "香りの強いものは避けると安心",
+        "「恥ずかしい」より先に、気軽に相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "ひとりで抱えないで",
-    "headline": "からだの悩みも\n【お気軽に】\nご相談ください"
+    "lead": "キレイは自分をいたわる時間から",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background illustration for adult women, soft pale pastel green to mint background, delicate watercolor white small flowers such as chamomile and lily of the valley with soft eucalyptus and fresh young green leaves arranged only in the four corners and along the left and right edges, thin gold lines and gentle sparkles, fresh morning light, calm and clean refined atmosphere, large bright empty pale space in the center for overlaying text, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor-style lavender, wisteria and lilac flowers gently arranged in the corners and along the left and right edges, a soft folded silk cloth and a small glass jar of cream as subtle motifs at the edge, thin delicate gold lines and gentle sparkles, calm relaxing nighttime atmosphere, clean and refined, the center left bright, airy and mostly empty with pale color for overlaying text, no people's bodies, no skin exposure, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261208-morning-1.jpg",
-    "posts/20261208-morning-2.jpg",
-    "posts/20261208-morning-3.jpg",
-    "posts/20261208-morning-4.jpg"
+    "posts/20261208-night-1.jpg",
+    "posts/20261208-night-2.jpg",
+    "posts/20261208-night-3.jpg",
+    "posts/20261208-night-4.jpg",
+    "posts/20261208-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18486091423113979",
-  "fb_post_id": "1411087672077869_122126041491506532"
+  "published": false
 }
