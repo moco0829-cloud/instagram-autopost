@@ -1,59 +1,57 @@
 {
   "date": "2026-12-10",
-  "slot": "morning",
-  "theme": "朝の股関節まわしで腰の重さケア",
-  "caption": "朝、起き上がるときに「腰が重いな」と感じることはありませんか？\n\n冬は寒さでからだが縮こまりやすく、デスクワークや家事で座る時間が長いと、股関節が曲がったままかたまりがちです。\n股関節の動きが小さくなると、そのぶん腰に負担がかかりやすいともいわれています。\n\nそこで今日のおすすめは、朝の「股関節まわし」。\nお湯をわかす間や、歯みがきのあとなど、1分ほどの「ついで時間」でできる小さな習慣です🌿\n\nやり方と続けるコツを画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、明日の朝も思い出せますよ。\n\n大切なのは、がんばりすぎないこと。\n痛みが出ない範囲で、呼吸を止めずにゆっくり動かしてみてください。\nつらい痛みが続くときは、無理をせず医療機関にもご相談くださいね。\n\nSalon de mocoでは、Medicell（メディセル）による筋膜ケアで、腰や骨盤まわりのこわばりにやさしくアプローチしています。\n「軽くなった」と感じる方も多いケアです。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #股関節ほぐし #腰の重さ #朝習慣 #セルフケア #冷え対策 #メディセル #筋膜ケア #大人の女性 #からだを整える",
+  "slot": "night",
+  "theme": "冬のほてり・のぼせに寄り添う夜",
+  "caption": "寒い季節なのに、急に顔だけカッと熱くなることはありませんか？\n\n暖房の効いたお部屋や電車の中で、首から上だけがほてったり、汗がにじんだり。\nそれなのに手足は冷たいまま…。\n\nゆらぎ世代には、こうした「冬のほてり・のぼせ」を感じる方も多いんです。\n周りに言いにくく、ひとりで戸惑っている方もいらっしゃるかもしれませんね。\n\nでも大丈夫ですよ。\nからだが変化の時期を迎えているサインのひとつ。恥ずかしいことではありません。\n\n今夜は、ほてりを感じたときにできる、やさしい過ごし方をまとめました。\n画像をスワイプして、保存してご覧くださいね🌙\n\nつらさが続くときや、日常生活に支障を感じるときは、我慢せず婦人科にも相談してみてください。\n\nサロンでは、Medicell（メディセル）による筋膜ケアで、めぐりを整える時間をご用意しています。\n「すっと落ち着く感じがする」とおっしゃる方も多いですよ。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #更年期 #ゆらぎ世代 #ほてり #のぼせ #冷えのぼせ #メディセル #Medicell #筋膜ケア #大人女子 #セルフケア",
   "cover": {
-    "lead": "木曜の朝、ひと息つく前に",
-    "headline": "腰の【重さ】、\n股関節から\nほぐしませんか？"
+    "lead": "ゆらぎ世代の冬の夜に",
+    "headline": "冬なのに\n【ほてる】のは\n私だけ？"
   },
   "slides": [
     {
-      "title": "股関節が\n【かたまりやすい】理由",
+      "title": "こんな【ほてり】\nありませんか？",
       "numbered": false,
       "items": [
-        "座りっぱなしで、股関節が曲がったままに",
-        "冬は寒さで、からだが縮こまりやすい季節",
-        "動きが小さくなると、腰に負担がかかりがちに",
-        "骨盤まわりのめぐりも滞りやすくなります"
+        "暖房の部屋で急に顔がカッと熱くなる",
+        "首から上だけ汗がにじむ",
+        "手足は冷たいのに顔だけ熱い",
+        "夜中に暑くて目が覚めてしまう"
       ]
     },
     {
-      "title": "朝1分の\n【股関節まわし】",
+      "title": "夜のいたわり\n【ポイント】",
+      "numbered": false,
+      "items": [
+        "脱ぎ着しやすい重ね着で温度を調整",
+        "ほてったら首元をひんやりタオルで",
+        "足元は靴下やひざ掛けで温かく",
+        "お風呂はぬるめのお湯でゆったりと",
+        "つらさが続くときは婦人科にも相談を"
+      ]
+    },
+    {
+      "title": "心を落ち着ける\n【ゆっくり呼吸】",
       "numbered": true,
       "items": [
-        "足を腰幅に開き、手を腰に添えて立ちます",
-        "息を吐きながら、腰でゆっくり円を描きます",
-        "右回り・左回りを、それぞれ5回ほど",
-        "片ひざを軽く上げ、外へ開いてそっと戻します",
-        "左右3回ずつ。呼吸は止めずにゆったりと"
-      ]
-    },
-    {
-      "title": "続けるための\n【ポイント】",
-      "numbered": false,
-      "items": [
-        "お湯をわかす間など「ついで」に取り入れて",
-        "痛みが出ない範囲で、小さな動きから",
-        "ふらつくときは、壁やシンクに手を添えて",
-        "つらい痛みが続くときは医療機関へご相談を"
+        "楽な姿勢で座り、肩の力をふっと抜く",
+        "鼻からやさしく息を吸う",
+        "口から細く長く、ゆっくり吐き出す",
+        "「大丈夫」と心の中でつぶやく"
       ]
     }
   ],
   "closing": {
-    "lead": "からだの声に耳をすませて",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "ゆらぎも\n【話していい】\nことですよ"
   },
-  "image_prompt": "Elegant feminine watercolor background for a morning self-care post, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and tender young green leaves arranged in the corners and along the left and right edges, thin gold line accents and gentle sparkles, soft morning light, fresh, clean and calm mood for adult women, large bright airy empty space in the center for text overlay, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient backdrop, delicate watercolor lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a soft cool light-blue silk fabric gently draped at the bottom corner suggesting calm and cooling relief, thin fine gold lines and gentle sparkles, cozy relaxing nighttime atmosphere, calm and clean, center left bright, airy and mostly empty in very pale color for overlaying headline text, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261210-morning-1.jpg",
-    "posts/20261210-morning-2.jpg",
-    "posts/20261210-morning-3.jpg",
-    "posts/20261210-morning-4.jpg",
-    "posts/20261210-morning-5.jpg"
+    "posts/20261210-night-1.jpg",
+    "posts/20261210-night-2.jpg",
+    "posts/20261210-night-3.jpg",
+    "posts/20261210-night-4.jpg",
+    "posts/20261210-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17907004632674310",
-  "fb_post_id": "1411087672077869_122126551329506532"
+  "published": false
 }
