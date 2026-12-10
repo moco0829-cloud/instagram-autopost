@@ -1572,5 +1572,19 @@
     ],
     "media_id": "18112138712525962",
     "fb_post_id": "1411087672077869_122126689887506532"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "morning",
+    "theme": "金曜の朝、耳ほぐしでむくみ顔ケア",
+    "images": [
+      "posts/20261211-morning-1.jpg",
+      "posts/20261211-morning-2.jpg",
+      "posts/20261211-morning-3.jpg",
+      "posts/20261211-morning-4.jpg",
+      "posts/20261211-morning-5.jpg"
+    ],
+    "media_id": "18120459620007093",
+    "fb_post_id": "1411087672077869_122126836161506532"
   }
 ]
