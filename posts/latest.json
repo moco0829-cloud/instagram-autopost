@@ -1,58 +1,56 @@
 {
-  "date": "2026-12-11",
-  "slot": "night",
-  "theme": "金曜の夜、湯船で腰の重さをいたわる",
-  "caption": "1週間がんばった腰、重たく感じていませんか？\n\n年末に向けて慌ただしい12月。\n立ちっぱなしや座りっぱなし、冷えも重なって、\n金曜の夜には腰まわりがずっしり…という方も多いのではないでしょうか。\n\nそんな夜は、湯船の時間を「腰をいたわる時間」にしてみませんか。\nぬるめのお湯でゆっくり温まりながら、\nひざを抱えて背中を丸めたり、ひざを左右にゆらしたり。\n小さな動きでも、腰まわりがふっとゆるむのを感じる方も多いですよ。\n\nお風呂あがりは湯冷めしないように包んで、\nひざ下にクッションを入れて横になると、腰がらくに感じられます。\n\nやり方は画像をスワイプしてご覧くださいね。\n保存しておくと、今夜すぐに試せます🛁\n\nサロンでは、メディセル（Medicell）の筋膜ケアで、こわばりをやさしくゆるめるお手伝いをしています。\nつらさが続くときは、医療機関へのご相談も大切にしてくださいね。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #腰の重さ #腰ケア #冷え対策 #お風呂時間 #セルフケア #自分をいたわる #メディセル #Medicell #筋膜ケア #大人女性 #Salondemoco",
+  "date": "2026-12-12",
+  "slot": "morning",
+  "theme": "週末の朝、香りで心をほどく習慣",
+  "caption": "なんとなく気持ちが晴れない朝、ありませんか？\n\n生理前のそわそわ、ゆらぎ世代の気分の波。\n理由がはっきりしない心のもやもやは、\n「気のせいかな」と見過ごしてしまいがちですよね。\n\nでも、そう感じるのはあなただけではありません。\n心のゆらぎも、からだのサインのひとつ。\nケアしていいことなんですよ。\n\n週末の朝におすすめしたいのが、\n好きな香りと深呼吸で、心をふわっとほどく習慣です🌿\n\nハンカチに1〜2滴、ゆっくり3回の深呼吸。\nそれだけで、気持ちが少し軽くなるのを感じる方も多いんです。\n\n「いい香り」と感じるものが、今のあなたに合う香り。\n特別な道具がなくても、柑橘の皮や香りのお茶でも大丈夫です。\n\n取り入れ方とコツを画像にまとめました。\nスワイプしてご覧くださいね。\n\n気分の落ち込みがつらい日が続くときは、\n無理をせず医療機関にも相談してみてください。\n\nSalon de mocoでは、言葉にしにくい心とからだのゆらぎも、\nやさしくお聞きしています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #朝習慣 #香りのある暮らし #ゆらぎ世代 #更年期 #PMS #心のケア #メディセル #Medicell #SalondeMoco",
   "cover": {
-    "lead": "1週間おつかれさまでした",
-    "headline": "その【腰の重さ】、\n湯船で\nゆるめませんか？"
+    "lead": "週末の朝のセルフケア",
+    "headline": "【香り】で\n心をふわっと\nほどきませんか？"
   },
   "slides": [
     {
-      "title": "湯船につかる前に\n【大切なこと】",
-      "numbered": false,
-      "items": [
-        "ぬるめのお湯で、ゆっくり温まる",
-        "みぞおちあたりまでの半身浴でもOK",
-        "入浴の前後にコップ1杯のお水を",
-        "のぼせそうなら、無理せずすぐ上がる"
-      ]
-    },
-    {
-      "title": "湯船の中で\n【腰ゆるめ】",
+      "title": "朝の【香り】習慣\n3ステップ",
       "numbered": true,
       "items": [
-        "両ひざを抱えて、背中をまるく深呼吸",
-        "ひざを左右にゆらゆら倒して腰をゆらす",
-        "手のひらで腰まわりをやさしくさする",
-        "吐く息を長めに、肩の力もふっと抜く"
+        "好きな香りを1つ選ぶ（柑橘系やハーブ系など）",
+        "ハンカチやティッシュに1〜2滴たらす",
+        "鼻からゆっくり吸って、口から長く吐く×3回",
+        "今日の気分を、心の中でひと言つぶやく"
       ]
     },
     {
-      "title": "お風呂あがりの\n【いたわり習慣】",
+      "title": "香りを楽しむ\n【やさしいコツ】",
       "numbered": false,
       "items": [
-        "湯冷めしないよう、腰まわりを早めに包む",
-        "ひざ下にクッションを入れて横になる",
-        "スマホは置いて、少し早めにおやすみを",
-        "つらさが続くときは医療機関にも相談を"
+        "「いい香り」と感じるものが今のあなたに合う香り",
+        "精油は肌に直接つけず、少量から",
+        "苦手に感じたら、無理せずお休みしてOK",
+        "香りのお茶や柑橘の皮でも気軽に楽しめます"
+      ]
+    },
+    {
+      "title": "こんな朝に\n【おすすめ】です",
+      "numbered": false,
+      "items": [
+        "なんとなく気分が晴れない朝",
+        "生理前で、そわそわしやすい時期",
+        "ゆらぎ世代の、気持ちの波を感じる日",
+        "週末こそ、自分のための時間をつくりたい日"
       ]
     }
   ],
   "closing": {
-    "lead": "がんばった自分に",
-    "headline": "ひとりで抱えず\n【ご相談】\nくださいね"
+    "lead": "心のゆらぎも話していい",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women evoking a relaxing evening bath time. Soft pale lavender to lilac gradient background, watercolor-style lavender sprigs, wisteria and lilac flowers arranged at the corners and left and right edges, a few soft white towels and gentle steam wisps near the edges, delicate thin gold lines and subtle sparkles. The center is bright, airy and mostly empty pale color with generous blank space for overlaying text later. Calm, clean, graceful nighttime mood. No people's body parts, no skin exposure. No text, no letters, no numbers, no logos.",
-  "palette": "night",
+  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint background, delicate white chamomile and lily of the valley flowers with eucalyptus leaves and soft fresh young green leaves arranged in the corners and along the left and right edges, a small glass aroma bottle and a folded soft linen handkerchief near one corner, gentle morning light, thin fine gold lines and subtle sparkles, refreshing, calm and clean atmosphere, the center is bright, airy and mostly empty light pastel space for overlaying text, no text, no letters, no numbers, no logos, no watermark",
+  "palette": "morning",
   "images": [
-    "posts/20261211-night-1.jpg",
-    "posts/20261211-night-2.jpg",
-    "posts/20261211-night-3.jpg",
-    "posts/20261211-night-4.jpg",
-    "posts/20261211-night-5.jpg"
+    "posts/20261212-morning-1.jpg",
+    "posts/20261212-morning-2.jpg",
+    "posts/20261212-morning-3.jpg",
+    "posts/20261212-morning-4.jpg",
+    "posts/20261212-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18026710136930269",
-  "fb_post_id": "1411087672077869_122126919705506532"
+  "published": false
 }
