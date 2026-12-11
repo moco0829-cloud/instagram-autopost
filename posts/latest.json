@@ -1,59 +1,56 @@
 {
   "date": "2026-12-11",
-  "slot": "morning",
-  "theme": "金曜の朝、耳ほぐしでむくみ顔ケア",
-  "caption": "鏡を見て「あれ、今日は顔が重たいかも」と感じる朝、ありませんか？\n\n冬の朝は冷えでめぐりがゆっくりになりやすく、寝ている間に顔まわりがむくみやすい季節です。生理前に、むくみをいつもより感じる方も多いんですよ。\n\nそんな朝におすすめなのが、1分でできる「耳ほぐし」。\n耳まわりをやさしくほぐすと、ぽかぽか温まって、顔まわりがすっきりしたと感じる方も多いケアです。\n\n歯みがきのあとや、メイク前のひと息に。\nやり方は画像をスワイプしてご覧くださいね。保存しておくと、明日の朝にも役立ちます🌿\n\n強く引っぱる必要はありません。「気持ちいい」と感じるくらいで大丈夫ですよ。\n\nサロンでは、Medicell（メディセル）で筋膜をやさしくゆるめ、めぐりを整えるケアをおこなっています。むくみや冷えが気になる方も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #むくみケア #耳ほぐし #朝習慣 #セルフケア #めぐりケア #メディセル #Medicell #筋膜ケア #大人女子 #千葉サロン",
+  "slot": "night",
+  "theme": "金曜の夜、湯船で腰の重さをいたわる",
+  "caption": "1週間がんばった腰、重たく感じていませんか？\n\n年末に向けて慌ただしい12月。\n立ちっぱなしや座りっぱなし、冷えも重なって、\n金曜の夜には腰まわりがずっしり…という方も多いのではないでしょうか。\n\nそんな夜は、湯船の時間を「腰をいたわる時間」にしてみませんか。\nぬるめのお湯でゆっくり温まりながら、\nひざを抱えて背中を丸めたり、ひざを左右にゆらしたり。\n小さな動きでも、腰まわりがふっとゆるむのを感じる方も多いですよ。\n\nお風呂あがりは湯冷めしないように包んで、\nひざ下にクッションを入れて横になると、腰がらくに感じられます。\n\nやり方は画像をスワイプしてご覧くださいね。\n保存しておくと、今夜すぐに試せます🛁\n\nサロンでは、メディセル（Medicell）の筋膜ケアで、こわばりをやさしくゆるめるお手伝いをしています。\nつらさが続くときは、医療機関へのご相談も大切にしてくださいね。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #腰の重さ #腰ケア #冷え対策 #お風呂時間 #セルフケア #自分をいたわる #メディセル #Medicell #筋膜ケア #大人女性 #Salondemoco",
   "cover": {
-    "lead": "金曜の朝に1分ケア",
-    "headline": "朝の【むくみ顔】、\n耳ほぐしで\nすっきりと"
+    "lead": "1週間おつかれさまでした",
+    "headline": "その【腰の重さ】、\n湯船で\nゆるめませんか？"
   },
   "slides": [
     {
-      "title": "朝の顔が\n【むくみやすい】理由",
+      "title": "湯船につかる前に\n【大切なこと】",
       "numbered": false,
       "items": [
-        "寝ている間、水分が顔まわりにとどまりやすい",
-        "冬は冷えで、めぐりがゆっくりになりがち",
-        "前の晩の塩分やお酒も影響しやすい",
-        "生理前はむくみを感じやすい方も多い"
+        "ぬるめのお湯で、ゆっくり温まる",
+        "みぞおちあたりまでの半身浴でもOK",
+        "入浴の前後にコップ1杯のお水を",
+        "のぼせそうなら、無理せずすぐ上がる"
       ]
     },
     {
-      "title": "1分でできる\n【耳ほぐし】",
+      "title": "湯船の中で\n【腰ゆるめ】",
       "numbered": true,
       "items": [
-        "耳たぶを軽くつまんで、下へやさしく引く",
-        "耳の真ん中は横へ、上は斜め上へ引く",
-        "耳全体をつまんで、後ろへ5回まわす",
-        "耳の後ろから首すじを鎖骨へなでおろす",
-        "最後にゆっくり深呼吸をひとつ"
+        "両ひざを抱えて、背中をまるく深呼吸",
+        "ひざを左右にゆらゆら倒して腰をゆらす",
+        "手のひらで腰まわりをやさしくさする",
+        "吐く息を長めに、肩の力もふっと抜く"
       ]
     },
     {
-      "title": "すっきりを\n【助ける】朝のひと工夫",
+      "title": "お風呂あがりの\n【いたわり習慣】",
       "numbered": false,
       "items": [
-        "起きたら常温の水か白湯をコップ1杯",
-        "洗顔はぬるま湯で、こすらずやさしく",
-        "痛いほど強く引っぱらなくて大丈夫",
-        "耳がぽかぽかしてきたら、ほぐれたサイン"
+        "湯冷めしないよう、腰まわりを早めに包む",
+        "ひざ下にクッションを入れて横になる",
+        "スマホは置いて、少し早めにおやすみを",
+        "つらさが続くときは医療機関にも相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "めぐりのお悩みも一緒に",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "がんばった自分に",
+    "headline": "ひとりで抱えず\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale pastel green to mint gradient background, delicate watercolor illustrations of small white chamomile flowers, lily of the valley, eucalyptus leaves and fresh young green leaves placed only in the corners and along the left and right edges, thin gold lines and gentle sparkles, soft morning light feeling, fresh and refreshing clean atmosphere, the center is bright, airy and mostly empty with lots of light negative space for text overlay, no people, no body parts, no text, no letters, no numbers, no logos, no watermark",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women evoking a relaxing evening bath time. Soft pale lavender to lilac gradient background, watercolor-style lavender sprigs, wisteria and lilac flowers arranged at the corners and left and right edges, a few soft white towels and gentle steam wisps near the edges, delicate thin gold lines and subtle sparkles. The center is bright, airy and mostly empty pale color with generous blank space for overlaying text later. Calm, clean, graceful nighttime mood. No people's body parts, no skin exposure. No text, no letters, no numbers, no logos.",
+  "palette": "night",
   "images": [
-    "posts/20261211-morning-1.jpg",
-    "posts/20261211-morning-2.jpg",
-    "posts/20261211-morning-3.jpg",
-    "posts/20261211-morning-4.jpg",
-    "posts/20261211-morning-5.jpg"
+    "posts/20261211-night-1.jpg",
+    "posts/20261211-night-2.jpg",
+    "posts/20261211-night-3.jpg",
+    "posts/20261211-night-4.jpg",
+    "posts/20261211-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18120459620007093",
-  "fb_post_id": "1411087672077869_122126836161506532"
+  "published": false
 }
