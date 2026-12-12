@@ -1,60 +1,46 @@
 {
-  "date": "2026-12-12",
-  "slot": "night",
-  "theme": "師走の頑張りすぎを労う週末の夜",
-  "caption": "今年も、気づけばずっと走り続けていませんか？\n\n12月は仕事に家のこと、年末の準備と、あっという間に一日が終わってしまう季節。\n「まだ休めない」と自分を後回しにしているうちに、からだや心が小さなサインを出していることもあります。\n\n肩や腰がずっと重たい、寝ても疲れが抜けにくい、ささいなことで涙が出そう…。\nそれは弱さではなく、あなたが毎日がんばってきた証です。\n\n今夜は週末の夜。\n照明を少し落として、温かい飲み物をゆっくり味わいながら、「よく頑張ったね」とご自身に声をかけてあげてくださいね。\n休むことも、立派なケアのひとつです。\n\n頑張りすぎのサインと、今夜できる自分いたわりをまとめました。画像をスワイプしてご覧くださいね🌙\n\nつらい症状が続くときは、我慢せず婦人科などの医療機関にもご相談ください。\n\nSalon de mocoでは、メディセルの筋膜ケアで、こわばったからだがふっとゆるむのを感じる方も多くいらっしゃいます。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #千葉サロン #フェムケア #フェムテック #セルフケア #自分を大切に #更年期 #ゆらぎ世代 #メディセル #Medicell #筋膜ケア #大人女子 #SalondeMoco",
+  "date": "2026-12-13",
+  "slot": "morning",
+  "theme": "日曜の朝、表情ほぐしで笑顔習慣",
+  "caption": "鏡の中の自分の笑顔、最近ちゃんと見ていますか？\n\n師走は気づかないうちに、表情までこわばりがち。\n歯をくいしばっていたり、口角が下がっていたり…\nそれだけ毎日がんばっている証拠ですね。\n\n今日は日曜日。\n朝の1分だけ、お顔をやさしくほぐす時間をつくってみませんか？\n\n手のひらで頬を温めて、くるくるとほぐし、最後に鏡の自分へ「おはよう」と微笑むだけ。\nお顔がふっとゆるむと、気持ちまで軽くなるのを感じる方も多いんですよ🌿\n\n手順と続けるコツは、画像をスワイプしてご覧くださいね。\n保存しておくと、洗顔や歯みがきのついでに見返せます。\n\nSalon de moco では、Medicell（メディセル）を使った筋膜ケアで、からだのこわばりやめぐりのお悩みにも寄り添っています。\n\n笑顔が増える毎日のために。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #朝習慣 #表情ケア #笑顔習慣 #メディセル #筋膜ケア #大人の女性 #ゆらぎ世代 #千葉サロン",
   "cover": {
-    "lead": "師走の週末の夜に",
-    "headline": "今年も\n【頑張りすぎて】\nいませんか？"
+    "lead": "日曜の朝、1分だけ",
+    "headline": "鏡の中の\n【笑顔】、\n最近見ましたか？"
   },
   "slides": [
     {
-      "title": "それ、【頑張りすぎ】の\nサインかも？",
-      "numbered": false,
-      "items": [
-        "肩や腰がずっと重たい",
-        "生理周期や体調が乱れがち",
-        "寝ても疲れが抜けにくい",
-        "ささいなことで涙が出そう",
-        "「休む」ことに罪悪感がある"
-      ]
-    },
-    {
-      "title": "今夜できる\n【自分いたわり】",
+      "title": "朝1分の\n【表情ほぐし】",
       "numbered": true,
       "items": [
-        "スマホを置いて照明を少し落とす",
-        "温かい飲み物をゆっくり味わう",
-        "今日できたことを3つ書き出す",
-        "肩や腰に手を当てて深呼吸",
-        "「よく頑張ったね」と声に出す"
+        "手のひらをこすって温め、頬をそっと包む",
+        "頬骨の下を指の腹でくるくるとほぐす",
+        "口を閉じ、舌で歯ぐきの外側をゆっくり一周",
+        "「い」の口で口角を上げ、5秒キープ",
+        "鏡の自分に「おはよう」と微笑む"
       ]
     },
     {
-      "title": "覚えておいて\nほしいこと",
+      "title": "続けるための\n【小さなコツ】",
       "numbered": false,
       "items": [
-        "休むことも大切なケアのひとつ",
-        "不調は我慢せず、誰かに話してOK",
-        "つらい症状が続くときは婦人科へ",
-        "ひとりで抱えなくて大丈夫です"
+        "強くこすらず、なでるくらいの力加減で",
+        "乾燥する冬は、保湿のあとに行うと安心",
+        "洗顔や歯みがきの「ついで」に組み込む",
+        "疲れた日は、微笑むだけでも十分です"
       ]
     }
   ],
   "closing": {
-    "lead": "ひとりで抱えないで",
-    "headline": "がんばるあなたに\n【ほっと】ひと息を"
+    "lead": "笑顔が増える毎日へ",
+    "headline": "ひとりで\n抱えず\n【ご相談】くださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a delicate cup of warm herbal tea and soft draped fabric near the bottom corner, thin gold lines and gentle sparkles, calm and relaxing nighttime atmosphere, cozy and restful mood, the center left bright, airy and mostly empty with pale color for overlaying a headline, clean and refined, not flashy, no people's body parts, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale pastel green to mint watercolor background, delicate white chamomile and lily of the valley flowers with eucalyptus and soft young green leaves painted in watercolor style, placed only in the corners and along the left and right edges, thin gold lines and gentle sparkles, fresh and refined morning atmosphere, a small hand mirror with soft morning light reflected near one corner, center left bright, airy and mostly empty with lots of light negative space for overlaying text, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261212-night-1.jpg",
-    "posts/20261212-night-2.jpg",
-    "posts/20261212-night-3.jpg",
-    "posts/20261212-night-4.jpg",
-    "posts/20261212-night-5.jpg"
+    "posts/20261213-morning-1.jpg",
+    "posts/20261213-morning-2.jpg",
+    "posts/20261213-morning-3.jpg",
+    "posts/20261213-morning-4.jpg"
   ],
-  "published": true,
-  "media_id": "18649572676015974",
-  "fb_post_id": "1411087672077869_122127144897506532"
+  "published": false
 }
