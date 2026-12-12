@@ -1,58 +1,58 @@
 {
   "date": "2026-12-12",
-  "slot": "morning",
-  "theme": "週末の朝、香りで心をほどく習慣",
-  "caption": "なんとなく気持ちが晴れない朝、ありませんか？\n\n生理前のそわそわ、ゆらぎ世代の気分の波。\n理由がはっきりしない心のもやもやは、\n「気のせいかな」と見過ごしてしまいがちですよね。\n\nでも、そう感じるのはあなただけではありません。\n心のゆらぎも、からだのサインのひとつ。\nケアしていいことなんですよ。\n\n週末の朝におすすめしたいのが、\n好きな香りと深呼吸で、心をふわっとほどく習慣です🌿\n\nハンカチに1〜2滴、ゆっくり3回の深呼吸。\nそれだけで、気持ちが少し軽くなるのを感じる方も多いんです。\n\n「いい香り」と感じるものが、今のあなたに合う香り。\n特別な道具がなくても、柑橘の皮や香りのお茶でも大丈夫です。\n\n取り入れ方とコツを画像にまとめました。\nスワイプしてご覧くださいね。\n\n気分の落ち込みがつらい日が続くときは、\n無理をせず医療機関にも相談してみてください。\n\nSalon de mocoでは、言葉にしにくい心とからだのゆらぎも、\nやさしくお聞きしています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #朝習慣 #香りのある暮らし #ゆらぎ世代 #更年期 #PMS #心のケア #メディセル #Medicell #SalondeMoco",
+  "slot": "night",
+  "theme": "師走の頑張りすぎを労う週末の夜",
+  "caption": "今年も、気づけばずっと走り続けていませんか？\n\n12月は仕事に家のこと、年末の準備と、あっという間に一日が終わってしまう季節。\n「まだ休めない」と自分を後回しにしているうちに、からだや心が小さなサインを出していることもあります。\n\n肩や腰がずっと重たい、寝ても疲れが抜けにくい、ささいなことで涙が出そう…。\nそれは弱さではなく、あなたが毎日がんばってきた証です。\n\n今夜は週末の夜。\n照明を少し落として、温かい飲み物をゆっくり味わいながら、「よく頑張ったね」とご自身に声をかけてあげてくださいね。\n休むことも、立派なケアのひとつです。\n\n頑張りすぎのサインと、今夜できる自分いたわりをまとめました。画像をスワイプしてご覧くださいね🌙\n\nつらい症状が続くときは、我慢せず婦人科などの医療機関にもご相談ください。\n\nSalon de mocoでは、メディセルの筋膜ケアで、こわばったからだがふっとゆるむのを感じる方も多くいらっしゃいます。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #千葉サロン #フェムケア #フェムテック #セルフケア #自分を大切に #更年期 #ゆらぎ世代 #メディセル #Medicell #筋膜ケア #大人女子 #SalondeMoco",
   "cover": {
-    "lead": "週末の朝のセルフケア",
-    "headline": "【香り】で\n心をふわっと\nほどきませんか？"
+    "lead": "師走の週末の夜に",
+    "headline": "今年も\n【頑張りすぎて】\nいませんか？"
   },
   "slides": [
     {
-      "title": "朝の【香り】習慣\n3ステップ",
+      "title": "それ、【頑張りすぎ】の\nサインかも？",
+      "numbered": false,
+      "items": [
+        "肩や腰がずっと重たい",
+        "生理周期や体調が乱れがち",
+        "寝ても疲れが抜けにくい",
+        "ささいなことで涙が出そう",
+        "「休む」ことに罪悪感がある"
+      ]
+    },
+    {
+      "title": "今夜できる\n【自分いたわり】",
       "numbered": true,
       "items": [
-        "好きな香りを1つ選ぶ（柑橘系やハーブ系など）",
-        "ハンカチやティッシュに1〜2滴たらす",
-        "鼻からゆっくり吸って、口から長く吐く×3回",
-        "今日の気分を、心の中でひと言つぶやく"
+        "スマホを置いて照明を少し落とす",
+        "温かい飲み物をゆっくり味わう",
+        "今日できたことを3つ書き出す",
+        "肩や腰に手を当てて深呼吸",
+        "「よく頑張ったね」と声に出す"
       ]
     },
     {
-      "title": "香りを楽しむ\n【やさしいコツ】",
+      "title": "覚えておいて\nほしいこと",
       "numbered": false,
       "items": [
-        "「いい香り」と感じるものが今のあなたに合う香り",
-        "精油は肌に直接つけず、少量から",
-        "苦手に感じたら、無理せずお休みしてOK",
-        "香りのお茶や柑橘の皮でも気軽に楽しめます"
-      ]
-    },
-    {
-      "title": "こんな朝に\n【おすすめ】です",
-      "numbered": false,
-      "items": [
-        "なんとなく気分が晴れない朝",
-        "生理前で、そわそわしやすい時期",
-        "ゆらぎ世代の、気持ちの波を感じる日",
-        "週末こそ、自分のための時間をつくりたい日"
+        "休むことも大切なケアのひとつ",
+        "不調は我慢せず、誰かに話してOK",
+        "つらい症状が続くときは婦人科へ",
+        "ひとりで抱えなくて大丈夫です"
       ]
     }
   ],
   "closing": {
-    "lead": "心のゆらぎも話していい",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "がんばるあなたに\n【ほっと】ひと息を"
   },
-  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint background, delicate white chamomile and lily of the valley flowers with eucalyptus leaves and soft fresh young green leaves arranged in the corners and along the left and right edges, a small glass aroma bottle and a folded soft linen handkerchief near one corner, gentle morning light, thin fine gold lines and subtle sparkles, refreshing, calm and clean atmosphere, the center is bright, airy and mostly empty light pastel space for overlaying text, no text, no letters, no numbers, no logos, no watermark",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a delicate cup of warm herbal tea and soft draped fabric near the bottom corner, thin gold lines and gentle sparkles, calm and relaxing nighttime atmosphere, cozy and restful mood, the center left bright, airy and mostly empty with pale color for overlaying a headline, clean and refined, not flashy, no people's body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261212-morning-1.jpg",
-    "posts/20261212-morning-2.jpg",
-    "posts/20261212-morning-3.jpg",
-    "posts/20261212-morning-4.jpg",
-    "posts/20261212-morning-5.jpg"
+    "posts/20261212-night-1.jpg",
+    "posts/20261212-night-2.jpg",
+    "posts/20261212-night-3.jpg",
+    "posts/20261212-night-4.jpg",
+    "posts/20261212-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18154245442570786",
-  "fb_post_id": "1411087672077869_122127053421506532"
+  "published": false
 }
