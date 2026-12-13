@@ -1,59 +1,57 @@
 {
-  "date": "2026-12-13",
-  "slot": "night",
-  "theme": "デリケートゾーンのにおいに寄り添う夜",
-  "caption": "誰にも聞けずにいた「におい」のこと、今夜はそっとお話ししませんか。\n\nデリケートゾーンのにおいが気になる…。\nそんなお悩みは、実はとても多いんです。\nでも恥ずかしさから、友人にも家族にも言えずにいる方がほとんど。\n\nにおいは、生理の前後やホルモンのゆらぎ、汗や蒸れなどで変化することがあります。\n冬はタイツや厚着で蒸れやすく、気になりやすい季節でもあるんですよ。\nですから、気になるのはあなただけではありません。大丈夫ですよ。\n\n通気性のよい下着を選ぶ、こまめに替える、洗いすぎない。\nそんな小さな工夫で、すっきり過ごせる方も多いです。\n\nいつもと違う状態が続くときや、かゆみ・痛みをともなうときは、我慢せず婦人科で相談してみてくださいね。\n\n毎日の過ごし方のヒントを画像にまとめました。\nスワイプしてご覧いただき、保存しておくと安心です🌙\n\n「こんなこと聞いていいのかな」と思うことこそ、話していいこと。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #フェムテック #デリケートゾーンケア #デリケートゾーン #女性の悩み #ゆらぎ世代 #更年期 #セルフケア #メディセル #Medicell #SalondeMoco #千葉サロン",
+  "date": "2026-12-14",
+  "slot": "morning",
+  "theme": "月曜の朝、こまめな水分で乾燥ケア",
+  "caption": "冬の朝、のどが渇いていないから…とお水を後回しにしていませんか？\n\nおはようございます。新しい1週間のはじまりですね。\n\n寒い季節は、のどの渇きを感じにくくなりがちです。\nさらに暖房の効いたお部屋は空気が乾きやすく、気づかないうちに、からだのうるおいが不足していることもあります。\n\n肌や唇のカサつき、そして人には言いにくいデリケートな部分の乾燥やかゆみ。\n「私だけかな」と感じている方も多いのですが、冬にはよくあるお悩みなんですよ。\n\nむずかしいことはなくて大丈夫。\n朝いちばんの1杯や、マイボトルを手の届く場所に置くことなど、今日からできる小さな習慣を画像にまとめました。\n画像をスワイプしてご覧くださいね🌿\n\n※かゆみや違和感が続くときは、無理をせず婦人科などの医療機関にご相談ください。\n\n内側からうるおう毎日を、一緒に育てていきましょう。\n気になることがあれば、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #乾燥ケア #冬のセルフケア #朝習慣 #水分補給 #うるおい習慣 #デリケートゾーンケア #ゆらぎ世代 #メディセル #SalondeMoco",
   "cover": {
-    "lead": "誰にも聞けなかったこと",
-    "headline": "その【におい】、\nひとりで\n悩んでいませんか？"
+    "lead": "冬の乾燥、感じていませんか",
+    "headline": "冬こそ\n【こまめな水分】\nはじめませんか"
   },
   "slides": [
     {
-      "title": "気になるのは\n【自然なこと】です",
+      "title": "冬に水分が\n不足しがちな理由",
       "numbered": false,
       "items": [
-        "生理の前後やホルモンのゆらぎで変化することも",
-        "汗や蒸れで気になりやすい日もあります",
-        "冬のタイツや厚着は蒸れやすい季節",
-        "誰にでもある、ごく自然な変化です"
+        "寒さで、のどの渇きを感じにくい",
+        "暖房の効いた室内は空気が乾燥しがち",
+        "温かい飲み物も、量は意外と少なめ",
+        "からだ全体のうるおいに関わることも"
       ]
     },
     {
-      "title": "毎日できる\n【やさしい工夫】",
-      "numbered": false,
+      "title": "朝からできる\n【うるおい習慣】",
+      "numbered": true,
       "items": [
-        "通気性のよい綿素材の下着を選ぶ",
-        "ナプキンやシートはこまめに交換する",
-        "洗いすぎず、ぬるま湯でやさしく",
-        "夜はゆったりした服で締めつけない",
-        "長時間の座りっぱなしは小休憩を"
+        "起きたらまず、コップ1杯の白湯や常温の水",
+        "マイボトルを目に入る場所に置く",
+        "一気に飲まず、ひと口ずつこまめに",
+        "通勤や家事の区切りを飲むタイミングに",
+        "温かいお茶やスープも上手に取り入れる"
       ]
     },
     {
-      "title": "こんなときは\n【婦人科】へ相談を",
+      "title": "こんなサインは\n【うるおい不足】かも",
       "numbered": false,
       "items": [
-        "いつもと違うにおいが続くとき",
-        "かゆみや痛みをともなうとき",
-        "色や量の変化が気になるとき",
-        "相談することは恥ずかしくありません"
+        "唇やかかとのカサつき",
+        "洗顔後の肌のつっぱり感",
+        "デリケートな部分の乾燥やかゆみ",
+        "なんとなく、からだが重だるい"
       ]
     }
   ],
   "closing": {
-    "lead": "恥ずかしくないですよ",
-    "headline": "ひとりで抱えず\n【お気軽に】\nご相談ください"
+    "lead": "内側からうるおう毎日を",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor-style lavender sprigs, wisteria and lilac flowers gently placed in the corners and along the left and right edges, delicate thin gold lines and soft subtle sparkles, calm relaxing nighttime atmosphere, a touch of airy sheer fabric, clean and gentle mood, center area bright, soft and mostly empty with plenty of light pale space for overlaying text, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Soft watercolor background in pale pastel green to mint tones, fresh and elegant feminine design for adult women. Delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and young green sprigs arranged in the corners and along the left and right edges, a clear glass of water and a small glass bottle subtly placed near one corner, morning light softly glowing. Thin gold lines and gentle sparkles as accents. The center is bright, airy, and mostly empty with a light pale color for overlaying text later. Clean, calm, refined atmosphere. No people's bodies shown. No text, no letters, no numbers, no logos.",
+  "palette": "morning",
   "images": [
-    "posts/20261213-night-1.jpg",
-    "posts/20261213-night-2.jpg",
-    "posts/20261213-night-3.jpg",
-    "posts/20261213-night-4.jpg",
-    "posts/20261213-night-5.jpg"
+    "posts/20261214-morning-1.jpg",
+    "posts/20261214-morning-2.jpg",
+    "posts/20261214-morning-3.jpg",
+    "posts/20261214-morning-4.jpg",
+    "posts/20261214-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18048683081841859",
-  "fb_post_id": "1411087672077869_122127362889506532"
+  "published": false
 }
