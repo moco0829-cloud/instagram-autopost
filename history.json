@@ -1655,5 +1655,19 @@
     ],
     "media_id": "18048683081841859",
     "fb_post_id": "1411087672077869_122127362889506532"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "morning",
+    "theme": "月曜の朝、こまめな水分で乾燥ケア",
+    "images": [
+      "posts/20261214-morning-1.jpg",
+      "posts/20261214-morning-2.jpg",
+      "posts/20261214-morning-3.jpg",
+      "posts/20261214-morning-4.jpg",
+      "posts/20261214-morning-5.jpg"
+    ],
+    "media_id": "18096467393241127",
+    "fb_post_id": "1411087672077869_122127507453506532"
   }
 ]
