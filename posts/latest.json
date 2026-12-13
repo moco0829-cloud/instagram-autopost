@@ -1,48 +1,57 @@
 {
   "date": "2026-12-13",
-  "slot": "morning",
-  "theme": "日曜の朝、表情ほぐしで笑顔習慣",
-  "caption": "鏡の中の自分の笑顔、最近ちゃんと見ていますか？\n\n師走は気づかないうちに、表情までこわばりがち。\n歯をくいしばっていたり、口角が下がっていたり…\nそれだけ毎日がんばっている証拠ですね。\n\n今日は日曜日。\n朝の1分だけ、お顔をやさしくほぐす時間をつくってみませんか？\n\n手のひらで頬を温めて、くるくるとほぐし、最後に鏡の自分へ「おはよう」と微笑むだけ。\nお顔がふっとゆるむと、気持ちまで軽くなるのを感じる方も多いんですよ🌿\n\n手順と続けるコツは、画像をスワイプしてご覧くださいね。\n保存しておくと、洗顔や歯みがきのついでに見返せます。\n\nSalon de moco では、Medicell（メディセル）を使った筋膜ケアで、からだのこわばりやめぐりのお悩みにも寄り添っています。\n\n笑顔が増える毎日のために。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #朝習慣 #表情ケア #笑顔習慣 #メディセル #筋膜ケア #大人の女性 #ゆらぎ世代 #千葉サロン",
+  "slot": "night",
+  "theme": "デリケートゾーンのにおいに寄り添う夜",
+  "caption": "誰にも聞けずにいた「におい」のこと、今夜はそっとお話ししませんか。\n\nデリケートゾーンのにおいが気になる…。\nそんなお悩みは、実はとても多いんです。\nでも恥ずかしさから、友人にも家族にも言えずにいる方がほとんど。\n\nにおいは、生理の前後やホルモンのゆらぎ、汗や蒸れなどで変化することがあります。\n冬はタイツや厚着で蒸れやすく、気になりやすい季節でもあるんですよ。\nですから、気になるのはあなただけではありません。大丈夫ですよ。\n\n通気性のよい下着を選ぶ、こまめに替える、洗いすぎない。\nそんな小さな工夫で、すっきり過ごせる方も多いです。\n\nいつもと違う状態が続くときや、かゆみ・痛みをともなうときは、我慢せず婦人科で相談してみてくださいね。\n\n毎日の過ごし方のヒントを画像にまとめました。\nスワイプしてご覧いただき、保存しておくと安心です🌙\n\n「こんなこと聞いていいのかな」と思うことこそ、話していいこと。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #フェムテック #デリケートゾーンケア #デリケートゾーン #女性の悩み #ゆらぎ世代 #更年期 #セルフケア #メディセル #Medicell #SalondeMoco #千葉サロン",
   "cover": {
-    "lead": "日曜の朝、1分だけ",
-    "headline": "鏡の中の\n【笑顔】、\n最近見ましたか？"
+    "lead": "誰にも聞けなかったこと",
+    "headline": "その【におい】、\nひとりで\n悩んでいませんか？"
   },
   "slides": [
     {
-      "title": "朝1分の\n【表情ほぐし】",
-      "numbered": true,
+      "title": "気になるのは\n【自然なこと】です",
+      "numbered": false,
       "items": [
-        "手のひらをこすって温め、頬をそっと包む",
-        "頬骨の下を指の腹でくるくるとほぐす",
-        "口を閉じ、舌で歯ぐきの外側をゆっくり一周",
-        "「い」の口で口角を上げ、5秒キープ",
-        "鏡の自分に「おはよう」と微笑む"
+        "生理の前後やホルモンのゆらぎで変化することも",
+        "汗や蒸れで気になりやすい日もあります",
+        "冬のタイツや厚着は蒸れやすい季節",
+        "誰にでもある、ごく自然な変化です"
       ]
     },
     {
-      "title": "続けるための\n【小さなコツ】",
+      "title": "毎日できる\n【やさしい工夫】",
       "numbered": false,
       "items": [
-        "強くこすらず、なでるくらいの力加減で",
-        "乾燥する冬は、保湿のあとに行うと安心",
-        "洗顔や歯みがきの「ついで」に組み込む",
-        "疲れた日は、微笑むだけでも十分です"
+        "通気性のよい綿素材の下着を選ぶ",
+        "ナプキンやシートはこまめに交換する",
+        "洗いすぎず、ぬるま湯でやさしく",
+        "夜はゆったりした服で締めつけない",
+        "長時間の座りっぱなしは小休憩を"
+      ]
+    },
+    {
+      "title": "こんなときは\n【婦人科】へ相談を",
+      "numbered": false,
+      "items": [
+        "いつもと違うにおいが続くとき",
+        "かゆみや痛みをともなうとき",
+        "色や量の変化が気になるとき",
+        "相談することは恥ずかしくありません"
       ]
     }
   ],
   "closing": {
-    "lead": "笑顔が増える毎日へ",
-    "headline": "ひとりで\n抱えず\n【ご相談】くださいね"
+    "lead": "恥ずかしくないですよ",
+    "headline": "ひとりで抱えず\n【お気軽に】\nご相談ください"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale pastel green to mint watercolor background, delicate white chamomile and lily of the valley flowers with eucalyptus and soft young green leaves painted in watercolor style, placed only in the corners and along the left and right edges, thin gold lines and gentle sparkles, fresh and refined morning atmosphere, a small hand mirror with soft morning light reflected near one corner, center left bright, airy and mostly empty with lots of light negative space for overlaying text, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor-style lavender sprigs, wisteria and lilac flowers gently placed in the corners and along the left and right edges, delicate thin gold lines and soft subtle sparkles, calm relaxing nighttime atmosphere, a touch of airy sheer fabric, clean and gentle mood, center area bright, soft and mostly empty with plenty of light pale space for overlaying text, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261213-morning-1.jpg",
-    "posts/20261213-morning-2.jpg",
-    "posts/20261213-morning-3.jpg",
-    "posts/20261213-morning-4.jpg"
+    "posts/20261213-night-1.jpg",
+    "posts/20261213-night-2.jpg",
+    "posts/20261213-night-3.jpg",
+    "posts/20261213-night-4.jpg",
+    "posts/20261213-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18070423097795664",
-  "fb_post_id": "1411087672077869_122127278547506532"
+  "published": false
 }
