@@ -1,59 +1,56 @@
 {
   "date": "2026-12-14",
-  "slot": "morning",
-  "theme": "月曜の朝、こまめな水分で乾燥ケア",
-  "caption": "冬の朝、のどが渇いていないから…とお水を後回しにしていませんか？\n\nおはようございます。新しい1週間のはじまりですね。\n\n寒い季節は、のどの渇きを感じにくくなりがちです。\nさらに暖房の効いたお部屋は空気が乾きやすく、気づかないうちに、からだのうるおいが不足していることもあります。\n\n肌や唇のカサつき、そして人には言いにくいデリケートな部分の乾燥やかゆみ。\n「私だけかな」と感じている方も多いのですが、冬にはよくあるお悩みなんですよ。\n\nむずかしいことはなくて大丈夫。\n朝いちばんの1杯や、マイボトルを手の届く場所に置くことなど、今日からできる小さな習慣を画像にまとめました。\n画像をスワイプしてご覧くださいね🌿\n\n※かゆみや違和感が続くときは、無理をせず婦人科などの医療機関にご相談ください。\n\n内側からうるおう毎日を、一緒に育てていきましょう。\n気になることがあれば、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #乾燥ケア #冬のセルフケア #朝習慣 #水分補給 #うるおい習慣 #デリケートゾーンケア #ゆらぎ世代 #メディセル #SalondeMoco",
+  "slot": "night",
+  "theme": "冬の夜、食いしばりをゆるめる",
+  "caption": "気づくと、奥歯をぐっと噛みしめていませんか？\n\n月曜日、一日おつかれさまでした。\n寒さで体に力が入りやすい冬や、年末に向けて気持ちが張りつめるこの時期は、無意識のうちに「食いしばり」をしている方が多いのです。\n\n朝起きたときにあごがこわばっていたり、肩や首、こめかみがなんとなく重かったり。\nそれは、がんばっているあなたの体からの小さなサインかもしれません。\n\n今夜は、寝る前に数分だけ、あごまわりをやさしくゆるめる時間をつくってみませんか。\nセルフチェックと、おやすみ前のかんたん習慣を画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、思い出したときにすぐ試せます。\n\nあごや首、肩はつながっているので、こわばりが重なると全身が緊張しがちです。\n当サロンのメディセル（Medicell）の筋膜ケアでも、首や肩まわりがふっと軽く感じる方も多いですよ。\n\nなお、あごの痛みや口の開けにくさが続くときは、歯科などの専門家へご相談くださいね。\n\n力を抜くことも、立派なセルフケア。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #フェムケア #食いしばり #あごのこわばり #肩こりケア #セルフケア #夜のリラックス #メディセル #Medicell #筋膜ケア #ゆらぎ世代 #自分をいたわる時間 #Salondemoco",
   "cover": {
-    "lead": "冬の乾燥、感じていませんか",
-    "headline": "冬こそ\n【こまめな水分】\nはじめませんか"
+    "lead": "月曜の夜、ひと息ついて",
+    "headline": "気づけば\n【食いしばって】\nいませんか？"
   },
   "slides": [
     {
-      "title": "冬に水分が\n不足しがちな理由",
+      "title": "食いしばりサイン\n【チェック】",
       "numbered": false,
       "items": [
-        "寒さで、のどの渇きを感じにくい",
-        "暖房の効いた室内は空気が乾燥しがち",
-        "温かい飲み物も、量は意外と少なめ",
-        "からだ全体のうるおいに関わることも"
+        "朝起きると、あごや頬がこわばっている",
+        "気づくと上下の歯が触れ合っている",
+        "肩や首、こめかみが重く感じやすい",
+        "集中しているとき、息を止めがち"
       ]
     },
     {
-      "title": "朝からできる\n【うるおい習慣】",
+      "title": "寝る前の\n【あごゆるめ】習慣",
       "numbered": true,
       "items": [
-        "起きたらまず、コップ1杯の白湯や常温の水",
-        "マイボトルを目に入る場所に置く",
-        "一気に飲まず、ひと口ずつこまめに",
-        "通勤や家事の区切りを飲むタイミングに",
-        "温かいお茶やスープも上手に取り入れる"
+        "唇は閉じたまま、上下の歯をそっと離す",
+        "頬骨の下を指の腹でやさしくくるくるほぐす",
+        "耳の前を温かい手のひらで包み、じんわり温める",
+        "口を軽く開け、鼻からゆっくり3回深呼吸"
       ]
     },
     {
-      "title": "こんなサインは\n【うるおい不足】かも",
+      "title": "ゆるめる時間を\n【守る】ために",
       "numbered": false,
       "items": [
-        "唇やかかとのカサつき",
-        "洗顔後の肌のつっぱり感",
-        "デリケートな部分の乾燥やかゆみ",
-        "なんとなく、からだが重だるい"
+        "寝る前は、スマホの画面から少し離れる",
+        "舌先は上の前歯の裏あたりにそっと置く",
+        "「今日もよく頑張った」と自分をねぎらう",
+        "あごの痛みが続くときは歯科などへ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "内側からうるおう毎日を",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "がんばるあなたへ",
+    "headline": "力を抜いて\n【大丈夫】\nですよ"
   },
-  "image_prompt": "Soft watercolor background in pale pastel green to mint tones, fresh and elegant feminine design for adult women. Delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and young green sprigs arranged in the corners and along the left and right edges, a clear glass of water and a small glass bottle subtly placed near one corner, morning light softly glowing. Thin gold lines and gentle sparkles as accents. The center is bright, airy, and mostly empty with a light pale color for overlaying text later. Clean, calm, refined atmosphere. No people's bodies shown. No text, no letters, no numbers, no logos.",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, delicate watercolor lavender sprigs, wisteria and lilac flowers placed only in the corners and along the left and right edges, a soft draped lilac silk fabric, a small warm candle glow suggesting a calm relaxing night, thin fine gold lines and gentle sparkles, the center left bright, airy and mostly empty with pale soft color for overlaying text, calm, clean and refined atmosphere, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261214-morning-1.jpg",
-    "posts/20261214-morning-2.jpg",
-    "posts/20261214-morning-3.jpg",
-    "posts/20261214-morning-4.jpg",
-    "posts/20261214-morning-5.jpg"
+    "posts/20261214-night-1.jpg",
+    "posts/20261214-night-2.jpg",
+    "posts/20261214-night-3.jpg",
+    "posts/20261214-night-4.jpg",
+    "posts/20261214-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18096467393241127",
-  "fb_post_id": "1411087672077869_122127507453506532"
+  "published": false
 }
