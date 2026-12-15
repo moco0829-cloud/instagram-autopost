@@ -1,59 +1,55 @@
 {
-  "date": "2026-12-15",
-  "slot": "night",
-  "theme": "夜中のトイレで目覚める悩みに寄り添う夜",
-  "caption": "夜中にトイレで目が覚めて、そのまま眠れなくなること、ありませんか？\n\n寒さが増すこの季節、\n「夜に何度もトイレに起きてしまう」というお声をよく耳にします。\n\nなんとなく人に言いづらくて、\n「年齢のせいかな」とひとりで抱えている方も多いのではないでしょうか。\n\nでも大丈夫ですよ。\nこれは多くの女性が感じている、ごく身近な悩みのひとつです。\n\n冬はからだが冷えやすく、汗をかきにくいぶん、トイレが近く感じやすい季節。\n寝る前の過ごし方を少し見直すだけで、夜がおだやかになったと感じる方も多いんです。\n\n今夜からできるちいさな工夫をまとめました。\n画像をスワイプしてご覧くださいね。\n\nなお、回数が多い日が続いたり、痛みや違和感があるときは、無理をせず婦人科や泌尿器科などの医療機関に相談してみてくださいね。\n\n「恥ずかしい」と思わなくて大丈夫。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #フェムケア #女性の悩み #夜間のトイレ #ゆらぎ世代 #更年期ケア #骨盤底筋 #冷えケア #メディセル #筋膜ケア #自分をいたわる時間 #千葉サロン",
+  "date": "2026-12-16",
+  "slot": "morning",
+  "theme": "水曜の朝、着替え前の1分保湿習慣",
+  "caption": "冬になると、なんだか肌がムズムズする…そんな朝はありませんか？\n\nおはようございます。Salon de mocoです。\n週の真ん中、水曜日ですね。\n\n空気が乾く冬は、すねやひじ、背中などの乾燥やかゆみに悩む方がとても多い季節です。\n「わざわざ言うほどでもないし…」と、がまんしている方も多いのではないでしょうか。\n\nでも大丈夫ですよ。\n肌のかゆみも、立派な「ケアしていいこと」です。\n\n今日からできるのは、着替え前のたった1分の保湿。\n手のひらで保湿剤を温めて、こすらず包むようになじませるだけで、朝のムズムズがやわらぐと感じる方も多いんです🌿\n\nやり方と、乾燥をためないひと工夫を画像にまとめました。\nスワイプしてご覧くださいね。\n保存しておくと、明日の朝にも見返せますよ。\n\nなお、かゆみで眠れない日が続く、赤みが広がるなどのときは、無理せず皮膚科などの医療機関にご相談ください。\n\nからだのめぐりを整えることも、内側からの潤いを支えるひとつ。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #乾燥肌ケア #冬のかゆみ #保湿習慣 #朝習慣 #セルフケア #ゆらぎ世代 #メディセル #Medicell #大人女子 #SalondeMoco",
   "cover": {
-    "lead": "ひとりで悩んでいませんか",
-    "headline": "夜中の【トイレ】で\n目が覚めて\nいませんか？"
+    "lead": "週の真ん中、水曜の朝に",
+    "headline": "冬の【かゆみ】、\nがまん\nしていませんか？"
   },
   "slides": [
     {
-      "title": "こんなこと\n【ありませんか？】",
-      "numbered": false,
-      "items": [
-        "夜中に1回以上トイレで目が覚める",
-        "起きたあと、なかなか寝つけない",
-        "冬になるとトイレが近く感じる",
-        "足先が冷えたまま布団に入っている"
-      ]
-    },
-    {
-      "title": "今夜からできる\n【ちいさな工夫】",
+      "title": "着替え前の\n【1分保湿】",
       "numbered": true,
       "items": [
-        "水分は日中にこまめに、寝る前は少しずつ",
-        "夕方以降はカフェインを控えめに",
-        "寝る前にトイレをすませておく",
-        "レッグウォーマーで足元を温める",
-        "おなかと腰をブランケットで包む"
+        "保湿剤を手のひらで温めてから",
+        "すね・ひじ・ひざなど乾きやすい所から",
+        "こすらず、手で包むように押さえる",
+        "なじんだら、ゆっくり服を着る"
       ]
     },
     {
-      "title": "安心して\n【眠るために】",
+      "title": "乾燥をためない\n【朝のひと工夫】",
       "numbered": false,
       "items": [
-        "深呼吸で骨盤まわりをやさしくゆるめる",
-        "「また起きるかも」と気にしすぎない",
-        "続くときは医療機関に相談を",
-        "話していい悩みです。ひとりで抱えないで"
+        "洗顔や手洗いはぬるめのお湯で",
+        "肌に触れる下着はやわらかな素材に",
+        "加湿器や濡れタオルで潤いをキープ",
+        "かゆい時はかかず、そっと押さえて"
+      ]
+    },
+    {
+      "title": "こんな時は\n【無理せず相談】",
+      "numbered": false,
+      "items": [
+        "かゆみで眠れない日が続く",
+        "赤みや湿疹が広がってきた",
+        "迷ったら皮膚科などの医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "今夜もおつかれさまでした",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "肌の悩みも話していいこと",
+    "headline": "ひとりで抱えず\n【お気軽に】\nご相談くださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft folded blanket and a warm cup of herbal tea at the edge suggesting a calm cozy night, thin delicate gold lines and gentle sparkles, relaxing nighttime atmosphere, the center is bright, airy and mostly empty pale color with plenty of space for text, clean, calm, refined, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine watercolor background for a winter morning skincare post, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the corners and along the left and right edges, a small glass jar of moisturizing cream and a soft white cotton towel near the bottom corner, thin gold lines and gentle sparkles, morning light, fresh, clean and refined design for adult women, large bright empty space in the center with very light color for overlaying text, no people's bare skin, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261215-night-1.jpg",
-    "posts/20261215-night-2.jpg",
-    "posts/20261215-night-3.jpg",
-    "posts/20261215-night-4.jpg",
-    "posts/20261215-night-5.jpg"
+    "posts/20261216-morning-1.jpg",
+    "posts/20261216-morning-2.jpg",
+    "posts/20261216-morning-3.jpg",
+    "posts/20261216-morning-4.jpg",
+    "posts/20261216-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18139851593495210",
-  "fb_post_id": "1411087672077869_122127826839506532"
+  "published": false
 }
