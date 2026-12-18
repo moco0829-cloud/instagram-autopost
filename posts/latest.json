@@ -1,59 +1,57 @@
 {
   "date": "2026-12-18",
-  "slot": "morning",
-  "theme": "金曜の朝、歯みがき中のかかと上げ",
-  "caption": "歯みがきの2分間、ただ立っているだけになっていませんか？\n\nおはようございます。\n今週もがんばった金曜の朝ですね。\n\n冬の朝は、足先が冷えて目覚めたり、脚がなんとなく重く感じたりしやすい季節。\nふくらはぎは「第二の心臓」とも呼ばれ、動かすことで下半身のめぐりをサポートしてくれる場所です。\n\nそこでおすすめなのが、歯みがき中の「ながらかかと上げ」。\n洗面台に手を添えて、ゆっくり上げて、静かに下ろすだけ。\n特別な時間をつくらなくても、毎朝の習慣にそっと重ねられます。\n\nおなかと骨盤底を軽く引き上げる意識を添えると、姿勢もすっと整う感覚を味わえますよ。\nふらつく日は無理をせず、できる範囲で大丈夫です🌿\n\nやり方とコツは、画像をスワイプしてご覧くださいね。\n保存しておくと、明日の朝にも思い出せます。\n\nSalon de mocoでは、Medicell（メディセル）による筋膜ケアで、冷えや脚の重さなどのお悩みに寄り添っています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #メディセル #筋膜ケア #朝習慣 #ながらケア #かかと上げ #冷え対策 #むくみケア #セルフケア #大人女子 #SalondeMoco",
+  "slot": "night",
+  "theme": "金曜の夜、からだ日記で自分を知る",
+  "caption": "今週のあなたのからだ、どんな声を出していましたか？\n\n師走の金曜日、1週間おつかれさまでした。\n忙しい毎日の中では、冷えや肩の重さ、気分の波があっても「まあいいか」と流してしまいがちですよね。\n\nそこで今夜おすすめしたいのが、寝る前の数分でできる「からだ日記」です。\n生理の日や眠りの深さ、気分の波、冷えやむくみなどを、ほんの1行メモするだけ。\n完璧に書かなくて大丈夫ですよ。〇や△の記号だけでも十分です。\n\n続けていくと「生理前はこの時期に疲れやすいんだな」と自分のリズムに気づけたり、「私だけじゃないかも」と少し気持ちが軽くなったりする方も多いんです。\n婦人科で症状を伝えるときにも、心強い手がかりになりますよ。\n\n記録する項目と続けるコツを画像にまとめました。\nスワイプしてご覧いただき、保存して今夜から試してみてくださいね🌙\n\n気づいたことやモヤモヤは、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #フェムケア #フェムテック #からだ日記 #セルフケア #自分をいたわる #更年期 #PMS #ゆらぎ世代 #メディセル #Medicell #筋膜ケア #Salondemoco",
   "cover": {
-    "lead": "金曜の朝の小さな習慣",
-    "headline": "歯みがき中に\n【かかと上げ】\nしてみませんか？"
+    "lead": "金曜の夜、ひと息つく前に",
+    "headline": "今週のあなた、\n【からだの声】を\n聞けましたか？"
   },
   "slides": [
     {
-      "title": "【ながらかかと上げ】\nのやり方",
-      "numbered": true,
+      "title": "1週間を振り返る\n【からだ日記】の項目",
+      "numbered": false,
       "items": [
-        "洗面台に軽く手を添えて立つ",
-        "足は腰幅に開き、つま先は正面へ",
-        "2秒かけてゆっくりかかとを上げる",
-        "2秒かけて静かにかかとを下ろす",
-        "歯みがきの間、無理のない回数で"
+        "生理の日や周期のメモ",
+        "眠りの深さ・目覚めの気分",
+        "イライラや落ち込みなど気分の波",
+        "冷え・むくみ・肩や腰の重さ",
+        "頑張った自分へのひと言"
       ]
     },
     {
-      "title": "こんな朝に\n【おすすめ】です",
+      "title": "無理なく続ける\n【やさしいコツ】",
       "numbered": false,
       "items": [
-        "足先が冷えて目覚めた朝",
-        "脚がなんとなく重だるい朝",
-        "座りっぱなしの日が続くとき",
-        "ストレッチの時間がとれない朝"
+        "1行だけでもOK、完璧を目指さない",
+        "寝る前のスマホメモや手帳で気軽に",
+        "〇△×など記号で書くだけでも十分",
+        "書けない日があっても大丈夫"
       ]
     },
     {
-      "title": "心地よく続ける\n【3つのコツ】",
+      "title": "記録が\n【教えてくれること】",
       "numbered": false,
       "items": [
-        "呼吸は止めず、ゆったりと続ける",
-        "おなかと骨盤底を軽く引き上げる意識で",
-        "ふらつく日は壁や手すりを頼りに",
-        "回数より「毎朝少しずつ」を大切に"
+        "不調のリズムに気づき、予定を立てやすく",
+        "「私だけ？」の不安が少しやわらぐ",
+        "婦人科で症状を伝えるときの手がかりに",
+        "サロンでのご相談もスムーズに"
       ]
     }
   ],
   "closing": {
-    "lead": "小さな習慣を一緒に",
-    "headline": "からだの声、\n【気軽に】\n聞かせてくださいね"
+    "lead": "知ることは、いたわること",
+    "headline": "気づいたこと、\n【気軽に】\nお話しくださいね"
   },
-  "image_prompt": "Elegant feminine watercolor background for a morning self-care post, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the four corners and along the left and right edges, thin fine gold lines and gentle sparkles, soft morning light, fresh, clean and refined design for adult women, the center is bright, airy and mostly empty with plenty of light pastel space for overlaying a headline, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a small closed linen notebook and a cup of herbal tea softly painted near one corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime mood, the center left bright, airy and mostly empty with very pale color for overlaying a headline, clean and refined, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261218-morning-1.jpg",
-    "posts/20261218-morning-2.jpg",
-    "posts/20261218-morning-3.jpg",
-    "posts/20261218-morning-4.jpg",
-    "posts/20261218-morning-5.jpg"
+    "posts/20261218-night-1.jpg",
+    "posts/20261218-night-2.jpg",
+    "posts/20261218-night-3.jpg",
+    "posts/20261218-night-4.jpg",
+    "posts/20261218-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18129996998515823",
-  "fb_post_id": "1411087672077869_122128403787506532"
+  "published": false
 }
