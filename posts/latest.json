@@ -1,59 +1,56 @@
 {
-  "date": "2026-12-18",
-  "slot": "night",
-  "theme": "金曜の夜、からだ日記で自分を知る",
-  "caption": "今週のあなたのからだ、どんな声を出していましたか？\n\n師走の金曜日、1週間おつかれさまでした。\n忙しい毎日の中では、冷えや肩の重さ、気分の波があっても「まあいいか」と流してしまいがちですよね。\n\nそこで今夜おすすめしたいのが、寝る前の数分でできる「からだ日記」です。\n生理の日や眠りの深さ、気分の波、冷えやむくみなどを、ほんの1行メモするだけ。\n完璧に書かなくて大丈夫ですよ。〇や△の記号だけでも十分です。\n\n続けていくと「生理前はこの時期に疲れやすいんだな」と自分のリズムに気づけたり、「私だけじゃないかも」と少し気持ちが軽くなったりする方も多いんです。\n婦人科で症状を伝えるときにも、心強い手がかりになりますよ。\n\n記録する項目と続けるコツを画像にまとめました。\nスワイプしてご覧いただき、保存して今夜から試してみてくださいね🌙\n\n気づいたことやモヤモヤは、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #フェムケア #フェムテック #からだ日記 #セルフケア #自分をいたわる #更年期 #PMS #ゆらぎ世代 #メディセル #Medicell #筋膜ケア #Salondemoco",
+  "date": "2026-12-19",
+  "slot": "morning",
+  "theme": "週末の朝、猫のびで背中と腰ほぐし",
+  "caption": "起きた瞬間、背中や腰が「かたいな」と感じること、ありませんか？\n\n寒い季節は、無意識にからだを丸めて縮こまりがち。\n眠っている間も同じ姿勢が続くので、朝は背中や腰まわりがこわばりやすいのです。\n\nそんな週末の朝におすすめなのが、ベッドや床の上でできる「猫のび」。\n呼吸に合わせて背中を丸めたり、胸をひらいたりするだけのシンプルな動きです。\n\n背骨まわりがゆるむと、腰の重さがふっと軽く感じる方も多いですよ。\n生理前の下腹のずっしり感が気になる日にも、やさしく取り入れてみてくださいね。\n\nやり方と続けるコツは、画像をスワイプしてご覧ください🌿\n\nがんばらなくて大丈夫。気持ちいいと感じる範囲で、今日の自分をいたわってあげましょう。\n\n当サロンでは、メディセル（Medicell）による筋膜ケアで、こわばりやめぐりのお悩みに寄り添っています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #メディセル #筋膜ケア #朝ストレッチ #猫のびストレッチ #腰の重さ #冷え対策 #セルフケア #大人女子 #SalondeMoco",
   "cover": {
-    "lead": "金曜の夜、ひと息つく前に",
-    "headline": "今週のあなた、\n【からだの声】を\n聞けましたか？"
+    "lead": "週末の朝にゆったりと",
+    "headline": "起きたら\n【猫のび】で\n背中ほぐし"
   },
   "slides": [
     {
-      "title": "1週間を振り返る\n【からだ日記】の項目",
-      "numbered": false,
+      "title": "猫のびの\n【やり方】",
+      "numbered": true,
       "items": [
-        "生理の日や周期のメモ",
-        "眠りの深さ・目覚めの気分",
-        "イライラや落ち込みなど気分の波",
-        "冷え・むくみ・肩や腰の重さ",
-        "頑張った自分へのひと言"
+        "四つんばいで、手は肩の下・ひざは腰の下に",
+        "息を吐きながら背中を丸め、おへそをのぞく",
+        "息を吸いながら胸をひらき、目線を少し前へ",
+        "呼吸に合わせて、ゆっくり5回ほどくり返す"
       ]
     },
     {
-      "title": "無理なく続ける\n【やさしいコツ】",
+      "title": "心地よく続ける\n【ポイント】",
       "numbered": false,
       "items": [
-        "1行だけでもOK、完璧を目指さない",
-        "寝る前のスマホメモや手帳で気軽に",
-        "〇△×など記号で書くだけでも十分",
-        "書けない日があっても大丈夫"
+        "痛みが出ない範囲で、小さな動きから",
+        "床がかたいときは、ひざ下にタオルを",
+        "反らせすぎず、背骨をなでるイメージで",
+        "つらい日は、お休みしても大丈夫"
       ]
     },
     {
-      "title": "記録が\n【教えてくれること】",
+      "title": "こんな朝に\n【おすすめ】",
       "numbered": false,
       "items": [
-        "不調のリズムに気づき、予定を立てやすく",
-        "「私だけ？」の不安が少しやわらぐ",
-        "婦人科で症状を伝えるときの手がかりに",
-        "サロンでのご相談もスムーズに"
+        "起きたとき、腰が重く感じる",
+        "背中がかたく、伸びをしたくなる",
+        "寒さでからだが縮こまっている",
+        "生理前で、下腹がずっしりする"
       ]
     }
   ],
   "closing": {
-    "lead": "知ることは、いたわること",
-    "headline": "気づいたこと、\n【気軽に】\nお話しくださいね"
+    "lead": "がんばらなくて大丈夫",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a small closed linen notebook and a cup of herbal tea softly painted near one corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime mood, the center left bright, airy and mostly empty with very pale color for overlaying a headline, clean and refined, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale pastel green to mint color background, watercolor style white chamomile and lily of the valley small flowers with eucalyptus and soft young green leaves arranged in the four corners and along the left and right edges, thin delicate gold lines and gentle sparkles, soft morning light feeling, fresh and calm weekend morning atmosphere, the center is bright, light and mostly empty with plenty of space for text overlay, clean and refined, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261218-night-1.jpg",
-    "posts/20261218-night-2.jpg",
-    "posts/20261218-night-3.jpg",
-    "posts/20261218-night-4.jpg",
-    "posts/20261218-night-5.jpg"
+    "posts/20261219-morning-1.jpg",
+    "posts/20261219-morning-2.jpg",
+    "posts/20261219-morning-3.jpg",
+    "posts/20261219-morning-4.jpg",
+    "posts/20261219-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "17915678232310924",
-  "fb_post_id": "1411087672077869_122128502589506532"
+  "published": false
 }
