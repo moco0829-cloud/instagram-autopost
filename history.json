@@ -1794,5 +1794,19 @@
     ],
     "media_id": "17915678232310924",
     "fb_post_id": "1411087672077869_122128502589506532"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "theme": "週末の朝、猫のびで背中と腰ほぐし",
+    "images": [
+      "posts/20261219-morning-1.jpg",
+      "posts/20261219-morning-2.jpg",
+      "posts/20261219-morning-3.jpg",
+      "posts/20261219-morning-4.jpg",
+      "posts/20261219-morning-5.jpg"
+    ],
+    "media_id": "18137990743705352",
+    "fb_post_id": "1411087672077869_122128622349506532"
   }
 ]
