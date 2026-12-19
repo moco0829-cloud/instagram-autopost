@@ -1,58 +1,58 @@
 {
   "date": "2026-12-19",
-  "slot": "morning",
-  "theme": "週末の朝、猫のびで背中と腰ほぐし",
-  "caption": "起きた瞬間、背中や腰が「かたいな」と感じること、ありませんか？\n\n寒い季節は、無意識にからだを丸めて縮こまりがち。\n眠っている間も同じ姿勢が続くので、朝は背中や腰まわりがこわばりやすいのです。\n\nそんな週末の朝におすすめなのが、ベッドや床の上でできる「猫のび」。\n呼吸に合わせて背中を丸めたり、胸をひらいたりするだけのシンプルな動きです。\n\n背骨まわりがゆるむと、腰の重さがふっと軽く感じる方も多いですよ。\n生理前の下腹のずっしり感が気になる日にも、やさしく取り入れてみてくださいね。\n\nやり方と続けるコツは、画像をスワイプしてご覧ください🌿\n\nがんばらなくて大丈夫。気持ちいいと感じる範囲で、今日の自分をいたわってあげましょう。\n\n当サロンでは、メディセル（Medicell）による筋膜ケアで、こわばりやめぐりのお悩みに寄り添っています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #メディセル #筋膜ケア #朝ストレッチ #猫のびストレッチ #腰の重さ #冷え対策 #セルフケア #大人女子 #SalondeMoco",
+  "slot": "night",
+  "theme": "週末の夜、お腹を温めて冷えをいたわる",
+  "caption": "お腹に手を当てたとき、ひんやりしていませんか？\n\n師走の一週間、本当におつかれさまでした。\n寒さが深まるこの時期は、気づかないうちにお腹や腰まわりが冷えやすくなります。\n\n「生理のとき下腹部が重い」\n「腰がだるくて、こわばりやすい」\nそんなつらさを感じている方も、実は多いんですよ。\n決してあなただけではありません。\n\n今夜は、おうちでできる「お腹のぬくもり習慣」をご紹介します。\n手のひらでやさしくさするだけでも、ほっと心までゆるむのを感じる方も多いです。\n画像をスワイプして、ぜひ保存してご覧くださいね🌙\n\nつらい生理痛や痛みが続くときは、我慢せず婦人科など医療機関にご相談くださいね。\n\nSalon de mocoでは、Medicell（メディセル）の筋膜ケアで、こわばりをゆるめてめぐりを整えるお手伝いをしています。\n冷えのお悩みも、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #冷え対策 #温活 #生理痛 #腰の重さ #メディセル #Medicell #筋膜ケア #セルフケア #自分をいたわる時間 #大人女子",
   "cover": {
-    "lead": "週末の朝にゆったりと",
-    "headline": "起きたら\n【猫のび】で\n背中ほぐし"
+    "lead": "週末の夜にひと休み",
+    "headline": "そのお腹、\n【冷えて】\nいませんか？"
   },
   "slides": [
     {
-      "title": "猫のびの\n【やり方】",
+      "title": "【お腹の冷え】\nこんなサインありませんか",
+      "numbered": false,
+      "items": [
+        "手を当てるとお腹がひんやりする",
+        "生理のとき下腹部が重く感じやすい",
+        "腰まわりがだるく、こわばりやすい",
+        "手足の先がいつも冷たい",
+        "冷たい飲み物をつい選んでしまう"
+      ]
+    },
+    {
+      "title": "夜のお腹\n【ぬくもり】習慣",
       "numbered": true,
       "items": [
-        "四つんばいで、手は肩の下・ひざは腰の下に",
-        "息を吐きながら背中を丸め、おへそをのぞく",
-        "息を吸いながら胸をひらき、目線を少し前へ",
-        "呼吸に合わせて、ゆっくり5回ほどくり返す"
+        "お風呂上がりは腹巻きなどで冷やさない",
+        "白湯やハーブティーをゆっくり飲む",
+        "手のひらをこすり合わせて温める",
+        "おへそのまわりを時計回りにやさしくさする",
+        "湯たんぽは腰のつけ根に。低温やけどに注意"
       ]
     },
     {
-      "title": "心地よく続ける\n【ポイント】",
+      "title": "【大切にしたい】\nこと",
       "numbered": false,
       "items": [
-        "痛みが出ない範囲で、小さな動きから",
-        "床がかたいときは、ひざ下にタオルを",
-        "反らせすぎず、背骨をなでるイメージで",
-        "つらい日は、お休みしても大丈夫"
-      ]
-    },
-    {
-      "title": "こんな朝に\n【おすすめ】",
-      "numbered": false,
-      "items": [
-        "起きたとき、腰が重く感じる",
-        "背中がかたく、伸びをしたくなる",
-        "寒さでからだが縮こまっている",
-        "生理前で、下腹がずっしりする"
+        "「気持ちいい」と感じる強さで十分です",
+        "痛みが強いときは無理にさすらないで",
+        "つらい生理痛が続くときは婦人科へ",
+        "頑張った自分をいたわる時間にしましょう"
       ]
     }
   ],
   "closing": {
-    "lead": "がんばらなくて大丈夫",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "冷えのお悩みも\n【お気軽に】\nご相談ください"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale pastel green to mint color background, watercolor style white chamomile and lily of the valley small flowers with eucalyptus and soft young green leaves arranged in the four corners and along the left and right edges, thin delicate gold lines and gentle sparkles, soft morning light feeling, fresh and calm weekend morning atmosphere, the center is bright, light and mostly empty with plenty of space for text overlay, clean and refined, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, delicate watercolor lavender, wisteria and lilac flowers placed in the corners and along the left and right edges, a soft knitted blanket and a warm cup of herbal tea subtly at the edge, thin gold lines and gentle sparkles, calm cozy nighttime relaxation mood, center left bright and airy with plenty of empty pale space for text overlay, clean and refined, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261219-morning-1.jpg",
-    "posts/20261219-morning-2.jpg",
-    "posts/20261219-morning-3.jpg",
-    "posts/20261219-morning-4.jpg",
-    "posts/20261219-morning-5.jpg"
+    "posts/20261219-night-1.jpg",
+    "posts/20261219-night-2.jpg",
+    "posts/20261219-night-3.jpg",
+    "posts/20261219-night-4.jpg",
+    "posts/20261219-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18137990743705352",
-  "fb_post_id": "1411087672077869_122128622349506532"
+  "published": false
 }
