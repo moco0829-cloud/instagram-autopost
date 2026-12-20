@@ -1,49 +1,57 @@
 {
   "date": "2026-12-20",
-  "slot": "morning",
-  "theme": "日曜の朝、手首足首まわしで冷えケア",
-  "caption": "朝、布団から出るのがつらい季節になりましたね。\n\n冬至も近づき、一年でいちばん朝が暗く冷える頃。\n手先や足先がひんやりして、なかなか動き出せない…という方も多いのではないでしょうか。\n\nそんな日曜の朝におすすめなのが、布団の中でできる「手首・足首くるくる」習慣です。\n\n手首や足首は、からだの末端にある大切な通り道。\nやさしく動かしてあげると、指先までぽかぽかとめぐる感覚を感じる方も多いんですよ。\n\n起き上がる前の数分で大丈夫です。\nゆっくり呼吸をしながら、気持ちいいと感じる範囲で動かしてみてくださいね。\n\nやり方とポイントは、画像をスワイプしてご覧ください。\n保存しておくと、寒い朝に見返せて便利です🌿\n\n冷えは「体質だから」とがまんしなくて大丈夫。\nSalon de mocoでは、Medicell（メディセル）による筋膜ケアで、めぐりを整えるお手伝いをしています。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #千葉県サロン #フェムケア #フェムテック #冷えケア #冷え性対策 #朝活 #セルフケア #めぐりケア #メディセル #Medicell #筋膜ケア #サロンドモコ",
+  "slot": "night",
+  "theme": "ゆらぎ世代の心の波に寄り添う夜",
+  "caption": "理由もないのに、なんだか涙が出そうになる夜はありませんか？\n\n日曜の夜、明日からの一週間を思うと、気持ちが沈んでしまう。\nイライラしたあとに、自分を責めてしまう。\nそんな心の波は、あなたの弱さではありません。\n\n女性のからだは、ホルモンのゆらぎが心にも影響しやすいもの。\n特にゆらぎ世代は、気分の浮き沈みを感じる方がとても多いんです。\nさらに年末の忙しさや冬の寒さも重なりやすい季節。\n「気のせい」と片づけず、まずは「そういう時期なんだ」と受けとめてあげてくださいね。\n\n今夜からできる、心をほどく過ごし方をまとめました。\n画像をスワイプしてご覧くださいね。\n\nからだのこわばりがゆるむと、気持ちまでふっと軽くなると感じる方も多いです。\nサロンでは、メディセルの筋膜ケアで、ゆったりと深呼吸できる時間をご用意しています。\n\nつらい日が続くときは、婦人科などの医療機関にも頼ってみてください。\n\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #フェムケア #ゆらぎ世代 #更年期 #プレ更年期 #女性の悩み #心のケア #セルフケア #自分をいたわる #メディセル #Medicell #筋膜ケア #千葉サロン",
   "cover": {
-    "lead": "冬至も近い日曜の朝に",
-    "headline": "【手首・足首】\nくるくるで\nぽかぽかに"
+    "lead": "日曜の夜に、そっと",
+    "headline": "理由のない\n【気分の落ちこみ】\nありませんか？"
   },
   "slides": [
     {
-      "title": "布団の中でできる\n【くるくる】習慣",
-      "numbered": true,
+      "title": "それ、あなたの\n【せいじゃない】",
+      "numbered": false,
       "items": [
-        "仰向けのまま、手をグーパー10回",
-        "手首をゆっくり内回し・外回し5回ずつ",
-        "足首を大きく回す。左右5回ずつ",
-        "つま先を伸ばして、手前に倒すを5回",
-        "最後に深呼吸して、ゆっくり起き上がる"
+        "女性ホルモンのゆらぎは心にも影響しやすい",
+        "涙もろさやイライラを感じる方も多い",
+        "年末の忙しさや寒さも重なりやすい時期",
+        "「気のせい」と片づけなくて大丈夫"
       ]
     },
     {
-      "title": "心地よく続ける\n【ポイント】",
+      "title": "心をほどく\n【夜の過ごし方】",
+      "numbered": true,
+      "items": [
+        "温かい飲み物を両手で包んでひと息",
+        "吐く息を長めに、ゆっくり深呼吸",
+        "今の気持ちをノートに少しだけ書き出す",
+        "明日の予定をひとつ減らしてみる",
+        "照明を落として早めにおふとんへ"
+      ]
+    },
+    {
+      "title": "ひとりで\n【抱えこまないで】",
       "numbered": false,
       "items": [
-        "痛みのない範囲で、ゆっくり大きく",
-        "呼吸は止めず、吐きながら回す",
-        "くるぶしまわりを手で包むのもおすすめ",
-        "靴下やレッグウォーマーで温かさをキープ",
-        "冷えやしびれが続くときは医療機関へ"
+        "信頼できる人に「しんどい」と言ってみる",
+        "からだがほぐれると心もゆるむと感じる方も",
+        "つらい日が続くときは婦人科などに相談を",
+        "頼ることは、自分を大切にすること"
       ]
     }
   ],
   "closing": {
-    "lead": "冷えはがまんしないで",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "がんばるあなたへ",
+    "headline": "話すだけでも\n【大丈夫】\nですよ"
   },
-  "image_prompt": "Elegant feminine watercolor background for a winter Sunday morning self-care post, soft pale pastel green to mint gradient background, delicate white chamomile and lily of the valley flowers with eucalyptus and soft young green leaves placed in the corners and along the left and right edges, a soft knitted cream blanket and warm morning light gently peeking in at one corner, thin fine gold lines and subtle gentle sparkles, fresh, calm, clean and graceful mood for adult women, the center left bright, airy and empty with plenty of light negative space for overlaying a headline, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, delicate watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a softly glowing warm cup of tea and a sheer lilac fabric drape at the edge, thin gold lines and gentle sparkles, calm cozy night atmosphere of quiet self-care and comfort, center kept bright, airy and empty with plenty of pale negative space for text overlay, clean and refined, not flashy, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261220-morning-1.jpg",
-    "posts/20261220-morning-2.jpg",
-    "posts/20261220-morning-3.jpg",
-    "posts/20261220-morning-4.jpg"
+    "posts/20261220-night-1.jpg",
+    "posts/20261220-night-2.jpg",
+    "posts/20261220-night-3.jpg",
+    "posts/20261220-night-4.jpg",
+    "posts/20261220-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18104492078416084",
-  "fb_post_id": "1411087672077869_122128823667506532"
+  "published": false
 }
