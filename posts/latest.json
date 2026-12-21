@@ -1,58 +1,57 @@
 {
   "date": "2026-12-21",
-  "slot": "morning",
-  "theme": "月曜の朝、お通じを整えるやさしい習慣",
-  "caption": "「最近、お通じがすっきりしない…」そんな朝はありませんか？\n\n寒さで体が冷えたり、年末の忙しさで生活リズムが乱れたり。\nこの時期は、おなかの調子がゆらぎやすいと感じる女性も多いんです。\n\nなかなか人には言いにくいお悩みですが、実はとても身近なこと。\n恥ずかしがらなくて大丈夫ですよ。\n\n今日は、月曜の朝から意識できる小さな習慣をまとめました。\n・起きたらコップ1杯の常温のお水\n・朝ごはんで、おなかに「おはよう」の合図\n・座ったままできる「の」の字ほぐし\n\nどれも通勤前や家事の合間にさっとできることばかり。\n画像をスワイプしてご覧くださいね🌿\n\nSalon de mocoでは、メディセル（Medicell）でおなかまわりのこわばりをやさしくゆるめ、めぐりを整える筋膜ケアを行っています。すっきり軽くなったと感じる方も多いですよ。\n\nなお、つらい状態が長く続くときは、無理をせず医療機関へご相談くださいね。\n\nひとりで抱えず、お気軽にDMでご相談ください。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #腸活 #お通じ #朝習慣 #セルフケア #冷え対策 #メディセル #Medicell #筋膜ケア #大人女子 #salondemoco",
+  "slot": "night",
+  "theme": "冬至の夜、お尻ほぐしで腰まわりケア",
+  "caption": "一年でいちばん長い夜、腰のあたりがずーんと重くありませんか？\n\n今日は冬至。\n寒さで体がこわばりやすく、師走の忙しさで座りっぱなしの時間も増えるころですね。\n\n実は、腰の重さの陰には「お尻のこわばり」が隠れていることも多いんです。\nお尻まわりの筋肉がかたくなると、骨盤まわりのめぐりが滞りやすく、腰や下腹部の重だるさにつながると感じる方も少なくありません。\n\n今夜は、お布団の上でできる「寝たままお尻ほぐし」をご紹介します。\nゆず湯などで体が温まったあとに行うと、よりじんわりとゆるむのを感じやすいですよ🌙\n\n画像をスワイプして、チェックリストと手順をご覧くださいね。\n保存しておくと、寝る前にすぐ見返せます。\n\n「腰がつらい」「生理のたびに骨盤まわりが重い」\nそんなお悩みも、話していいことです。\nサロンでは、メディセルの筋膜ケアでお尻や腰まわりのこわばりをやさしくゆるめ、めぐりを整えるお手伝いをしています。\n\nつらい痛みが続くときは、無理をせず医療機関にもご相談くださいね。\n\nひとりで抱えず、お気軽にDMでご相談ください。\n\n#成田市 #成田サロン #フェムケア #千葉フェムケア #腰の重さ #お尻ほぐし #骨盤ケア #冬至 #ゆず湯 #寝る前ストレッチ #メディセル #筋膜ケア #ゆらぎ世代 #自分をいたわる時間",
   "cover": {
-    "lead": "月曜の朝の小さな習慣",
-    "headline": "その【お通じ】の\n悩み、話して\nいいんです"
+    "lead": "一年でいちばん長い夜に",
+    "headline": "その【腰の重さ】、\nお尻から\nほどけるかも"
   },
   "slides": [
     {
-      "title": "朝の【お通じ習慣】\n4つのステップ",
-      "numbered": true,
-      "items": [
-        "起きたら常温のお水をコップ1杯",
-        "朝ごはんで、おなかに目覚めの合図を",
-        "食後はトイレタイムを5分ほど確保",
-        "行きたいときは、がまんせずに"
-      ]
-    },
-    {
-      "title": "座ったままできる\n【「の」の字ほぐし】",
-      "numbered": true,
-      "items": [
-        "手のひらをおへその周りにそっと置く",
-        "時計回りに「の」の字をやさしく描く",
-        "息を吐きながら、ゆっくり5回ほど",
-        "強く押さず、温めるような気持ちで"
-      ]
-    },
-    {
-      "title": "気負わず続ける\n【ちいさなコツ】",
+      "title": "【お尻のこわばり】\nサインチェック",
       "numbered": false,
       "items": [
-        "発酵食品や野菜を少しずつ取り入れる",
-        "便座では足台でひざを少し高く",
-        "「出なくても大丈夫」とゆったり構える",
-        "つらい状態が続くときは医療機関へ"
+        "長く座ると腰がずーんと重くなる",
+        "立ち上がるとき腰が伸びにくい",
+        "お尻がひんやり冷たく感じる",
+        "生理前後に腰まわりがつらくなる"
+      ]
+    },
+    {
+      "title": "寝たままできる\n【お尻ほぐし】",
+      "numbered": true,
+      "items": [
+        "あお向けで両ひざを立てる",
+        "右の足首を左ひざの上にのせる",
+        "左ももを両手でゆっくり胸へ引き寄せる",
+        "息を吐きながら20秒ほどキープ",
+        "反対側も同じようにほぐす"
+      ]
+    },
+    {
+      "title": "心地よく続ける\n【ポイント】",
+      "numbered": false,
+      "items": [
+        "痛くない「気持ちいい」範囲で",
+        "呼吸は止めず、吐く息を長く",
+        "ゆず湯などで温まった後がおすすめ",
+        "つらい痛みが続くときは医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "話していい悩みです",
+    "lead": "長い夜を、やさしく",
     "headline": "お気軽に\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft watercolor illustration background in pale pastel green to mint tones, fresh and elegant morning atmosphere. Delicate white small flowers such as chamomile and lily of the valley, with eucalyptus and soft young green leaves, arranged only in the corners and along the left and right edges. A clear glass of water and a small white ceramic cup softly painted near the bottom corner, gentle morning light. Thin delicate gold lines and subtle sparkles. The center is bright, airy, and mostly empty pale color for overlaying text later. Feminine, refined, clean design for adult women. No people, no body parts, no text, no letters, no numbers, no logos.",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, delicate watercolor lavender sprigs, wisteria and lilac flowers arranged only in the four corners and along the left and right edges, a few watercolor yuzu citrus accents subtly placed among the flowers to evoke a winter solstice night, thin fine gold lines and gentle soft sparkles, calm relaxing nighttime mood, the center left bright, airy and mostly empty with pale soft color for overlaying text later, clean and refined, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261221-morning-1.jpg",
-    "posts/20261221-morning-2.jpg",
-    "posts/20261221-morning-3.jpg",
-    "posts/20261221-morning-4.jpg",
-    "posts/20261221-morning-5.jpg"
+    "posts/20261221-night-1.jpg",
+    "posts/20261221-night-2.jpg",
+    "posts/20261221-night-3.jpg",
+    "posts/20261221-night-4.jpg",
+    "posts/20261221-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18073833473795438",
-  "fb_post_id": "1411087672077869_122129040411506532"
+  "published": false
 }
