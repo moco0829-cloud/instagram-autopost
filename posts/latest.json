@@ -1,58 +1,57 @@
 {
   "date": "2026-12-22",
-  "slot": "morning",
-  "theme": "冬至明けの朝、朝日でリズム整え",
-  "caption": "冬至を過ぎたこれからは、少しずつ朝が明るくなっていきますね。\n\nおはようございます。Salon de mocoです。\n\n寒くて暗い冬の朝は、なかなかエンジンがかからなかったり、気分が沈みがちになったりしませんか？\nそれは、あなたが怠けているからではありませんよ。\n日照時間が短い季節は、からだのリズムがゆらぎやすいといわれています。\n\nそこで今日おすすめしたいのが「朝の光を浴びる」小さな習慣。\nカーテンを開けて、窓辺で深呼吸するだけでも大丈夫です。\n朝の光をきっかけに、1日のリズムが整いやすくなり、夜の眠りにもつながるといわれています。\n気持ちがふっと明るくなるのを感じる方も多いんですよ。\n\nゆらぎ世代の方や、生理前に心が揺れやすい方にも、気軽に取り入れていただきたい習慣です。\n\n画像をスワイプして、今朝からできるやり方をご覧くださいね。\n\nからだと心のゆらぎは、ひとりで抱えなくていいもの。\n気になることがあれば、お気軽にDMでご相談くださいね🌿\n\n#成田市 #成田サロン #フェムケア #成田市サロン #千葉サロン #メディセル #Medicell #筋膜ケア #朝習慣 #セルフケア #冬至 #更年期ケア #ゆらぎ世代 #女性の健康 #Salondemoco",
+  "slot": "night",
+  "theme": "年末に始めるフェムケアの小さな一歩",
+  "caption": "一年がんばってきたからだに、今夜は少しだけ「ありがとう」を伝えてみませんか。\n\n今年も残りわずか。\nお仕事や家のこと、年末の準備に追われて、自分のことはつい後回しになっていませんか。\n\n「フェムケア」は、女性特有のからだと心の変化に、やさしく向き合うケアのこと。\n生理やPMS、更年期のゆらぎ、デリケートゾーンの乾燥など、どの年代の女性にも関わるものです。\n\n特別なことをしなくても大丈夫ですよ。\n湯船でお腹を温める、締めつけないパジャマでくつろぐ、深呼吸して自分をねぎらう。\nそんな小さな一歩が、自分を大切にする習慣のはじまりになります。\n\n今夜からできることを画像にまとめました。\nスワイプしてご覧くださいね🌸\n\n「こんなこと聞いてもいいのかな」と思う悩みこそ、話していいことです。\nつらい症状が続くときは、婦人科などの医療機関にも相談してみてくださいね。\n\nSalon de mocoでは、メディセルの筋膜ケアで、めぐりを整える時間をご用意しています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #更年期 #PMS #生理痛 #冷えケア #メディセル #Medicell #筋膜ケア #自分をいたわる時間",
   "cover": {
-    "lead": "冬至明けの火曜日に",
-    "headline": "朝の【光】で\nからだの時計を\n整えませんか？"
+    "lead": "一年がんばった私へ",
+    "headline": "今夜から\n【フェムケア】\nはじめませんか"
   },
   "slides": [
     {
-      "title": "朝の光が\n【うれしい理由】",
+      "title": "そもそも\n【フェムケア】って？",
       "numbered": false,
       "items": [
-        "1日のリズムが整いやすくなるといわれています",
-        "夜の自然な眠りにつながりやすい",
-        "気持ちがふっと明るくなる方も多い",
-        "日の短い冬こそ意識したい習慣です"
+        "女性特有のからだと心の変化に向き合うケア",
+        "生理・PMS・更年期など、どの年代にも関わること",
+        "「恥ずかしい」ではなく、自分を大切にする習慣",
+        "特別な道具がなくても、今日から始められます"
       ]
     },
     {
-      "title": "今朝からできる\n【光の浴び方】",
+      "title": "今夜できる\n【小さな一歩】",
       "numbered": true,
       "items": [
-        "起きたらまずカーテンを開ける",
-        "窓辺でゆっくり深呼吸を3回",
-        "肩の力を抜いて、空をながめる",
-        "できれば15分ほど明るい場所で過ごす"
+        "湯船につかり、お腹と腰をじんわり温める",
+        "締めつけない下着やパジャマでくつろぐ",
+        "入浴後、デリケートゾーンもやさしく保湿",
+        "今日のからだの調子をひと言メモする",
+        "深呼吸して「おつかれさま」と自分に伝える"
       ]
     },
     {
-      "title": "冬の朝を\n【心地よく】するコツ",
+      "title": "こんな気持ちも\n【大切なサイン】",
       "numbered": false,
       "items": [
-        "窓辺はひざ掛けやストールで冷え対策",
-        "白湯を飲みながらなら一石二鳥",
-        "曇りや雨の日も、外の明るさは届きます",
-        "できない日があっても大丈夫"
+        "「年齢のせいかな」とあきらめかけている",
+        "誰にも言えない悩みがひとつある",
+        "忙しくて自分のことは後回しにしがち",
+        "つらい症状が続くときは婦人科へ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "ゆらぎも話していいこと",
-    "headline": "ひとりで抱えず\n【ご相談】\nくださいね"
+    "lead": "来年も、自分らしく",
+    "headline": "お気軽に\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft watercolor illustration background in pale pastel green to mint tones, gentle morning sunlight streaming in from one side like a bright window, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the corners and along the left and right edges, thin elegant gold lines and subtle sparkles, fresh, refined, feminine design for adult women, calm and clean atmosphere, the center left bright, airy and mostly empty with plenty of light pale space for overlaying text, no people's body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, bright cream to soft pale pink backdrop, delicate watercolor-style pink peonies and roses arranged only in the corners and along the left and right edges, thin fine gold lines and gentle soft sparkles, a cozy calm year-end evening mood with a hint of warm candlelight glow, the center kept bright, airy and mostly empty in very pale tones for overlaying text later, clean, graceful, soft and not flashy, no people's body parts, no text, no letters, no numbers, no logos",
+  "palette": "femcare",
   "images": [
-    "posts/20261222-morning-1.jpg",
-    "posts/20261222-morning-2.jpg",
-    "posts/20261222-morning-3.jpg",
-    "posts/20261222-morning-4.jpg",
-    "posts/20261222-morning-5.jpg"
+    "posts/20261222-night-1.jpg",
+    "posts/20261222-night-2.jpg",
+    "posts/20261222-night-3.jpg",
+    "posts/20261222-night-4.jpg",
+    "posts/20261222-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18032420867696317",
-  "fb_post_id": "1411087672077869_122129233485506532"
+  "published": false
 }
