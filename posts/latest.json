@@ -1,59 +1,46 @@
 {
-  "date": "2026-12-22",
-  "slot": "night",
-  "theme": "年末に始めるフェムケアの小さな一歩",
-  "caption": "一年がんばってきたからだに、今夜は少しだけ「ありがとう」を伝えてみませんか。\n\n今年も残りわずか。\nお仕事や家のこと、年末の準備に追われて、自分のことはつい後回しになっていませんか。\n\n「フェムケア」は、女性特有のからだと心の変化に、やさしく向き合うケアのこと。\n生理やPMS、更年期のゆらぎ、デリケートゾーンの乾燥など、どの年代の女性にも関わるものです。\n\n特別なことをしなくても大丈夫ですよ。\n湯船でお腹を温める、締めつけないパジャマでくつろぐ、深呼吸して自分をねぎらう。\nそんな小さな一歩が、自分を大切にする習慣のはじまりになります。\n\n今夜からできることを画像にまとめました。\nスワイプしてご覧くださいね🌸\n\n「こんなこと聞いてもいいのかな」と思う悩みこそ、話していいことです。\nつらい症状が続くときは、婦人科などの医療機関にも相談してみてくださいね。\n\nSalon de mocoでは、メディセルの筋膜ケアで、めぐりを整える時間をご用意しています。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #更年期 #PMS #生理痛 #冷えケア #メディセル #Medicell #筋膜ケア #自分をいたわる時間",
+  "date": "2026-12-23",
+  "slot": "morning",
+  "theme": "水曜の朝、鎖骨ほぐしで明るい顔色",
+  "caption": "鏡の中の顔色、なんだか冴えない朝はありませんか？\n\n寒さで肩がすくみがちな冬は、首から鎖骨まわりがこわばりやすい季節。\nこのあたりがかたくなると、顔まわりのめぐりが滞って、むくみやくすみを感じる方も多いんです。\n\nそこでおすすめなのが、朝1分の「鎖骨ほぐし」。\n指の腹でやさしくなでるだけなので、着替えやメイクの前にさっと取り入れられますよ。\n首元がすっきりして、表情まで明るく感じる方も多いです。\n\nクリスマスや年末のお出かけが増えるこの時期。\n華やかな装いを楽しむ前に、首元をいたわる小さな習慣はいかがでしょうか✨\n\nやり方とポイントは、画像をスワイプしてご覧くださいね。\n保存して、明日の朝もぜひ。\n\n肩や首のこわばりが気になる方は、Medicell（メディセル）での筋膜ケアもご相談いただけます。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #鎖骨ほぐし #デコルテケア #むくみケア #朝のセルフケア #朝習慣 #メディセル #筋膜ケア #大人の美容 #千葉サロン",
   "cover": {
-    "lead": "一年がんばった私へ",
-    "headline": "今夜から\n【フェムケア】\nはじめませんか"
+    "lead": "クリスマス前の朝に",
+    "headline": "鎖骨まわり、\n【ほぐして】\nいますか？"
   },
   "slides": [
     {
-      "title": "そもそも\n【フェムケア】って？",
-      "numbered": false,
-      "items": [
-        "女性特有のからだと心の変化に向き合うケア",
-        "生理・PMS・更年期など、どの年代にも関わること",
-        "「恥ずかしい」ではなく、自分を大切にする習慣",
-        "特別な道具がなくても、今日から始められます"
-      ]
-    },
-    {
-      "title": "今夜できる\n【小さな一歩】",
+      "title": "朝1分でできる\n【鎖骨ほぐし】",
       "numbered": true,
       "items": [
-        "湯船につかり、お腹と腰をじんわり温める",
-        "締めつけない下着やパジャマでくつろぐ",
-        "入浴後、デリケートゾーンもやさしく保湿",
-        "今日のからだの調子をひと言メモする",
-        "深呼吸して「おつかれさま」と自分に伝える"
+        "肩の力を抜いて、ゆっくり深呼吸",
+        "鎖骨の下を指の腹で内側から外へなでる",
+        "鎖骨の上のくぼみをやさしく押してゆるめる",
+        "肩を後ろへ大きく3回まわす",
+        "最後にコップ1杯のお水でひと息"
       ]
     },
     {
-      "title": "こんな気持ちも\n【大切なサイン】",
+      "title": "心地よく続ける\n【ポイント】",
       "numbered": false,
       "items": [
-        "「年齢のせいかな」とあきらめかけている",
-        "誰にも言えない悩みがひとつある",
-        "忙しくて自分のことは後回しにしがち",
-        "つらい症状が続くときは婦人科へ相談を"
+        "力を入れず、なでる程度でOK",
+        "保湿クリームを使うとすべりがなめらかに",
+        "痛みや違和感がある日はお休みしましょう",
+        "着替えやメイク前の習慣にすると続けやすい"
       ]
     }
   ],
   "closing": {
-    "lead": "来年も、自分らしく",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "首元から明るい一日を",
+    "headline": "肩や首のこと\n【気軽に】\n話してくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, bright cream to soft pale pink backdrop, delicate watercolor-style pink peonies and roses arranged only in the corners and along the left and right edges, thin fine gold lines and gentle soft sparkles, a cozy calm year-end evening mood with a hint of warm candlelight glow, the center kept bright, airy and mostly empty in very pale tones for overlaying text later, clean, graceful, soft and not flashy, no people's body parts, no text, no letters, no numbers, no logos",
-  "palette": "femcare",
+  "image_prompt": "Soft pale pastel green to mint background, watercolor illustration style, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the four corners and along the left and right edges, thin elegant gold lines and gentle sparkles, soft morning light, a subtle touch of winter freshness, refreshing, elegant and feminine design for adult women, large bright empty space in the center with very light color for text overlay, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261222-night-1.jpg",
-    "posts/20261222-night-2.jpg",
-    "posts/20261222-night-3.jpg",
-    "posts/20261222-night-4.jpg",
-    "posts/20261222-night-5.jpg"
+    "posts/20261223-morning-1.jpg",
+    "posts/20261223-morning-2.jpg",
+    "posts/20261223-morning-3.jpg",
+    "posts/20261223-morning-4.jpg"
   ],
-  "published": true,
-  "media_id": "18020836886753066",
-  "fb_post_id": "1411087672077869_122129331555506532"
+  "published": false
 }
