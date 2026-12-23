@@ -1,48 +1,57 @@
 {
   "date": "2026-12-23",
-  "slot": "morning",
-  "theme": "水曜の朝、鎖骨ほぐしで明るい顔色",
-  "caption": "鏡の中の顔色、なんだか冴えない朝はありませんか？\n\n寒さで肩がすくみがちな冬は、首から鎖骨まわりがこわばりやすい季節。\nこのあたりがかたくなると、顔まわりのめぐりが滞って、むくみやくすみを感じる方も多いんです。\n\nそこでおすすめなのが、朝1分の「鎖骨ほぐし」。\n指の腹でやさしくなでるだけなので、着替えやメイクの前にさっと取り入れられますよ。\n首元がすっきりして、表情まで明るく感じる方も多いです。\n\nクリスマスや年末のお出かけが増えるこの時期。\n華やかな装いを楽しむ前に、首元をいたわる小さな習慣はいかがでしょうか✨\n\nやり方とポイントは、画像をスワイプしてご覧くださいね。\n保存して、明日の朝もぜひ。\n\n肩や首のこわばりが気になる方は、Medicell（メディセル）での筋膜ケアもご相談いただけます。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #鎖骨ほぐし #デコルテケア #むくみケア #朝のセルフケア #朝習慣 #メディセル #筋膜ケア #大人の美容 #千葉サロン",
+  "slot": "night",
+  "theme": "生理中のムレ・かぶれに寄り添う夜",
+  "caption": "「生理のたびに、なんだかムズムズする…」\nそんな小さな不快感、ひとりでがまんしていませんか？\n\n生理中のムレやかぶれは、実はとても多くの女性が感じているお悩みです。\nなかなか人には言いにくいけれど、決して恥ずかしいことではありませんよ。\n\n冬は暖房や重ね着で、思っている以上にこもりやすい季節。\n年末の忙しさで、ナプキンを替えるタイミングを逃してしまう日もありますよね。\n\n今日の画像では、\n・ムレやかぶれのよくあるきっかけ\n・今夜からできるやさしい工夫\n・無理せず相談してほしいサイン\nをまとめました。\n画像をスワイプしてご覧くださいね。\n\nかゆみや赤みが続くときは、どうか無理をせず、婦人科や皮膚科で相談してみてください。\n\nクリスマスを前に、1日の終わりは自分のからだをやさしくいたわる時間に🌙\n\nからだのことで気になることがあれば、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #千葉サロン #フェムケア #フェムテック #生理 #生理中の悩み #デリケートゾーンケア #ムレ対策 #女性の悩み #セルフケア #メディセル #Medicell #Salondemoco",
   "cover": {
-    "lead": "クリスマス前の朝に",
-    "headline": "鎖骨まわり、\n【ほぐして】\nいますか？"
+    "lead": "言いにくいけれど多い悩み",
+    "headline": "生理中の\n【ムレやかぶれ】\nありませんか？"
   },
   "slides": [
     {
-      "title": "朝1分でできる\n【鎖骨ほぐし】",
-      "numbered": true,
+      "title": "ムレ・かぶれの\n【よくあるきっかけ】",
+      "numbered": false,
       "items": [
-        "肩の力を抜いて、ゆっくり深呼吸",
-        "鎖骨の下を指の腹で内側から外へなでる",
-        "鎖骨の上のくぼみをやさしく押してゆるめる",
-        "肩を後ろへ大きく3回まわす",
-        "最後にコップ1杯のお水でひと息"
+        "忙しくてナプキンを替えられない時間が長い",
+        "暖房や重ね着で、冬もこもりやすい",
+        "締めつけの強い下着やタイツ",
+        "ゴシゴシ拭く・洗いすぎてしまう"
       ]
     },
     {
-      "title": "心地よく続ける\n【ポイント】",
+      "title": "今夜からできる\n【やさしい工夫】",
       "numbered": false,
       "items": [
-        "力を入れず、なでる程度でOK",
-        "保湿クリームを使うとすべりがなめらかに",
-        "痛みや違和感がある日はお休みしましょう",
-        "着替えやメイク前の習慣にすると続けやすい"
+        "ナプキンはこまめに替えて、さらっと保つ",
+        "肌あたりのやさしい綿素材の下着を選ぶ",
+        "拭くときはこすらず、そっと押さえるように",
+        "夜は締めつけないパジャマでゆったりと",
+        "ぬるめのお湯で、やさしく洗い流す"
+      ]
+    },
+    {
+      "title": "こんなときは\n【無理せず相談を】",
+      "numbered": false,
+      "items": [
+        "かゆみや赤みが何日も続くとき",
+        "ヒリヒリして眠れないほどつらいとき",
+        "いつもと違う変化が気になるとき",
+        "婦人科や皮膚科で気軽に相談してみましょう"
       ]
     }
   ],
   "closing": {
-    "lead": "首元から明るい一日を",
-    "headline": "肩や首のこと\n【気軽に】\n話してくださいね"
+    "lead": "話していい悩みです",
+    "headline": "ひとりで抱えず\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft pale pastel green to mint background, watercolor illustration style, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the four corners and along the left and right edges, thin elegant gold lines and gentle sparkles, soft morning light, a subtle touch of winter freshness, refreshing, elegant and feminine design for adult women, large bright empty space in the center with very light color for text overlay, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender sprigs, wisteria and lilac flowers arranged only in the corners and along the left and right edges, a soft folded white cotton cloth and a delicate sheer fabric draped near the bottom corner, thin golden lines and gentle sparkles, calm relaxing nighttime atmosphere, clean and graceful, the center is bright, airy and mostly empty pale color with plenty of negative space for text overlay, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261223-morning-1.jpg",
-    "posts/20261223-morning-2.jpg",
-    "posts/20261223-morning-3.jpg",
-    "posts/20261223-morning-4.jpg"
+    "posts/20261223-night-1.jpg",
+    "posts/20261223-night-2.jpg",
+    "posts/20261223-night-3.jpg",
+    "posts/20261223-night-4.jpg",
+    "posts/20261223-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18355288795253882",
-  "fb_post_id": "1411087672077869_122129444487506532"
+  "published": false
 }
