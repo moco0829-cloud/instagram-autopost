@@ -1,58 +1,56 @@
 {
   "date": "2026-12-24",
-  "slot": "morning",
-  "theme": "イブの朝、肩甲骨はばたき習慣",
-  "caption": "クリスマスイブの朝、肩がなんだか重くありませんか？\n\nおはようございます。\n年末のお掃除やお料理の準備、お仕事の締めくくりと、師走は腕や背中を使う場面がたくさんありますよね。\n\nパソコンやスマホで背中が丸くなったり、寒さで肩がすくんだり。\n肩甲骨まわりがかたくなっていると感じる方も多いんです。\n\nそこで今朝は、1分でできる「肩甲骨はばたき」をご紹介します。\nひじで大きく円を描いて、胸をひらくだけ。\n背中がふわっとゆるんで、呼吸も深くなるのを感じる方も多いですよ。\n\n大切なのは、がんばりすぎないこと。\n痛くない範囲で、息を吐きながらゆっくり動かしてみてくださいね。\n\n手順とポイントは画像にまとめました。スワイプしてご覧くださいね。保存しておくと、明日の朝も思い出せます。\n\n素敵なイブを、軽やかな気持ちで過ごせますように🎄\n\n肩や背中のこわばりが気になるときは、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #肩甲骨ほぐし #肩こりケア #朝の習慣 #セルフケア #メディセル #筋膜ケア #冬のからだケア #大人女性のケア #千葉サロン",
+  "slot": "night",
+  "theme": "イブの夜、骨盤底筋をいたわる呼吸",
+  "caption": "今年いちばん頑張ったのは、あなた自身かもしれません。\n\nクリスマスイブの夜、いかがお過ごしですか。\n誰かのために動くことが多いこの季節だからこそ、今夜は少しだけ「自分への贈りもの」の時間をつくってみませんか。\n\n今日ご紹介するのは、骨盤の底でからだを支えてくれている「骨盤底筋」をいたわる呼吸です。\n普段は意識しにくい場所ですが、出産や年齢、姿勢のくせなどでゆるんだり、冷えでこわばったりしやすいと言われています。\n\n寝る前に布団の上でできる、やさしい呼吸ケア。\n「なんだか下腹がぽかぽかする」「ほっと力が抜ける」と感じる方も多いですよ。\n画像をスワイプしてご覧くださいね。\n\nがんばりすぎず、気持ちいい範囲で大丈夫です。\nつらい症状が続くときは、ひとりで我慢せず婦人科などの医療機関にもご相談くださいね。\n\n言いにくいからだのことも、ここでは話していいこと。\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n素敵なイブの夜をお過ごしください🕯\n\n#成田市 #成田サロン #フェムケア #骨盤底筋 #骨盤底筋ケア #セルフケア #夜のセルフケア #クリスマスイブ #自分へのご褒美 #ゆらぎ世代 #メディセル #筋膜ケア #大人女子 #Salondemoco",
   "cover": {
-    "lead": "今日から1分の小さな習慣",
-    "headline": "イブの朝、\n【肩甲骨】から\nほぐしませんか？"
+    "lead": "イブの夜の贈りもの",
+    "headline": "自分に贈る\n【骨盤底筋】\nいたわり時間"
   },
   "slides": [
     {
-      "title": "肩甲骨はばたき\n【1分の手順】",
+      "title": "骨盤底筋って\nどんなところ？",
+      "numbered": false,
+      "items": [
+        "骨盤の底でハンモックのように支える筋肉",
+        "出産や年齢、姿勢でゆるみやすいと言われます",
+        "冷えやこわばりで硬くなっている方も",
+        "ゆるめる・締めるの両方がケアの基本"
+      ]
+    },
+    {
+      "title": "寝る前3分\n【呼吸でいたわる】",
       "numbered": true,
       "items": [
-        "背すじをのばし、両手の指先を肩に軽くのせる",
-        "ひじで大きな円を描くように後ろへ5回まわす",
-        "両ひじを背中側へ寄せ、胸をひらいて3呼吸",
-        "力を抜いて、肩をストンと下ろす"
+        "仰向けで膝を立て、肩の力を抜きます",
+        "鼻から吸ってお腹と骨盤の底をふくらませる",
+        "口から吐きながら、底をそっと引き上げる",
+        "5回ほどくり返し、最後は全身ゆるめて"
       ]
     },
     {
-      "title": "こんな方に\n【おすすめ】",
+      "title": "続けるための\n【やさしいコツ】",
       "numbered": false,
       "items": [
-        "パソコンやスマホで背中が丸くなりがち",
-        "肩や首まわりが重く感じやすい",
-        "寒さで肩がすくみやすい",
-        "年末の家事で腕を使うことが多い"
-      ]
-    },
-    {
-      "title": "心地よく続ける\n【ポイント】",
-      "numbered": false,
-      "items": [
-        "痛くない範囲で、ゆっくり動かす",
-        "息を止めず、吐きながら寄せる",
-        "着替えや歯みがきのあとに習慣に",
-        "つらさが続くときは医療機関へ相談を"
+        "がんばらず「気持ちいい」範囲でOK",
+        "寝る前の習慣にすると続けやすいです",
+        "違和感や痛みがあればすぐお休みを",
+        "つらい症状が続くときは婦人科へ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "ひとりで抱えないで",
-    "headline": "肩の重さも\n【ご相談】\nくださいね"
+    "lead": "今年もおつかれさまでした",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves placed only in the corners and along the left and right edges, thin fine gold lines and gentle sparkles, soft morning light feeling, a few subtle hints of a calm festive winter morning, refreshing, clean and graceful mood, large bright empty pale area in the center for text overlay, no people, no body parts, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a few delicate sprigs with subtle winter Christmas Eve mood such as tiny soft candle glow bokeh, thin gold line accents and gentle sparkles, calm cozy night relaxation atmosphere, center kept bright, airy and empty with lots of pale negative space for overlaying a headline, refined, clean, not flashy, no people, no body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261224-morning-1.jpg",
-    "posts/20261224-morning-2.jpg",
-    "posts/20261224-morning-3.jpg",
-    "posts/20261224-morning-4.jpg",
-    "posts/20261224-morning-5.jpg"
+    "posts/20261224-night-1.jpg",
+    "posts/20261224-night-2.jpg",
+    "posts/20261224-night-3.jpg",
+    "posts/20261224-night-4.jpg",
+    "posts/20261224-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17960831478272284",
-  "fb_post_id": "1411087672077869_122129682849506532"
+  "published": false
 }
