@@ -1,48 +1,57 @@
 {
   "date": "2026-12-25",
-  "slot": "morning",
-  "theme": "クリスマスの朝、温かい朝食で内側ケア",
-  "caption": "クリスマスの朝、からだは冷えていませんか？\n\nおはようございます。Salon de mocoです。\n今日はクリスマス。寒さが本格的になるこの時期は、朝のからだが冷えやすく、なんとなく動き出しにくいという方も多いですよね。\n\nそんな朝におすすめなのが、温かい朝ごはんで内側からぽかぽかにする習慣です。\n汁物を一品足す、よく噛んで味わう。それだけでも、からだがほっとゆるむのを感じる方も多いんですよ。\n\n冷えは、肌の乾燥や肩こり、生理のつらさなど、女性のさまざまなゆらぎとも関わりがあるといわれています。だからこそ、毎日の小さな工夫が、内側からのキレイにつながっていきます。\n\n忙しい朝は、インスタントのお味噌汁でも十分です。完璧を目指さず、できる日だけで大丈夫ですよ。\n具体的なひと工夫は、画像をスワイプしてご覧くださいね。\n\nサロンでは、メディセル（Medicell）の筋膜ケアで、めぐりを整えるお手伝いをしています。冷えのお悩みも、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n素敵なクリスマスをお過ごしください🎄\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #冷え対策 #温活 #朝ごはん #内側からキレイ #セルフケア #ゆらぎ世代 #メディセル #Medicell #SalondeMoco",
+  "slot": "night",
+  "theme": "聖夜、自分の手をいたわるハンドケア",
+  "caption": "今年いちばん頑張ってくれたのは、もしかしたら「あなたの手」かもしれません。\n\nメリークリスマス。\n家事に仕事に、誰かのお世話に。\n1年間、毎日休まず動いてくれた手は、冬の乾燥と冷えで少しお疲れぎみではありませんか？\n\n今夜は、そんな自分の手に小さなご褒美を贈ってみませんか。\n\nハンドクリームを手のひらで温めて、指を1本ずつ、付け根から指先へ。\nやさしく触れるだけで、指先までぽかぽかと感じる方も多いんですよ。\n\n自分に触れる時間は、からだだけでなく、心もほっとゆるめてくれます。\n「今年もありがとう」と、心の中でつぶやきながら行うのがおすすめです🎄\n\n手順とご褒美時間のコツを画像にまとめました。\nスワイプしてご覧くださいね。保存して、今夜のおやすみ前にぜひ。\n\n自分をいたわることは、わがままではありません。\nキレイも元気も、まずは自分を大切にするところから始まります。\n\nからだのこと、心のこと、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #ハンドケア #セルフケア #ご褒美時間 #クリスマスの夜 #冬の乾燥対策 #めぐりケア #自分を大切に #大人女子 #メディセル #Medicell #サロンドモコ",
   "cover": {
-    "lead": "クリスマスの朝に",
-    "headline": "朝ごはんで\n【内側から】\nぽかぽかに"
+    "lead": "クリスマスの夜に",
+    "headline": "今年も頑張った\n【自分の手】に\nご褒美を"
   },
   "slides": [
     {
-      "title": "朝のぽかぽか\n【ひと工夫】",
-      "numbered": false,
+      "title": "やさしい\n【ハンドケア】の手順",
+      "numbered": true,
       "items": [
-        "温かい汁物やスープを一品プラス",
-        "生姜やねぎで、ほんのり温もりを",
-        "卵や納豆で、たんぱく質をひとつ",
-        "みそやヨーグルトなど発酵食品も",
-        "ひと口ずつ、ゆっくり噛んで味わう"
+        "ハンドクリームを手のひらで温める",
+        "手の甲を包むように、やさしくなでる",
+        "指を1本ずつ、付け根から指先へ",
+        "指の間を、反対の指でそっとほぐす",
+        "手首をくるくる回して、深呼吸"
       ]
     },
     {
-      "title": "忙しい朝の\n【ゆるルール】",
+      "title": "聖夜を彩る\n【ご褒美時間】のコツ",
       "numbered": false,
       "items": [
-        "完璧を目指さず、できる日だけでOK",
-        "インスタントのお味噌汁でも十分",
-        "冷たい飲み物は常温か温かいものに",
-        "ごちそうの翌朝は、軽めでも大丈夫"
+        "お気に入りの香りのクリームを選んで",
+        "照明を少し落として、ゆったりと",
+        "温かい飲みものをそばに用意する",
+        "「今年もありがとう」と心の中で"
+      ]
+    },
+    {
+      "title": "手から始まる\n【うれしい変化】",
+      "numbered": false,
+      "items": [
+        "指先までぽかぽかと感じる方も多い",
+        "乾燥しがちな冬の手がしっとり",
+        "触れることで、心がほっとゆるむ",
+        "自分を大切にする気持ちが育つ"
       ]
     }
   ],
   "closing": {
-    "lead": "ひとりで抱えないで",
-    "headline": "冷えのお悩みも\n【気軽に】\nご相談ください"
+    "lead": "今年もお疲れさまでした",
+    "headline": "ひとりで\n抱えずに\n【DMで】どうぞ"
   },
-  "image_prompt": "Elegant feminine watercolor background for a morning wellness post, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and soft young green leaves arranged only at the corners and left and right edges, a small steaming white ceramic soup cup and a cozy knit fabric subtly placed in a bottom corner, gentle morning light, thin gold lines and soft sparkles, subtle hint of winter holiday with tiny gold glimmers, center left bright, airy and mostly empty light pastel space for overlaying text, refreshing, clean, graceful design for adult women, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a delicate cream-colored ribbon and a small glass jar of hand cream softly painted near one corner, a faint warm candle glow suggesting a calm Christmas night, thin gold lines and gentle sparkles, cozy and relaxing evening atmosphere, the center left bright, airy and mostly empty with very light pastel color for overlaying text later, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261225-morning-1.jpg",
-    "posts/20261225-morning-2.jpg",
-    "posts/20261225-morning-3.jpg",
-    "posts/20261225-morning-4.jpg"
+    "posts/20261225-night-1.jpg",
+    "posts/20261225-night-2.jpg",
+    "posts/20261225-night-3.jpg",
+    "posts/20261225-night-4.jpg",
+    "posts/20261225-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17984391909176217",
-  "fb_post_id": "1411087672077869_122129886621506532"
+  "published": false
 }
