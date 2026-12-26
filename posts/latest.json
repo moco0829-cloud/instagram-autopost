@@ -1,58 +1,56 @@
 {
   "date": "2026-12-26",
-  "slot": "morning",
-  "theme": "大掃除の朝、腰をいたわる動き方",
-  "caption": "今日は大掃除の日、という方も多いのではないでしょうか。\n\nおはようございます。年末の土曜日、気合いを入れてお掃除を始める前に、少しだけ腰のことを思い出してあげてくださいね。\n\n前かがみやひねる動き、重い物を持つ動作が続くと、腰や骨盤まわりに重さを感じやすくなります。せっかく家がきれいになっても、からだがつらいままでは、すっきりした気持ちで新年を迎えにくいですよね。\n\n今日の投稿では、\n・掃除前の1分ウォームアップ\n・腰を守る動き方のコツ\n・がんばりすぎないひと休み習慣\nをまとめました。画像をスワイプしてご覧くださいね。保存しておくと、窓ふきや床掃除の合間にも見返せます。\n\n全部を一日で終わらせなくても大丈夫ですよ。「今日はここだけ」と決めるのも、立派なセルフケアです🌿\n\nもし痛みが強いときや長く続くときは、無理をせず医療機関へご相談くださいね。\n\nSalon de mocoでは、メディセルの筋膜ケアで腰まわりのこわばりをやさしくゆるめ、軽さを感じる方も多くいらっしゃいます。一年がんばったからだのこと、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #ボディケア #腰の重さ #腰ケア #大掃除 #セルフケア #朝習慣 #筋膜ケア #メディセル #Medicell #大人女子 #からだをいたわる",
+  "slot": "night",
+  "theme": "週末の夜、生理痛をいたわる過ごし方",
+  "caption": "「これくらい、みんな我慢しているから」と思っていませんか？\n\n生理痛のつらさは、人と比べにくいもの。\nだからこそ「私が弱いのかな」と、ひとりで抱えてしまう方も少なくありません。\n\nでも、大丈夫ですよ。\nつらい日は、がまんするより、いたわっていい日です。\n\n今夜は、生理痛がつらい夜に取り入れやすい\n・お腹と腰を温めるポイント\n・寝る前にからだをゆるめるストレッチ\n・婦人科に相談したいサイン\nをまとめました。画像をスワイプしてご覧くださいね。\n\n年末は忙しさや冷えも重なり、いつもよりつらく感じる方も多い時期です。\nできることをひとつだけでも、今夜の自分に贈ってあげてください。\n\nサロンでは、Medicell（メディセル）で筋膜をやさしくゆるめ、めぐりを整えるケアを行っています。お腹や腰まわりが軽く感じる方も多いですよ。\n\n「こんなこと聞いていいのかな」も大歓迎です。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #フェムケア #生理痛 #生理痛ケア #PMS #温活 #冷え対策 #女性の悩み #自分をいたわる #メディセル #Medicell #筋膜ケア #千葉サロン",
   "cover": {
-    "lead": "年末の土曜の朝に",
-    "headline": "大掃除の前に\n【腰】にやさしい\n動き方を"
+    "lead": "1日の終わりに、そっと",
+    "headline": "つらい夜は\n【がまん】より\nいたわりを"
   },
   "slides": [
     {
-      "title": "掃除前の\n【1分ウォームアップ】",
+      "title": "生理痛の夜の\n【温め】ポイント",
+      "numbered": false,
+      "items": [
+        "お腹と腰を、腹巻きや湯たんぽでやさしく温める",
+        "足首をレッグウォーマーで包み、冷えを防ぐ",
+        "白湯やノンカフェインのお茶をゆっくり飲む",
+        "湯船がつらい日は、足湯だけでも心地よく"
+      ]
+    },
+    {
+      "title": "寝る前の\n【ゆるめ】ストレッチ",
       "numbered": true,
       "items": [
-        "両手を上げて、ゆっくり大きく背伸び",
-        "腰に手を当て、骨盤をゆっくり回す",
-        "足首を回して、足元からめぐりを整える",
-        "深呼吸をひとつ。お腹をふんわり意識"
+        "仰向けで膝を立て、お腹に手を当てて深呼吸",
+        "両膝をそろえ、左右にゆっくり倒して腰をゆるめる",
+        "横向きで膝を軽く曲げ、丸くなって休む",
+        "痛みを感じたら無理せず、心地よい範囲で"
       ]
     },
     {
-      "title": "【腰を守る】\n動き方のコツ",
+      "title": "こんなときは\n【婦人科】へ相談を",
       "numbered": false,
       "items": [
-        "床の物は、膝を曲げてしゃがんで拾う",
-        "高い所は、踏み台で目線の高さに",
-        "掃除機は体ごと前後に。腰はひねらない",
-        "重い物は体に引き寄せてから持ち上げる"
-      ]
-    },
-    {
-      "title": "がんばりすぎない\n【ひと休み】習慣",
-      "numbered": false,
-      "items": [
-        "こまめに手を止めて、背伸びをひとつ",
-        "温かい飲み物で、内側からほっとひと息",
-        "終わったら湯船で腰まわりをいたわる",
-        "今日は一か所だけ。それで十分です"
+        "市販の痛み止めでもつらい日が続く",
+        "寝込むほどで、日常に支障がある",
+        "以前より痛みが強くなってきた",
+        "相談は大げさではなく、自分を守る一歩です"
       ]
     }
   ],
   "closing": {
-    "lead": "一年がんばったあなたへ",
-    "headline": "腰の重さも\n【ご相談】\nくださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "つらさは\n【話して】\nいいんです"
   },
-  "image_prompt": "Soft pale pastel green to mint watercolor background, fresh and elegant feminine design for adult women. Delicate white small flowers such as chamomile and lily of the valley, with eucalyptus and soft young green leaves, painted in watercolor style and placed only in the four corners and along the left and right edges. A softly folded linen cloth and gentle morning sunlight hinting at a clean, tidy, refreshed home at the end of the year. Thin elegant gold lines and gentle sparkles. The center is bright, airy, and mostly empty with a very light color for overlaying a headline later. Calm, clean, refined, not flashy. No people's bodies, no exposed skin. no text, no letters, no numbers, no logos, no watermark.",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers gently arranged in the corners and along the left and right edges, a soft cozy knit blanket and a warm cup of herbal tea subtly placed at the bottom corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime atmosphere, clean and graceful, the center is bright, light and mostly empty with plenty of soft negative space for overlaying text, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261226-morning-1.jpg",
-    "posts/20261226-morning-2.jpg",
-    "posts/20261226-morning-3.jpg",
-    "posts/20261226-morning-4.jpg",
-    "posts/20261226-morning-5.jpg"
+    "posts/20261226-night-1.jpg",
+    "posts/20261226-night-2.jpg",
+    "posts/20261226-night-3.jpg",
+    "posts/20261226-night-4.jpg",
+    "posts/20261226-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17978115315194690",
-  "fb_post_id": "1411087672077869_122130102561506532"
+  "published": false
 }
