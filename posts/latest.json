@@ -1,49 +1,50 @@
 {
   "date": "2026-12-26",
   "slot": "night",
-  "theme": "週末の夜、生理痛をいたわる過ごし方",
-  "caption": "「これくらい、みんな我慢しているから」と思っていませんか？\n\n生理痛のつらさは、人と比べにくいもの。\nだからこそ「私が弱いのかな」と、ひとりで抱えてしまう方も少なくありません。\n\nでも、大丈夫ですよ。\nつらい日は、がまんするより、いたわっていい日です。\n\n今夜は、生理痛がつらい夜に取り入れやすい\n・お腹と腰を温めるポイント\n・寝る前にからだをゆるめるストレッチ\n・婦人科に相談したいサイン\nをまとめました。画像をスワイプしてご覧くださいね。\n\n年末は忙しさや冷えも重なり、いつもよりつらく感じる方も多い時期です。\nできることをひとつだけでも、今夜の自分に贈ってあげてください。\n\nサロンでは、Medicell（メディセル）で筋膜をやさしくゆるめ、めぐりを整えるケアを行っています。お腹や腰まわりが軽く感じる方も多いですよ。\n\n「こんなこと聞いていいのかな」も大歓迎です。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #フェムケア #生理痛 #生理痛ケア #PMS #温活 #冷え対策 #女性の悩み #自分をいたわる #メディセル #Medicell #筋膜ケア #千葉サロン",
+  "theme": "年末年始の外出中の生理に備える夜",
+  "caption": "年末年始のお出かけと生理が重なりそう…と、少し憂うつになっていませんか？\n\n帰省や旅行、初詣。\n楽しみな予定の中に生理が重なると、「トイレは大丈夫かな」「お腹が痛くなったらどうしよう」と不安になりますよね。\n\nそう感じているのは、あなただけではありません。\n実は多くの女性が、同じ気持ちを抱えています。\n\n大切なのは、がまんすることではなく「備えておくこと」。\n持ち物を少し整えて、過ごし方をゆるめておくだけで、気持ちがふっと軽くなる方も多いんですよ。\n\n今夜は、おでかけ前に準備しておきたいことと、心のお守りになる考え方をまとめました。\n画像をスワイプして、保存しておいてくださいね。\n\n「生理中なの」と家族に一言伝えるのも、恥ずかしいことではありません。\n自分をいたわることは、周りの人を大切にすることにもつながります。\n\nなお、毎回寝込むほどつらい場合は、婦人科で相談してみるのも安心ですよ。\n\n年末年始も、あなたらしい笑顔で過ごせますように🌙\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田 #千葉サロン #フェムケア #フェムテック #生理 #生理の悩み #PMS #生理痛 #年末年始 #帰省 #女性の悩み #メディセル #salondemoco",
   "cover": {
-    "lead": "1日の終わりに、そっと",
-    "headline": "つらい夜は\n【がまん】より\nいたわりを"
+    "lead": "年末年始のおでかけ前に",
+    "headline": "お休み中の\n【生理】、\n不安ですか？"
   },
   "slides": [
     {
-      "title": "生理痛の夜の\n【温め】ポイント",
+      "title": "あると安心\n【おでかけポーチ】",
       "numbered": false,
       "items": [
-        "お腹と腰を、腹巻きや湯たんぽでやさしく温める",
-        "足首をレッグウォーマーで包み、冷えを防ぐ",
-        "白湯やノンカフェインのお茶をゆっくり飲む",
-        "湯船がつらい日は、足湯だけでも心地よく"
+        "ナプキンは普段より少し多めに",
+        "替えのショーツと小さな袋",
+        "お腹を温める腹巻きやカイロ",
+        "いつものお薬は用法を守って持参",
+        "汚れが目立ちにくい暗めのボトム"
       ]
     },
     {
-      "title": "寝る前の\n【ゆるめ】ストレッチ",
-      "numbered": true,
+      "title": "移動中・滞在先の\n【過ごし方】",
+      "numbered": false,
       "items": [
-        "仰向けで膝を立て、お腹に手を当てて深呼吸",
-        "両膝をそろえ、左右にゆっくり倒して腰をゆるめる",
-        "横向きで膝を軽く曲げ、丸くなって休む",
-        "痛みを感じたら無理せず、心地よい範囲で"
+        "トイレ休憩をあらかじめ予定に入れる",
+        "締めつけないゆったりした服を選ぶ",
+        "温かい飲み物でお腹からぬくもりを",
+        "横になれる時間を少しつくっておく"
       ]
     },
     {
-      "title": "こんなときは\n【婦人科】へ相談を",
+      "title": "心のお守りに\n【伝えていい】こと",
       "numbered": false,
       "items": [
-        "市販の痛み止めでもつらい日が続く",
-        "寝込むほどで、日常に支障がある",
-        "以前より痛みが強くなってきた",
-        "相談は大げさではなく、自分を守る一歩です"
+        "「生理中なの」と一言伝えていい",
+        "予定を全部こなさなくても大丈夫",
+        "つらい日は休むことを優先してOK",
+        "毎回つらいなら婦人科へ相談を"
       ]
     }
   ],
   "closing": {
     "lead": "ひとりで抱えないで",
-    "headline": "つらさは\n【話して】\nいいんです"
+    "headline": "いつでも\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, watercolor-style lavender, wisteria and lilac flowers gently arranged in the corners and along the left and right edges, a soft cozy knit blanket and a warm cup of herbal tea subtly placed at the bottom corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime atmosphere, clean and graceful, the center is bright, light and mostly empty with plenty of soft negative space for overlaying text, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, delicate watercolor lavender, wisteria and lilac flowers placed only in the corners and along the left and right edges, a small soft fabric pouch and a warm cup of tea subtly near the bottom edge, thin gold lines and gentle sparkles, calm relaxing nighttime mood, the center left bright, airy and empty with plenty of pale space for text overlay, refined and clean, no people's bodies, no text, no letters, no numbers, no logos",
   "palette": "night",
   "images": [
     "posts/20261226-night-1.jpg",
