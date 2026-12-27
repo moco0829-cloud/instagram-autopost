@@ -1,49 +1,57 @@
 {
   "date": "2026-12-27",
-  "slot": "morning",
-  "theme": "年末の朝、疲れ目を温める習慣",
-  "caption": "年末の画面仕事やスマホで、目がしょぼしょぼしていませんか？\n\nおはようございます、Salon de mocoです。\n年賀状づくりやお買い物の検索、年末の調べもの…。\nこの時期は、気づかないうちに目を使いすぎてしまいがちですよね。\n\n目元の疲れは、表情のくもりや肩・首のこわばりにつながっていると感じる方も多いんです。\nだからこそ、朝の数分で目元をやさしくいたわってあげましょう。\n\n温かいタオルをまぶたにのせて深呼吸するだけで、ほっとゆるむ感覚を味わえますよ。\n日中は、遠くを眺めたり、まばたきを意識したりと、小さな「目のひと休み」を挟むのがおすすめです。\n\n画像をスワイプして、今日からできるケアをご覧くださいね。\n保存しておくと、ふとしたときに見返せて便利です。\n\nなお、かすみや痛みが続くときは、無理せず眼科へご相談くださいね。\n\nサロンでは、Medicell（メディセル）で首や肩まわりの筋膜をやさしくゆるめ、目元まわりまですっきり感じる方も多いです。\nひとりで抱えず、お気軽にDMでご相談くださいね🌿\n\n#成田市 #成田サロン #成田市サロン #フェムケア #セルフケア #疲れ目ケア #目元ケア #朝習慣 #ホットタオル #メディセル #Medicell #筋膜ケア #大人女子 #千葉サロン",
+  "slot": "night",
+  "theme": "生理痛の夜、楽に過ごす姿勢",
+  "caption": "生理痛の夜、「このくらい平気」とがまんしていませんか？\n\n年末の慌ただしさの中で生理が重なると、\nつい無理をしてしまいがちですよね。\nでも、痛みを感じながら過ごすのは、\nがんばりではなく、からだからの「休んでね」のサインです。\n\n今夜は、生理痛の日に少しでも楽に過ごせる\n「横になるときの姿勢」と「夜の過ごし方」をまとめました。\nクッションやタオルを使うだけで、\nお腹や腰の力がふっと抜けて、楽に感じる方も多いですよ。\n画像をスワイプしてご覧くださいね。\n\n痛みをがまんしすぎず、つらいときは市販薬を用法どおりに使うのも大切なセルフケアです。\n毎回寝込むほどつらい、痛みが年々強くなっている、という場合は、\nどうか婦人科にも相談してみてくださいね。\n\nサロンでは、Medicell（メディセル）による筋膜ケアで、\nお腹や腰まわりのこわばりをやさしくゆるめ、めぐりを整えるお手伝いをしています。\n生理のつらさも、恥ずかしがらずに話していいことです。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #生理痛 #生理痛対策 #PMS #セルフケア #女性の悩み #メディセル #筋膜ケア #自分をいたわる時間 #SalondeMoco",
   "cover": {
-    "lead": "日曜の朝のセルフケア",
-    "headline": "その【目の疲れ】、\nためこんで\nいませんか？"
+    "lead": "今夜はがまんしないで",
+    "headline": "【生理痛】の夜、\n楽になる\n姿勢があります"
   },
   "slides": [
     {
-      "title": "朝の3分\n【目元あたため】",
-      "numbered": true,
+      "title": "からだが楽になる\n【横になり方】",
+      "numbered": false,
       "items": [
-        "濡らしたタオルを軽くしぼり、レンジで温める",
-        "熱すぎないか、手首で確かめてから使う",
-        "目を閉じ、まぶたにそっとのせる",
-        "鼻からゆっくり呼吸して1〜2分休む",
-        "最後にこめかみを指の腹でくるくる"
+        "横向きで膝を軽く曲げ、丸くなる姿勢に",
+        "膝の間にクッションをはさむと腰がゆるみやすい",
+        "仰向けなら膝の下に丸めたタオルを入れて",
+        "腰が反らない姿勢を選ぶのがポイント"
       ]
     },
     {
-      "title": "日中にできる\n【目のひと休み】",
+      "title": "痛む夜の\n【やさしい過ごし方】",
       "numbered": false,
       "items": [
-        "ときどき窓の外、遠くの景色を眺める",
-        "意識してゆっくりまばたきをする",
-        "手のひらで目を覆い、暗さで休ませる",
-        "画面は目線よりやや下に置く",
-        "かすみや痛みが続くときは眼科へ相談を"
+        "腰や仙骨のあたりを服の上から温める",
+        "締めつけの少ないゆったりした服で過ごす",
+        "ゆっくり長く息を吐いて、力みをほどく",
+        "温かい飲み物で内側からほっとひと息",
+        "今夜の家事はお休み。早めに横になって"
+      ]
+    },
+    {
+      "title": "こんなときは\n【婦人科】へ相談を",
+      "numbered": false,
+      "items": [
+        "毎回寝込むほど痛みがつらい",
+        "市販薬を飲んでも痛みが和らがない",
+        "痛みが年々強くなっている気がする",
+        "生理以外の日にも下腹部が痛む"
       ]
     }
   ],
   "closing": {
-    "lead": "目元がゆるむと心もふっと",
+    "lead": "痛みも話していいこと",
     "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft watercolor illustration with a pale pastel green to mint background, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged in the corners and along the left and right edges, a folded soft white towel and a gentle morning light glow near one edge, thin elegant gold lines and subtle sparkles, refreshing, clean, feminine and elegant design for adult women, the center left bright, airy and mostly empty in a light pale tone for text overlay, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender sprigs, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft folded cream knit blanket and a warm cup of herbal tea at the bottom corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime atmosphere, center area bright, airy and mostly empty with plenty of light pale space for overlay text, clean and refined, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261227-morning-1.jpg",
-    "posts/20261227-morning-2.jpg",
-    "posts/20261227-morning-3.jpg",
-    "posts/20261227-morning-4.jpg"
+    "posts/20261227-night-1.jpg",
+    "posts/20261227-night-2.jpg",
+    "posts/20261227-night-3.jpg",
+    "posts/20261227-night-4.jpg",
+    "posts/20261227-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18119406698232715",
-  "fb_post_id": "1411087672077869_122130312279506532"
+  "published": false
 }
