@@ -1,59 +1,57 @@
 {
-  "date": "2026-12-27",
-  "slot": "night",
-  "theme": "生理痛の夜、楽に過ごす姿勢",
-  "caption": "生理痛の夜、「このくらい平気」とがまんしていませんか？\n\n年末の慌ただしさの中で生理が重なると、\nつい無理をしてしまいがちですよね。\nでも、痛みを感じながら過ごすのは、\nがんばりではなく、からだからの「休んでね」のサインです。\n\n今夜は、生理痛の日に少しでも楽に過ごせる\n「横になるときの姿勢」と「夜の過ごし方」をまとめました。\nクッションやタオルを使うだけで、\nお腹や腰の力がふっと抜けて、楽に感じる方も多いですよ。\n画像をスワイプしてご覧くださいね。\n\n痛みをがまんしすぎず、つらいときは市販薬を用法どおりに使うのも大切なセルフケアです。\n毎回寝込むほどつらい、痛みが年々強くなっている、という場合は、\nどうか婦人科にも相談してみてくださいね。\n\nサロンでは、Medicell（メディセル）による筋膜ケアで、\nお腹や腰まわりのこわばりをやさしくゆるめ、めぐりを整えるお手伝いをしています。\n生理のつらさも、恥ずかしがらずに話していいことです。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #生理痛 #生理痛対策 #PMS #セルフケア #女性の悩み #メディセル #筋膜ケア #自分をいたわる時間 #SalondeMoco",
+  "date": "2026-12-28",
+  "slot": "morning",
+  "theme": "帰省移動の朝、座りっぱなし対策",
+  "caption": "長い移動のあと、腰やふくらはぎが重たくなっていませんか？\n\nおはようございます。\n年末は帰省や旅行で、車や電車に長く座る方も多い時期ですね。\n\n同じ姿勢が続くと、めぐりが滞りやすく、\nむくみや腰の重さ、冷えを感じる方も多いんです。\nそれは、からだが「少し動かして」と教えてくれているサインかもしれません。\n\n今日は、出発前・移動中・到着後にできる\nちいさなセルフケアをまとめました。\n座ったままでもできるので、気軽に試してみてくださいね。\n\nそして、トイレはがまんせず、休憩のたびにこまめに。\nからだにやさしい移動が、楽しい時間につながります。\n\n画像をスワイプしてご覧くださいね。\n保存しておくと、移動中にも見返せます🌿\n\nからだの重さや冷え、言いにくいお悩みも、\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #むくみケア #腰の重さ #冷え対策 #帰省 #年末年始 #メディセル #Medicell #筋膜ケア #大人女子",
   "cover": {
-    "lead": "今夜はがまんしないで",
-    "headline": "【生理痛】の夜、\n楽になる\n姿勢があります"
+    "lead": "帰省や旅行の前に",
+    "headline": "長い移動、\n【座りっぱなし】\nつらくないですか？"
   },
   "slides": [
     {
-      "title": "からだが楽になる\n【横になり方】",
+      "title": "出発前の朝に\n【ちょっと準備】",
       "numbered": false,
       "items": [
-        "横向きで膝を軽く曲げ、丸くなる姿勢に",
-        "膝の間にクッションをはさむと腰がゆるみやすい",
-        "仰向けなら膝の下に丸めたタオルを入れて",
-        "腰が反らない姿勢を選ぶのがポイント"
+        "ゆったりした服と、はき慣れた靴を選ぶ",
+        "白湯をひと口飲んで、からだを内側から温める",
+        "足首をゆっくりまわして、めぐりを目覚めさせる",
+        "腹巻きやひざ掛けで、お腹と腰の冷えを防ぐ"
       ]
     },
     {
-      "title": "痛む夜の\n【やさしい過ごし方】",
-      "numbered": false,
+      "title": "移動中にできる\n【座ったままケア】",
+      "numbered": true,
       "items": [
-        "腰や仙骨のあたりを服の上から温める",
-        "締めつけの少ないゆったりした服で過ごす",
-        "ゆっくり長く息を吐いて、力みをほどく",
-        "温かい飲み物で内側からほっとひと息",
-        "今夜の家事はお休み。早めに横になって"
+        "かかとの上げ下ろしを、ゆっくりくり返す",
+        "つま先を上下に動かし、ふくらはぎを動かす",
+        "ときどき骨盤を立てて、座り直す",
+        "深呼吸しながら、肩をストンと下ろす",
+        "トイレはがまんせず、休憩ごとにこまめに"
       ]
     },
     {
-      "title": "こんなときは\n【婦人科】へ相談を",
+      "title": "到着したら\n【ゆるめてリセット】",
       "numbered": false,
       "items": [
-        "毎回寝込むほど痛みがつらい",
-        "市販薬を飲んでも痛みが和らがない",
-        "痛みが年々強くなっている気がする",
-        "生理以外の日にも下腹部が痛む"
+        "両手を上に伸ばして、全身をのび〜っと",
+        "腰に手を当て、ゆっくり深呼吸",
+        "温かい飲み物で、ほっとひと息",
+        "重さが残る日は、早めに休んでいたわる"
       ]
     }
   ],
   "closing": {
-    "lead": "痛みも話していいこと",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "笑顔の年末年始を",
+    "headline": "ひとりで\n抱えず\n【ご相談】ください"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender sprigs, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft folded cream knit blanket and a warm cup of herbal tea at the bottom corner, thin delicate gold lines and gentle sparkles, calm relaxing nighttime atmosphere, center area bright, airy and mostly empty with plenty of light pale space for overlay text, clean and refined, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine watercolor background for an adult women's wellness salon, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus sprigs and soft young green leaves arranged only in the four corners and along the left and right edges, a soft folded cream knit blanket and a small travel cup of warm tea subtly in a lower corner, thin fine gold lines and gentle sparkles, fresh calm morning light, clean and refined, center left bright, airy and mostly empty with plenty of pale negative space for text overlay, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20261227-night-1.jpg",
-    "posts/20261227-night-2.jpg",
-    "posts/20261227-night-3.jpg",
-    "posts/20261227-night-4.jpg",
-    "posts/20261227-night-5.jpg"
+    "posts/20261228-morning-1.jpg",
+    "posts/20261228-morning-2.jpg",
+    "posts/20261228-morning-3.jpg",
+    "posts/20261228-morning-4.jpg",
+    "posts/20261228-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "17937336927423333",
-  "fb_post_id": "1411087672077869_122130407367506532"
+  "published": false
 }
