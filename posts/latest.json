@@ -1,59 +1,55 @@
 {
   "date": "2026-12-28",
-  "slot": "morning",
-  "theme": "帰省移動の朝、座りっぱなし対策",
-  "caption": "長い移動のあと、腰やふくらはぎが重たくなっていませんか？\n\nおはようございます。\n年末は帰省や旅行で、車や電車に長く座る方も多い時期ですね。\n\n同じ姿勢が続くと、めぐりが滞りやすく、\nむくみや腰の重さ、冷えを感じる方も多いんです。\nそれは、からだが「少し動かして」と教えてくれているサインかもしれません。\n\n今日は、出発前・移動中・到着後にできる\nちいさなセルフケアをまとめました。\n座ったままでもできるので、気軽に試してみてくださいね。\n\nそして、トイレはがまんせず、休憩のたびにこまめに。\nからだにやさしい移動が、楽しい時間につながります。\n\n画像をスワイプしてご覧くださいね。\n保存しておくと、移動中にも見返せます🌿\n\nからだの重さや冷え、言いにくいお悩みも、\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #むくみケア #腰の重さ #冷え対策 #帰省 #年末年始 #メディセル #Medicell #筋膜ケア #大人女子",
+  "slot": "night",
+  "theme": "年の瀬、言えなかった悩みを言葉にする夜",
+  "caption": "今年、誰にも言えずに抱えてきた悩みはありませんか？\n\n尿もれ、におい、生理のつらさ、更年期のゆらぎ。\nからだの悩みほど「恥ずかしい」と感じて、\nそっと胸にしまってしまいますよね。\n\nでも、その気持ちはとても自然なこと。\nそして、同じように悩んでいる女性は\n思っているよりずっと多いんです。\n\n年の瀬の静かな夜に、\n少しだけ自分の心とからだに目を向けて、\n悩みを「言葉にする」練習をしてみませんか。\n\nノートに一言書き出すだけでも、\n気持ちがふっと軽くなる方も多いですよ。\n今日は、そのやさしいステップと\n相談先の考え方をまとめました。\n画像をスワイプしてご覧くださいね。\n\nつらい症状が続くときは、婦人科などの医療機関へ。\nからだのこわばりやめぐりが気になるときは、\nMedicell（メディセル）での筋膜ケアで\nほっとゆるむ時間を過ごすこともできます。\n\n文字で伝えられるDMなら、\nゆっくり言葉を選べるので安心です。\nひとりで抱えず、お気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #女性の悩み #更年期 #ゆらぎ世代 #セルフケア #自分をいたわる #メディセル #筋膜ケア #千葉サロン",
   "cover": {
-    "lead": "帰省や旅行の前に",
-    "headline": "長い移動、\n【座りっぱなし】\nつらくないですか？"
+    "lead": "今年、ひとりで抱えた悩み",
+    "headline": "その【悩み】、\n年内に\n言葉にしませんか？"
   },
   "slides": [
     {
-      "title": "出発前の朝に\n【ちょっと準備】",
+      "title": "【恥ずかしい】は\n自然な気持ちです",
       "numbered": false,
       "items": [
-        "ゆったりした服と、はき慣れた靴を選ぶ",
-        "白湯をひと口飲んで、からだを内側から温める",
-        "足首をゆっくりまわして、めぐりを目覚めさせる",
-        "腹巻きやひざ掛けで、お腹と腰の冷えを防ぐ"
+        "からだの悩みを話しにくいのは、ごく自然なこと",
+        "尿もれやにおい、生理の悩みは多くの女性が経験",
+        "言葉にすると、気持ちが少し軽くなる方も多い",
+        "話すことは、自分を大切にする第一歩"
       ]
     },
     {
-      "title": "移動中にできる\n【座ったままケア】",
+      "title": "言葉にする\n【3つのステップ】",
       "numbered": true,
       "items": [
-        "かかとの上げ下ろしを、ゆっくりくり返す",
-        "つま先を上下に動かし、ふくらはぎを動かす",
-        "ときどき骨盤を立てて、座り直す",
-        "深呼吸しながら、肩をストンと下ろす",
-        "トイレはがまんせず、休憩ごとにこまめに"
+        "気になることを、ノートに一言ずつ書き出す",
+        "「いつ・どんな時に」をメモして整理する",
+        "「話してもいいかも」と思える相手を思い浮かべる"
       ]
     },
     {
-      "title": "到着したら\n【ゆるめてリセット】",
+      "title": "相談先を\n【知っておく】と安心",
       "numbered": false,
       "items": [
-        "両手を上に伸ばして、全身をのび〜っと",
-        "腰に手を当て、ゆっくり深呼吸",
-        "温かい飲み物で、ほっとひと息",
-        "重さが残る日は、早めに休んでいたわる"
+        "つらい症状が続くときは、婦人科へ相談を",
+        "こわばりやめぐりは、サロンでのケアも選択肢に",
+        "信頼できる友人や家族に、少しだけ話してみる",
+        "文字で伝えるDMなら、言葉を選びやすい"
       ]
     }
   ],
   "closing": {
-    "lead": "笑顔の年末年始を",
-    "headline": "ひとりで\n抱えず\n【ご相談】ください"
+    "lead": "来年はもっと自分らしく",
+    "headline": "ひとりで\n抱えずに\n【ご相談】くださいね"
   },
-  "image_prompt": "Elegant feminine watercolor background for an adult women's wellness salon, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus sprigs and soft young green leaves arranged only in the four corners and along the left and right edges, a soft folded cream knit blanket and a small travel cup of warm tea subtly in a lower corner, thin fine gold lines and gentle sparkles, fresh calm morning light, clean and refined, center left bright, airy and mostly empty with plenty of pale negative space for text overlay, no people's bodies, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background for adult women, soft pale lavender to lilac gradient, watercolor lavender sprigs, wisteria and lilac flowers placed in the corners and along the left and right edges, a small open notebook and a cup of herbal tea softly painted in one lower corner, thin delicate gold lines and gentle sparkles, calm cozy nighttime relaxation mood, center left bright, airy and mostly empty with very light pale color for overlaying text, clean and refined, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261228-morning-1.jpg",
-    "posts/20261228-morning-2.jpg",
-    "posts/20261228-morning-3.jpg",
-    "posts/20261228-morning-4.jpg",
-    "posts/20261228-morning-5.jpg"
+    "posts/20261228-night-1.jpg",
+    "posts/20261228-night-2.jpg",
+    "posts/20261228-night-3.jpg",
+    "posts/20261228-night-4.jpg",
+    "posts/20261228-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18084628625412897",
-  "fb_post_id": "1411087672077869_122130519891506532"
+  "published": false
 }
