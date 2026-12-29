@@ -1,49 +1,56 @@
 {
-  "date": "2026-12-29",
-  "slot": "night",
-  "theme": "年末の夜、眠りで育てる内側のキレイ",
-  "caption": "年末の夜、つい夜ふかししていませんか？\n\n大掃除や帰省の準備、年末のごあいさつ。\n気づけば毎晩遅くまで起きていて、朝の鏡に映る自分がなんだか疲れて見える…そんな方も多いのではないでしょうか。\n\nキレイは、スキンケアだけでなく、眠っている間の「休む時間」からも育まれます。\nぐっすり眠れた朝は、肌の調子やからだの軽さを感じる方も多いんですよ。\n\n今夜は、眠る前の過ごし方を少しだけ見直してみませんか。\n特別なことは必要ありません。\n照明を落とす、首元を温める、深い呼吸をひとつ。\nそんな小さな積み重ねが、自分をいたわる時間になります。\n\n眠る前にできる工夫を画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、寝る前に見返せて便利です🌙\n\nなかなか寝つけない日が続くときは、無理をせず医療機関にもご相談くださいね。\n\n冷えやこわばりで休まりにくいと感じる方も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #ボディケア #内側からキレイ #睡眠ケア #夜のセルフケア #自分をいたわる #大人の女性 #メディセル #筋膜ケア #Salondemoco",
+  "date": "2026-12-30",
+  "slot": "morning",
+  "theme": "年末の朝、くしゃみの尿もれ対策",
+  "caption": "「くしゃみをした瞬間、ひやっとした…」そんな経験、ありませんか？\n\nおはようございます。\n年の瀬の朝、冷えと乾燥でくしゃみやせきが増えるこの季節。\nじつは「ちょいもれ」が気になりはじめる方も多いんです。\n\n出産や年齢によるゆらぎで、骨盤の底で支える筋肉がゆるみやすくなるのは、めずらしいことではありません。\n「私だけかも」と思わなくて大丈夫ですよ。\n\n今日は、くしゃみが出そうなときにできる準備と、毎日のちいさなケアをまとめました。\n歯みがきの合間など、すきま時間に意識できることばかりです🌿\n画像をスワイプして、保存しておいてくださいね。\n\n当サロンでは、メディセル（Medicell）で骨盤やお腹まわりの筋膜をやさしくゆるめ、めぐりを整えるケアを行っています。\nからだが軽くなったと感じる方も多いですよ。\n\nなお、気になる状態が続くときは、婦人科などの医療機関にも相談してみてくださいね。\n\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #尿もれ #骨盤底筋 #骨盤底筋ケア #女性の悩み #更年期 #産後ケア #冷え対策 #メディセル #Medicell #朝の習慣 #Salondemoco",
   "cover": {
-    "lead": "年末の夜ふかし続きのあなたへ",
-    "headline": "キレイは\n【眠り】から\n育つもの"
+    "lead": "冬に増える、ひそかな悩み",
+    "headline": "くしゃみの\n【ちょいもれ】\nありませんか？"
   },
   "slides": [
     {
-      "title": "眠る前の過ごし方\n【チェック】",
+      "title": "【私だけ？】\nいいえ、よくあることです",
       "numbered": false,
       "items": [
-        "寝る1時間前には照明を少し落とす",
-        "スマホは枕元から少し離して置く",
-        "首元や足元を温めて冷えを防ぐ",
-        "白湯など温かい飲み物でひと息つく",
-        "明日の予定は書き出して頭を休める"
+        "冬は冷えや乾燥で、くしゃみやせきが増えがち",
+        "出産や年齢のゆらぎで、感じる方も多い悩みです",
+        "骨盤の底で支える筋肉は、ゆるみやすいもの",
+        "恥ずかしいことではなく、ケアしていいことです"
       ]
     },
     {
-      "title": "布団の中でできる\n【ゆるめる時間】",
+      "title": "今朝からできる\n【くしゃみ前の準備】",
       "numbered": true,
       "items": [
-        "仰向けになり、手をお腹にそっと置く",
-        "鼻から4つ数えてゆっくり吸う",
-        "口から細く長く、8つ数えて吐く",
-        "肩・あご・眉間の力をふっと抜く",
-        "「今日もおつかれさま」と自分に伝える"
+        "くしゃみが出そうになったら、まず背すじを伸ばす",
+        "おしりと下腹をキュッと引き上げるように意識",
+        "前かがみを避け、胸を開いた姿勢でくしゃみを",
+        "落ち着いたら、ふーっと息を吐いて力をゆるめる"
+      ]
+    },
+    {
+      "title": "毎日のちいさな\n【ゆるみ対策】",
+      "numbered": false,
+      "items": [
+        "歯みがき中に、5秒キュッと締めて5秒ゆるめる",
+        "腹巻きやカイロで、お腹と腰を冷やさない",
+        "水分は控えすぎず、こまめに少しずつ",
+        "気になる状態が続くときは、婦人科などへ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "今年もよく頑張りましたね",
-    "headline": "ゆっくり休んで\n【ご相談】も\nお気軽に"
+    "lead": "ひとりで抱えないで",
+    "headline": "その悩み、\n【話して】\nいいんです"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft silk fabric and a faint crescent moon glow suggesting a calm restful night, thin delicate gold lines and gentle sparkles, the center left bright, airy and mostly empty with pale color for overlaying text later, serene, clean, sophisticated nighttime relaxation mood, no people's bodies, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Soft watercolor illustration background for a feminine, elegant design aimed at adult women. Pale pastel green to mint gradient background with a fresh morning feeling. Delicate white chamomile and lily of the valley flowers with soft eucalyptus leaves and young green leaves placed in the corners and along the left and right edges. Thin fine gold lines and gentle sparkles, light morning sunlight softly glowing. The center is bright, airy, pale and mostly empty to leave space for a headline. Calm, clean, refined, not flashy. No people's bodies, no text, no letters, no numbers, no logos.",
+  "palette": "morning",
   "images": [
-    "posts/20261229-night-1.jpg",
-    "posts/20261229-night-2.jpg",
-    "posts/20261229-night-3.jpg",
-    "posts/20261229-night-4.jpg"
+    "posts/20261230-morning-1.jpg",
+    "posts/20261230-morning-2.jpg",
+    "posts/20261230-morning-3.jpg",
+    "posts/20261230-morning-4.jpg",
+    "posts/20261230-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18037018037919765",
-  "fb_post_id": "1411087672077869_122130835197506532"
+  "published": false
 }
