@@ -2151,5 +2151,19 @@
     ],
     "media_id": "18004806282058224",
     "fb_post_id": "1411087672077869_122131358007506532"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "morning",
+    "theme": "元日の朝、小さなセルフケア目標",
+    "images": [
+      "posts/20270101-morning-1.jpg",
+      "posts/20270101-morning-2.jpg",
+      "posts/20270101-morning-3.jpg",
+      "posts/20270101-morning-4.jpg",
+      "posts/20270101-morning-5.jpg"
+    ],
+    "media_id": "18114745069903108",
+    "fb_post_id": "1411087672077869_122131502847506532"
   }
 ]
