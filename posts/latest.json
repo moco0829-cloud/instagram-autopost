@@ -1,49 +1,56 @@
 {
   "date": "2026-12-31",
-  "slot": "morning",
-  "theme": "大晦日の朝、からだをねぎらう習慣",
-  "caption": "今年いちばん頑張ったのは、あなたのからだかもしれません。\n\nおはようございます。\n今日は大晦日ですね。\n大掃除やお料理、帰省の準備と、朝からばたばたしている方も多いのではないでしょうか。\n\nそんな日だからこそ、ほんの1分だけ。\n一年間、毎日を支えてくれた自分のからだに\n「ありがとう」を伝える時間をつくってみませんか。\n\n生理のつらさ、ゆらぎの日、なんとなく重だるい朝。\n思うようにいかない日があっても、大丈夫ですよ。\nそれでもここまで歩いてきたからだを、やさしくねぎらってあげてくださいね。\n\n朝の1分でできるねぎらい習慣と、来年も続けたい小さなセルフケアをまとめました。\n画像をスワイプしてご覧くださいね🌿\n\n今年も Salon de moco を見守ってくださり、本当にありがとうございました。\n来年も「恥ずかしい」を手放して、笑顔が増える毎日を一緒に育てていけたらうれしいです。\n\nからだのことで気になることがあれば、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #セルフケア #朝習慣 #大晦日 #ボディケア #メディセル #Medicell #筋膜ケア #女性の健康 #自分をいたわる #ゆらぎ世代",
+  "slot": "night",
+  "theme": "大晦日の夜、首と肩をほどいて年越し",
+  "caption": "一年分のがんばりが、首と肩にたまっていませんか？\n\n今日は大晦日。\n大掃除に帰省の準備、年末のお仕事…\n気づけば肩に力が入りっぱなし、という方も多いのではないでしょうか。\n\n首や肩のこわばりは、毎日を一生懸命に過ごしてきた証。\nがまんするものではなく、やさしくいたわっていいものなんですよ。\n\n今夜は、年越しを待つあいだにできる\n「寝る前の首肩ほどき」をご紹介します。\n座ったままでも大丈夫。\nゆっくり呼吸しながら行うと、肩まわりがふっと軽く感じる方も多いです。\n\n画像をスワイプして、気になるサインのチェックとやり方をご覧くださいね。\n保存しておくと、新しい年にも続けやすいですよ。\n\nなお、痛みやしびれが続くときは、無理をせず医療機関にご相談ください。\n\n今年も Salon de moco を見守ってくださり、本当にありがとうございました。\n来年も、あなたが自分らしく笑顔で過ごせるよう、そっと寄り添っていきます。\nひとりで抱えず、いつでもお気軽にDMでご相談くださいね🌙\n\n#成田市 #成田サロン #成田市サロン #フェムケア #ボディケア #肩こりケア #首こり #セルフケア #ストレッチ #メディセル #Medicell #筋膜ケア #大晦日 #自分をいたわる時間",
   "cover": {
-    "lead": "大晦日の朝に1分だけ",
-    "headline": "今年の\n【からだ】に\nありがとう"
+    "lead": "大晦日の夜のセルフケア",
+    "headline": "一年分の\n【肩のこわばり】\nほどきませんか？"
   },
   "slides": [
     {
-      "title": "朝の1分\n【ねぎらい】習慣",
-      "numbered": true,
+      "title": "こんなサイン\nありませんか？",
+      "numbered": false,
       "items": [
-        "白湯をひと口、ゆっくり飲む",
-        "鼻から吸って、口から長く吐く深呼吸を3回",
-        "両手をお腹に当てて、ぬくもりを感じる",
-        "頑張った肩や腰を、手でやさしくさする",
-        "心の中で「今年もありがとう」と伝える"
+        "首を回すと重たく感じる",
+        "夕方になると頭まで重い気がする",
+        "スマホを見る時間が長くなった",
+        "年末の家事で肩に力が入りっぱなし"
       ]
     },
     {
-      "title": "来年も続けたい\n【小さな】セルフケア",
+      "title": "寝る前の\n【首肩ほどき】",
+      "numbered": true,
+      "items": [
+        "肩をすくめて5秒、ストンと力を抜く",
+        "両肩を後ろへ大きくゆっくり5回まわす",
+        "首を横に倒し深呼吸を3回、反対側も",
+        "胸に手をあて、ゆっくり息を吐いて終える"
+      ]
+    },
+    {
+      "title": "年越しの夜の\n【いたわりポイント】",
       "numbered": false,
       "items": [
-        "冷えを感じたら、お腹と足元を温める",
-        "つらい日は予定をゆるめてもいいと許す",
-        "こまめな水分と、ほどよい保湿",
-        "からだの変化をメモして自分を知る",
-        "気になることは、ひとりで抱えず話す"
+        "首元をストールでふんわり温める",
+        "テレビは正面から、楽な姿勢で見る",
+        "温かい飲みもので、ほっとひと息",
+        "痛みやしびれが続くときは医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "今年もありがとうございました",
-    "headline": "来年も\n【笑顔】の毎日を\nご一緒に"
+    "lead": "来年も、あなたらしく",
+    "headline": "いつでも\n【ご相談】\nくださいね"
   },
-  "image_prompt": "Elegant feminine watercolor background for a New Year's Eve morning, soft pale pastel green to mint gradient, delicate white chamomile and lily of the valley flowers with eucalyptus and fresh young green leaves arranged only in the corners and along the left and right edges, a warm cup of hot water on a soft linen cloth in a lower corner, gentle morning sunlight, thin fine gold lines and subtle sparkles, fresh, calm, clean and graceful mood for adult women, the center left very bright, airy and empty with plenty of light negative space for overlaying a headline, no text, no letters, no numbers, no logos, no people's bare skin",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, watercolor lavender, wisteria and lilac flowers gently placed in the corners and along the left and right edges, a soft cream knit shawl draped at the bottom corner, thin delicate gold lines and gentle sparkles like a quiet New Year's Eve night, calm relaxing evening mood, the center is bright, airy and mostly empty with pale color for overlaying a headline, clean and refined, no people's bare skin, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20261231-morning-1.jpg",
-    "posts/20261231-morning-2.jpg",
-    "posts/20261231-morning-3.jpg",
-    "posts/20261231-morning-4.jpg"
+    "posts/20261231-night-1.jpg",
+    "posts/20261231-night-2.jpg",
+    "posts/20261231-night-3.jpg",
+    "posts/20261231-night-4.jpg",
+    "posts/20261231-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18145521964627985",
-  "fb_post_id": "1411087672077869_122131256217506532"
+  "published": false
 }
