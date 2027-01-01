@@ -1,59 +1,57 @@
 {
-  "date": "2027-01-01",
-  "slot": "night",
-  "theme": "元日の夜、冬の乾燥とかゆみに寄り添う",
-  "caption": "新年を迎えた夜に、ちょっと言いにくいお話をさせてくださいね。\n\nあけましておめでとうございます。\n元日の夜、いかがお過ごしでしょうか。\n\n暖房の効いたお部屋で過ごす時間が長いこの季節、デリケートゾーンの乾燥やムズムズを感じる方は、実はとても多いんです。\nゆらぎ世代になって、急に気になりはじめたという声もよく伺います。\n\n「こんなこと、誰にも聞けない」\nそう思って、ひとりでがまんしていませんか？\n\nでも大丈夫ですよ。\nお顔や手と同じように、デリケートな部分も乾燥する季節。ケアしていい、大切な場所です。\n\n今夜からできるやさしいケアを画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、気になったときに見返せます。\n\nかゆみや違和感が続くときは、無理せず婦人科などの医療機関へご相談くださいね。\n\n今年も「恥ずかしい」を手放して、自分らしく笑顔で過ごせる一年になりますように🌙\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #デリケートゾーンケア #乾燥対策 #冬の乾燥 #ゆらぎ世代 #更年期 #セルフケア #自分をいたわる #女性の悩み #メディセル #Medicell #SalondeMoco",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "theme": "正月2日の朝、胸をひらく深呼吸",
+  "caption": "お正月のごろ寝で、背中が丸まっていませんか？\n\nこたつでのんびり、スマホやテレビを眺めて過ごす時間。\nお正月ならではの幸せなひとときですよね。\n\nただ、前かがみの姿勢が続くと、胸まわりが縮こまって呼吸が浅くなりやすいのだそう。\n肩が重く感じたり、なんとなく気分がすっきりしなかったりするのは、そのサインかもしれません。\n\nそこで今朝は、1分でできる「胸ひらき深呼吸」をご紹介します。\n両手を後ろで組んで、胸を気持ちよくひらきながら、ゆっくり呼吸するだけ。\n背すじがすっと伸びて、めぐりが整う感覚を味わえる方も多いですよ🌿\n\nやり方は画像をスワイプしてご覧くださいね。\n無理のない範囲で、心地よさを大切にしてください。\n\n当サロンでは、メディセルの筋膜ケアで、胸や背中まわりのこわばりをやさしくゆるめるお手伝いもしています。\n姿勢や肩のお悩みも、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #メディセル #筋膜ケア #姿勢改善習慣 #朝習慣 #深呼吸 #セルフケア #肩こりケア #大人女子の美容 #お正月 #千葉サロン",
   "cover": {
-    "lead": "言いにくい乾燥とかゆみ",
-    "headline": "冬の【ムズムズ】、\nがまん\nしていませんか？"
+    "lead": "お正月2日目の朝に",
+    "headline": "ごろ寝で\n【丸まった背中】\nのばしませんか？"
   },
   "slides": [
     {
-      "title": "こんなこと、\nありませんか？",
+      "title": "こんなサイン\n【ありませんか？】",
       "numbered": false,
       "items": [
-        "暖房のお部屋でムズムズが気になる",
-        "下着のこすれが冬は特に気になる",
-        "ゆらぎ世代になって乾燥を感じはじめた",
-        "恥ずかしくて誰にも聞けずにいる"
+        "こたつやソファで過ごす時間が長い",
+        "スマホを見ると自然と前かがみに",
+        "呼吸が浅いと感じることがある",
+        "肩や首がなんとなく重たい"
       ]
     },
     {
-      "title": "今夜からできる\n【やさしいケア】",
-      "numbered": false,
+      "title": "1分でできる\n【胸ひらき深呼吸】",
+      "numbered": true,
       "items": [
-        "お湯はぬるめにして、洗いすぎない",
-        "たっぷりの泡で、なでるようにやさしく",
-        "綿など肌あたりのやさしい下着を選ぶ",
-        "専用アイテムでそっと保湿する",
-        "眠るときは締めつけの少ない服で"
+        "足を腰幅にひらき、まっすぐ立つ",
+        "両手を背中の後ろで軽く組む",
+        "肩甲骨を寄せ、胸を斜め上へひらく",
+        "鼻から4秒吸って、口から8秒吐く",
+        "これを3〜5回、心地よく繰り返す"
       ]
     },
     {
-      "title": "心にとめておきたい\nこと",
+      "title": "気持ちよく続ける\n【ポイント】",
       "numbered": false,
       "items": [
-        "気になっても、掻いたりこすったりしない",
-        "香りの強いものは控えめにする",
-        "つらい・長引くときは婦人科へ相談を",
-        "ひとりで抱え込まなくて大丈夫"
+        "腰を反らしすぎず、胸だけをひらく",
+        "痛みを感じたら無理せずお休みを",
+        "朝日を浴びながら行うとさらに爽快",
+        "家事の合間にも1回ずつ取り入れて"
       ]
     }
   ],
   "closing": {
-    "lead": "恥ずかしくないですよ",
-    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
+    "lead": "ひとりで抱えないで",
+    "headline": "からだの声、\n【気軽に】\nお聞かせください"
   },
-  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, delicate watercolor lavender sprigs, wisteria and lilac flowers arranged only in the corners and along the left and right edges, a soft draped sheer lilac fabric in one corner, thin fine gold lines and gentle sparkles, calm cozy nighttime relaxation mood, serene and clean, large bright empty pale area in the center for overlaying text, no people's bodies, no text, no letters, no numbers, no logos",
-  "palette": "night",
+  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint color background, delicate white small flowers such as chamomile and lily of the valley, soft young green leaves and eucalyptus branches arranged at the corners and left and right edges, a gentle morning sunlight feeling with soft light rays, a sheer white fabric softly fluttering near the edge, thin gold lines and subtle sparkles, fresh, clean and refined atmosphere, the center is bright, airy and mostly empty pale space for a headline, no people's bodies shown, no text, no letters, no numbers, no logos",
+  "palette": "morning",
   "images": [
-    "posts/20270101-night-1.jpg",
-    "posts/20270101-night-2.jpg",
-    "posts/20270101-night-3.jpg",
-    "posts/20270101-night-4.jpg",
-    "posts/20270101-night-5.jpg"
+    "posts/20270102-morning-1.jpg",
+    "posts/20270102-morning-2.jpg",
+    "posts/20270102-morning-3.jpg",
+    "posts/20270102-morning-4.jpg",
+    "posts/20270102-morning-5.jpg"
   ],
-  "published": true,
-  "media_id": "18157520200473802",
-  "fb_post_id": "1411087672077869_122131591179506532"
+  "published": false
 }
