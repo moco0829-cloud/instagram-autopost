@@ -1,58 +1,57 @@
 {
   "date": "2027-01-01",
-  "slot": "morning",
-  "theme": "元日の朝、小さなセルフケア目標",
-  "caption": "新しい一年、まずは「自分をいたわる」ことから始めてみませんか？\n\nあけましておめでとうございます。\n本年もSalon de mocoをどうぞよろしくお願いいたします🌿\n\n新年の目標というと、つい大きなことを考えがちですよね。\nでも、からだのケアは「小さく、続けられること」がいちばん大切です。\n\n朝の白湯を1杯、肩をゆっくり回して深呼吸。\nそれだけでも、からだが少しずつ応えてくれるのを感じる方も多いですよ。\n\nそして今年は、生理や更年期のゆらぎ、人に言いにくい悩みも\n「話していいこと」にしていきましょう。\n言葉にするだけで、ふっと心が軽くなることもあります。\n\n目標の立て方とおすすめの習慣を画像にまとめました。\n画像をスワイプしてご覧くださいね。\n保存して、今年の手帳と一緒に見返していただけたら嬉しいです。\n\nつらい症状が続くときは、婦人科などの医療機関へのご相談もおすすめです。\n\n今年も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #新年の目標 #朝習慣 #メディセル #Medicell #筋膜ケア #更年期 #大人女子 #自分をいたわる",
+  "slot": "night",
+  "theme": "元日の夜、冬の乾燥とかゆみに寄り添う",
+  "caption": "新年を迎えた夜に、ちょっと言いにくいお話をさせてくださいね。\n\nあけましておめでとうございます。\n元日の夜、いかがお過ごしでしょうか。\n\n暖房の効いたお部屋で過ごす時間が長いこの季節、デリケートゾーンの乾燥やムズムズを感じる方は、実はとても多いんです。\nゆらぎ世代になって、急に気になりはじめたという声もよく伺います。\n\n「こんなこと、誰にも聞けない」\nそう思って、ひとりでがまんしていませんか？\n\nでも大丈夫ですよ。\nお顔や手と同じように、デリケートな部分も乾燥する季節。ケアしていい、大切な場所です。\n\n今夜からできるやさしいケアを画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、気になったときに見返せます。\n\nかゆみや違和感が続くときは、無理せず婦人科などの医療機関へご相談くださいね。\n\n今年も「恥ずかしい」を手放して、自分らしく笑顔で過ごせる一年になりますように🌙\nひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #デリケートゾーンケア #乾燥対策 #冬の乾燥 #ゆらぎ世代 #更年期 #セルフケア #自分をいたわる #女性の悩み #メディセル #Medicell #SalondeMoco",
   "cover": {
-    "lead": "あけましておめでとうございます",
-    "headline": "今年は\n【自分をいたわる】\n一年に"
+    "lead": "言いにくい乾燥とかゆみ",
+    "headline": "冬の【ムズムズ】、\nがまん\nしていませんか？"
   },
   "slides": [
     {
-      "title": "続けやすい目標の\n【立て方】",
-      "numbered": true,
+      "title": "こんなこと、\nありませんか？",
+      "numbered": false,
       "items": [
-        "「毎日できそう」なくらい小さく決める",
-        "時間や場所とセットにする（例：歯みがきの後）",
-        "できなかった日も責めずに、また明日から",
-        "できた日は手帳に小さな丸をつける"
+        "暖房のお部屋でムズムズが気になる",
+        "下着のこすれが冬は特に気になる",
+        "ゆらぎ世代になって乾燥を感じはじめた",
+        "恥ずかしくて誰にも聞けずにいる"
       ]
     },
     {
-      "title": "今年の目標に\n【おすすめ】の習慣",
+      "title": "今夜からできる\n【やさしいケア】",
       "numbered": false,
       "items": [
-        "朝いちばんにコップ1杯の白湯を飲む",
-        "1日1回、肩をゆっくり回して深呼吸",
-        "からだの小さな変化をメモしておく",
-        "湯船につかって、お腹と腰を温める",
-        "気になる悩みは、ひとりで抱えず誰かに話す"
+        "お湯はぬるめにして、洗いすぎない",
+        "たっぷりの泡で、なでるようにやさしく",
+        "綿など肌あたりのやさしい下着を選ぶ",
+        "専用アイテムでそっと保湿する",
+        "眠るときは締めつけの少ない服で"
       ]
     },
     {
-      "title": "今年は【話していい】\n一年にしましょう",
+      "title": "心にとめておきたい\nこと",
       "numbered": false,
       "items": [
-        "生理や更年期のゆらぎは、多くの女性の悩みです",
-        "言葉にするだけで、気持ちが軽くなることも",
-        "つらい症状が続くときは婦人科へ相談を"
+        "気になっても、掻いたりこすったりしない",
+        "香りの強いものは控えめにする",
+        "つらい・長引くときは婦人科へ相談を",
+        "ひとりで抱え込まなくて大丈夫"
       ]
     }
   ],
   "closing": {
-    "lead": "今年もそばにいます",
-    "headline": "お気軽に\n【ご相談】\nくださいね"
+    "lead": "恥ずかしくないですよ",
+    "headline": "ひとりで\n抱えず【ご相談】\nくださいね"
   },
-  "image_prompt": "Soft watercolor illustration with a pale pastel green to mint background, fresh and elegant feminine design for adult women, celebrating a calm New Year morning. Delicate white small flowers such as chamomile, lily of the valley and a few white plum blossoms, with soft eucalyptus leaves and tender young green leaves arranged in the four corners and along the left and right edges. Thin gold lines and gentle sparkles, soft morning light. The center is bright, airy and mostly empty with a very pale color for overlaying a headline later. Clean, calm, refined, not flashy. No people's body parts shown. No text, no letters, no numbers, no logos.",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient background, delicate watercolor lavender sprigs, wisteria and lilac flowers arranged only in the corners and along the left and right edges, a soft draped sheer lilac fabric in one corner, thin fine gold lines and gentle sparkles, calm cozy nighttime relaxation mood, serene and clean, large bright empty pale area in the center for overlaying text, no people's bodies, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20270101-morning-1.jpg",
-    "posts/20270101-morning-2.jpg",
-    "posts/20270101-morning-3.jpg",
-    "posts/20270101-morning-4.jpg",
-    "posts/20270101-morning-5.jpg"
+    "posts/20270101-night-1.jpg",
+    "posts/20270101-night-2.jpg",
+    "posts/20270101-night-3.jpg",
+    "posts/20270101-night-4.jpg",
+    "posts/20270101-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18114745069903108",
-  "fb_post_id": "1411087672077869_122131502847506532"
+  "published": false
 }
