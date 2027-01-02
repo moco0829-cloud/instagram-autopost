@@ -1,59 +1,56 @@
 {
   "date": "2027-01-02",
-  "slot": "morning",
-  "theme": "正月2日の朝、胸をひらく深呼吸",
-  "caption": "お正月のごろ寝で、背中が丸まっていませんか？\n\nこたつでのんびり、スマホやテレビを眺めて過ごす時間。\nお正月ならではの幸せなひとときですよね。\n\nただ、前かがみの姿勢が続くと、胸まわりが縮こまって呼吸が浅くなりやすいのだそう。\n肩が重く感じたり、なんとなく気分がすっきりしなかったりするのは、そのサインかもしれません。\n\nそこで今朝は、1分でできる「胸ひらき深呼吸」をご紹介します。\n両手を後ろで組んで、胸を気持ちよくひらきながら、ゆっくり呼吸するだけ。\n背すじがすっと伸びて、めぐりが整う感覚を味わえる方も多いですよ🌿\n\nやり方は画像をスワイプしてご覧くださいね。\n無理のない範囲で、心地よさを大切にしてください。\n\n当サロンでは、メディセルの筋膜ケアで、胸や背中まわりのこわばりをやさしくゆるめるお手伝いもしています。\n姿勢や肩のお悩みも、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #フェムケア #メディセル #筋膜ケア #姿勢改善習慣 #朝習慣 #深呼吸 #セルフケア #肩こりケア #大人女子の美容 #お正月 #千葉サロン",
+  "slot": "night",
+  "theme": "正月2日の夜、食べすぎのお腹をいたわる",
+  "caption": "「お正月、ちょっと食べすぎちゃったかも…」と感じていませんか？\n\nごちそうが続くと、お腹が重たく感じたり、張りが気になったりしますよね。\n\nでも大丈夫ですよ。\n家族や大切な人と楽しい時間を過ごせた証なので、どうか自分を責めないでくださいね。\n\n今夜は、がんばってくれたお腹をやさしくいたわる時間にしてみませんか。\n\n・夕食は温かい汁物など、軽めに\n・白湯を少しずつ、ゆっくりと\n・寝る前に、お腹に手を当てて時計回りにさする\n\nそんな小さなケアで、ほっとゆるむのを感じる方も多いんです🌙\n\n寝る前にできるやさしいお腹ケアを画像にまとめました。\nスワイプしてご覧くださいね。保存しておくと、食べすぎた日にすぐ見返せますよ。\n\nなお、お腹の張りや痛みが続くときは、無理をせず医療機関にご相談くださいね。\n\nSalon de moco では、Medicell（メディセル）の筋膜ケアで、からだのめぐりを整えるお手伝いをしています。\nお正月明けのからだの重さが気になる方も、ひとりで抱えず、お気軽にDMでご相談くださいね。\n\n#成田市 #成田サロン #成田市サロン #フェムケア #フェムテック #セルフケア #お腹ケア #正月太り #腸活 #内側からキレイに #メディセル #筋膜ケア #女性の健康 #大人女子",
   "cover": {
-    "lead": "お正月2日目の朝に",
-    "headline": "ごろ寝で\n【丸まった背中】\nのばしませんか？"
+    "lead": "お正月のごちそう続きに",
+    "headline": "重たいお腹、\n【責めずに】\nいたわる夜に"
   },
   "slides": [
     {
-      "title": "こんなサイン\n【ありませんか？】",
+      "title": "お腹をいたわる\n【夜の過ごし方】",
       "numbered": false,
       "items": [
-        "こたつやソファで過ごす時間が長い",
-        "スマホを見ると自然と前かがみに",
-        "呼吸が浅いと感じることがある",
-        "肩や首がなんとなく重たい"
+        "夕食は温かい汁物など、軽めでOK",
+        "白湯を少しずつ、ゆっくり飲む",
+        "食後すぐ横にならず、少し時間をあける",
+        "お腹や腰まわりを温めて過ごす"
       ]
     },
     {
-      "title": "1分でできる\n【胸ひらき深呼吸】",
+      "title": "寝る前の\n【やさしいお腹ケア】",
       "numbered": true,
       "items": [
-        "足を腰幅にひらき、まっすぐ立つ",
-        "両手を背中の後ろで軽く組む",
-        "肩甲骨を寄せ、胸を斜め上へひらく",
-        "鼻から4秒吸って、口から8秒吐く",
-        "これを3〜5回、心地よく繰り返す"
+        "仰向けで膝を立て、ゆっくり呼吸",
+        "お腹に手を当て、時計回りにやさしくさする",
+        "息を吐きながら、膝を左右にゆっくり倒す",
+        "最後に深呼吸を3回して、おやすみなさい"
       ]
     },
     {
-      "title": "気持ちよく続ける\n【ポイント】",
+      "title": "心も\n【いたわって】",
       "numbered": false,
       "items": [
-        "腰を反らしすぎず、胸だけをひらく",
-        "痛みを感じたら無理せずお休みを",
-        "朝日を浴びながら行うとさらに爽快",
-        "家事の合間にも1回ずつ取り入れて"
+        "食べすぎた自分を責めなくて大丈夫",
+        "楽しい時間を過ごせた証です",
+        "明日から少しずつ、いつものリズムへ",
+        "張りや痛みが続く時は医療機関へ"
       ]
     }
   ],
   "closing": {
     "lead": "ひとりで抱えないで",
-    "headline": "からだの声、\n【気軽に】\nお聞かせください"
+    "headline": "からだの声、\n【お気軽に】\nご相談ください"
   },
-  "image_prompt": "Elegant feminine watercolor background design for adult women, soft pale pastel green to mint color background, delicate white small flowers such as chamomile and lily of the valley, soft young green leaves and eucalyptus branches arranged at the corners and left and right edges, a gentle morning sunlight feeling with soft light rays, a sheer white fabric softly fluttering near the edge, thin gold lines and subtle sparkles, fresh, clean and refined atmosphere, the center is bright, airy and mostly empty pale space for a headline, no people's bodies shown, no text, no letters, no numbers, no logos",
-  "palette": "morning",
+  "image_prompt": "Elegant feminine background design for adult women, soft pale lavender to lilac gradient, delicate watercolor lavender, wisteria and lilac flowers arranged in the corners and along the left and right edges, a small steaming cup of warm white tea and a soft folded knit blanket at the lower edge, thin gold lines and gentle sparkles, calm and cozy nighttime relaxation mood, clean and refined, the center is bright, pale and mostly empty with plenty of space for overlaying headline text, no people's body parts, no text, no letters, no numbers, no logos",
+  "palette": "night",
   "images": [
-    "posts/20270102-morning-1.jpg",
-    "posts/20270102-morning-2.jpg",
-    "posts/20270102-morning-3.jpg",
-    "posts/20270102-morning-4.jpg",
-    "posts/20270102-morning-5.jpg"
+    "posts/20270102-night-1.jpg",
+    "posts/20270102-night-2.jpg",
+    "posts/20270102-night-3.jpg",
+    "posts/20270102-night-4.jpg",
+    "posts/20270102-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18481411471186634",
-  "fb_post_id": "1411087672077869_122131711959506532"
+  "published": false
 }
